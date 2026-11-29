@@ -1,1256 +1,1262 @@
 {
- "data": "2026-11-26",
- "secoes": [
-  {
-   "titulo": "Melhor opção",
-   "itens": [
+  "data": "2026-11-29",
+  "secoes": [
     {
-     "nome": "MSI Crosshair 16 (A16 HX) · Ryzen 7 8840HX · RTX 5060 115 W · 16 GB · 1 TB",
-     "url": "https://www.walmart.com/ip/20881124433",
-     "texto": "US$ 1.199 no Walmart direto, em estoque na ficha (26/11): R$ 7.542 com o imposto, R$ 958 abaixo do teto. Mesmo preço do OMEN 15, com tela muito melhor (100% sRGB, ~520 nits) e medida sem piscar (versão Intel do mesmo corpo). Ponto fraco: ventoinha alta e superfície quente quando joga. Se silêncio pesar mais que tela, o OMEN 15, também a US$ 1.199. Nenhum 32 GB cabe no limite hoje."
-    }
-   ]
-  },
-  {
-   "titulo": "OMEN × Legion: quem ganha em quê",
-   "paragrafos": [
-    "Os quatro que você gostou, mais o MSI. Todos com RTX 5060 a 115 W e 16 GB. Preço final com 9,5% e dólar 5,7446 (26/11).",
-    "Piscar da tela pesa aqui porque você é sensível: os três Legion de 2026 têm OLED que pisca; o Crosshair e o Legion 5 de 2025 foram medidos sem piscar (nas versões Intel do mesmo corpo); o OMEN não tem medição.",
-    "O branco é o Legion 5i 83VK0068US da Best Buy (US$ 1.199,99). Na ficha de hoje: \"Unavailable\" no Chrome (loja de Porto Rico, não prova falta nos EUA) e \"Reviews coming soon\". Abrir na Best Buy antes de decidir."
-   ],
-   "tabela": [
-    [
-     "",
-     "Crosshair 16",
-     "OMEN 15",
-     "Legion 5 Gen 10 (2025)",
-     "Legion 5i branco",
-     "Legion 5i 251HX",
-     "Legion 5a"
-    ],
-    [
-     "Preço final",
-     "R$ 7.542",
-     "R$ 7.542",
-     "R$ 8.806 a 8.932",
-     "R$ 7.548",
-     "R$ 8.492",
-     "R$ 7.863"
-    ],
-    [
-     "Loja",
-     "Walmart direto, em estoque",
-     "Walmart direto, em estoque",
-     "Lenovo direto",
-     "Best Buy, compra não confirmada",
-     "B&H direto, em estoque",
-     "B&H direto, em estoque"
-    ],
-    [
-     "Processador",
-     "12 núcleos",
-     "8 núcleos, ~18.450",
-     "8 núcleos, ~17.211",
-     "14 núcleos",
-     "18 núcleos, 26.001",
-     "8 núcleos, 14.676"
-    ],
-    [
-     "Tela",
-     "16\" IPS 240 Hz, 100% sRGB, ~520 nits",
-     "15,3\" IPS, 62,5% sRGB, 300 nits",
-     "15,1\" OLED, 100% DCI-P3, 500 nits",
-     "15,3\" OLED, 100% sRGB, ~500 nits",
-     "igual ao branco",
-     "15,3\" OLED, 500 nits"
-    ],
-    [
-     "Piscar",
-     "não (medido na versão Intel)",
-     "sem medição",
-     "não (medido na versão Intel)",
-     "sim, sempre, 1.298 Hz",
-     "sim, sempre, 1.298 Hz",
-     "abaixo de 50%, 656 Hz"
-    ],
-    [
-     "Ruído em jogo",
-     "53,6 dB (Desempenho)",
-     "baixo a alto, sem medição em dB",
-     "39,6–50,1 dB (versão Intel)",
-     "52 dB (Desempenho)",
-     "52 dB",
-     "alto"
-    ],
-    [
-     "Calor",
-     "quente: 42 °C em cima",
-     "o mais frio: teclado 33,8 °C",
-     "teclado até 41,6 °C",
-     "42 °C em cima",
-     "42 °C em cima",
-     "sem medição"
-    ],
-    [
-     "Peso",
-     "2,23 kg",
-     "2,27–2,42 kg",
-     "1,9 kg",
-     "1,95 kg",
-     "1,95 kg",
-     "1,87 kg"
-    ],
-    [
-     "SSD",
-     "1 TB + 2ª entrada",
-     "1 TB + 2ª entrada",
-     "1 TB + 2ª",
-     "512 GB + 2ª (curta)",
-     "512 GB + 2ª (curta)",
-     "512 GB + 2ª"
-    ],
-    [
-     "Cor",
-     "cinza escuro",
-     "preto iridescente",
-     "preto",
-     "branco",
-     "preto (provável)",
-     "preto"
-    ],
-    [
-     "Ganha em",
-     "tela e piscar",
-     "silêncio e frio",
-     "OLED sem piscar e leveza",
-     "leveza e cor",
-     "processador",
-     "leveza e preço entre os Legion"
-    ]
-   ]
-  },
-  {
-   "titulo": "MSI: o que há até o limite",
-   "itens": [
-    {
-     "nome": "Crosshair 16 (A16 HX) · 8840HX · 1 TB, US$ 1.199",
-     "url": "https://www.walmart.com/ip/20881124433",
-     "texto": "O melhor MSI e o 1º dos 16 GB (acima)."
+      "titulo": "Melhor opção",
+      "itens": [
+        {
+          "nome": "MSI Crosshair 16 (A16 HX) · Ryzen 7 8840HX · RTX 5060 115 W · 16 GB · 1 TB",
+          "url": "https://www.walmart.com/ip/20881124433",
+          "texto": "US$ 1.199 no Walmart direto (busca de 29/11; estoque lido na ficha em 26/11): R$ 7.277 com o imposto, R$ 1.223 abaixo do teto. Mesmo preço do OMEN 15, com tela muito melhor (100% sRGB, ~520 nits) e medida sem piscar (versão Intel do mesmo corpo). Ponto fraco: ventoinha alta e superfície quente quando joga. Se silêncio pesar mais que tela, o OMEN 15, também a US$ 1.199. Nenhum 32 GB visto hoje cabe no limite."
+        }
+      ]
     },
     {
-     "nome": "Crosshair Max 16 · Core Ultra 7 255HX · 1 TB, US$ 1.399",
-     "url": "https://www.walmart.com/ip/20881124432",
-     "texto": "R$ 8.800, R$ 300 acima do teto; potência não levantada. Só se o processador pesar muito."
+      "titulo": "OMEN × Legion: quem ganha em quê",
+      "paragrafos": [
+        "Os quatro que você gostou, mais o MSI. Todos com RTX 5060 a 115 W e 16 GB. Preço final com 9,5% e dólar 5,543 (27/11).",
+        "Piscar da tela pesa aqui porque você é sensível: os três Legion de 2026 têm OLED que pisca; o Crosshair e o Legion 5 de 2025 foram medidos sem piscar (nas versões Intel do mesmo corpo); o OMEN não tem medição.",
+        "O branco é o Legion 5i 83VK0068US da Best Buy (US$ 1.199,99). Na ficha de 26/11: \"Unavailable\" no Chrome (loja de Porto Rico, não prova falta nos EUA) e \"Reviews coming soon\". Abrir na Best Buy antes de decidir."
+      ],
+      "tabela": [
+        [
+          "",
+          "Crosshair 16",
+          "OMEN 15",
+          "Legion 5 Gen 10 (2025)",
+          "Legion 5i branco",
+          "Legion 5i 251HX",
+          "Legion 5a"
+        ],
+        [
+          "Preço final",
+          "R$ 7.277",
+          "R$ 7.277",
+          "R$ 8.497 a 8.619 (preço de 26/11)",
+          "R$ 7.283",
+          "R$ 8.194",
+          "R$ 7.587"
+        ],
+        [
+          "Loja",
+          "Walmart direto, em estoque",
+          "Walmart direto, em estoque",
+          "Lenovo direto",
+          "Best Buy, compra não confirmada",
+          "B&H direto, em estoque",
+          "B&H direto, em estoque"
+        ],
+        [
+          "Processador",
+          "12 núcleos",
+          "8 núcleos, ~18.450",
+          "8 núcleos, ~17.211",
+          "14 núcleos",
+          "18 núcleos, 26.001",
+          "8 núcleos, 14.676"
+        ],
+        [
+          "Tela",
+          "16\" IPS 240 Hz, 100% sRGB, ~520 nits",
+          "15,3\" IPS, 62,5% sRGB, 300 nits",
+          "15,1\" OLED, 100% DCI-P3, 500 nits",
+          "15,3\" OLED, 100% sRGB, ~500 nits",
+          "igual ao branco",
+          "15,3\" OLED, 500 nits"
+        ],
+        [
+          "Piscar",
+          "não (medido na versão Intel)",
+          "sem medição",
+          "não (medido na versão Intel)",
+          "sim, sempre, 1.298 Hz",
+          "sim, sempre, 1.298 Hz",
+          "abaixo de 50%, 656 Hz"
+        ],
+        [
+          "Ruído em jogo",
+          "53,6 dB (Desempenho)",
+          "baixo a alto, sem medição em dB",
+          "39,6–50,1 dB (versão Intel)",
+          "52 dB (Desempenho)",
+          "52 dB",
+          "alto"
+        ],
+        [
+          "Calor",
+          "quente: 42 °C em cima",
+          "o mais frio: teclado 33,8 °C",
+          "teclado até 41,6 °C",
+          "42 °C em cima",
+          "42 °C em cima",
+          "sem medição"
+        ],
+        [
+          "Peso",
+          "2,23 kg",
+          "2,27–2,42 kg",
+          "1,9 kg",
+          "1,95 kg",
+          "1,95 kg",
+          "1,87 kg"
+        ],
+        [
+          "SSD",
+          "1 TB + 2ª entrada",
+          "1 TB + 2ª entrada",
+          "1 TB + 2ª",
+          "512 GB + 2ª (curta)",
+          "512 GB + 2ª (curta)",
+          "512 GB + 2ª"
+        ],
+        [
+          "Cor",
+          "cinza escuro",
+          "preto iridescente",
+          "preto",
+          "branco",
+          "preto (provável)",
+          "preto"
+        ],
+        [
+          "Ganha em",
+          "tela e piscar",
+          "silêncio e frio",
+          "OLED sem piscar e leveza",
+          "leveza e cor",
+          "processador",
+          "leveza e preço entre os Legion"
+        ]
+      ]
     },
     {
-     "nome": "Cyborg 15, Cyborg 17, Cyborg A15 (US$ 1.179–1.399)",
-     "texto": "Fora: placa presa a 55–70 W (fichas MSI), menos da metade dos outros."
+      "titulo": "MSI: o que há até o limite",
+      "itens": [
+        {
+          "nome": "Crosshair 16 (A16 HX) · 8840HX · 1 TB, US$ 1.199",
+          "url": "https://www.walmart.com/ip/20881124433",
+          "texto": "O melhor MSI e o 1º dos 16 GB (acima)."
+        },
+        {
+          "nome": "Crosshair Max 16 · Core Ultra 7 255HX · 1 TB, US$ 1.399",
+          "url": "https://www.walmart.com/ip/20881124432",
+          "texto": "R$ 8.491, R$ 9 abaixo do teto com o dólar de hoje; potência não levantada. Só se o processador pesar muito."
+        },
+        {
+          "nome": "Cyborg 15, Cyborg 17, Cyborg A15 (US$ 1.179–1.399)",
+          "texto": "Fora: placa presa a 55–70 W (fichas MSI), menos da metade dos outros."
+        },
+        {
+          "nome": "Katana 15 HX",
+          "texto": "Fora: em encomenda na Adorama (previsão 12/2026)."
+        }
+      ]
     },
     {
-     "nome": "Katana 15 HX",
-     "texto": "Fora: em encomenda na Adorama (previsão 12/2026)."
-    }
-   ]
-  },
-  {
-   "titulo": "Aero X16 32 GB: não voltou",
-   "paragrafos": [
-    "Walmart: US$ 1.879,99 (ficha lida 26/11). Best Buy: US$ 1.799 por terceiro, \"Unavailable\" no Chrome. Era US$ 1.299,99 até 15/11. Acima do limite de US$ 1.430; continua vigiado.",
-    "Nenhum 32 GB confiável cabe no limite hoje. O mais perto: Nitro V 16 32 GB/512 GB a US$ 1.419,99 no Walmart (R$ 8.932, kit com mouse), placa limitada a 85 W."
-   ]
-  },
-  {
-   "titulo": "Processadores",
-   "paragrafos": [
-    "Regra: specs e preço, não o ano. Cinebench R23, médias da lista da Notebookcheck lida em 28/10. \"1 núcleo\" é o que deixa o dia a dia rápido; \"vários\" só importa em trabalho pesado."
-   ],
-   "tabela": [
-    [
-     "Processador",
-     "Máquinas",
-     "Núcleos",
-     "1 núcleo",
-     "Vários"
-    ],
-    [
-     "Ryzen 9 8940HX",
-     "OMEN 16",
-     "16",
-     "1.917",
-     "32.521"
-    ],
-    [
-     "Core i7-14700HX",
-     "Hasee T8 Pro, Legion 5i",
-     "20",
-     "2.103",
-     "24.595"
-    ],
-    [
-     "Core i7-14650HX",
-     "Crosshair 16, Aurora 16X",
-     "16",
-     "1.963",
-     "24.455"
-    ],
-    [
-     "Ryzen 7 260",
-     "Nitro V 16S, Alienware 15",
-     "8",
-     "1.770",
-     "17.211"
-    ],
-    [
-     "Ryzen AI 7 350",
-     "Aero X16",
-     "8",
-     "1.958",
-     "16.014"
-    ],
-    [
-     "Core 7 240H",
-     "Nitro V 16",
-     "10",
-     "1.715",
-     "15.225"
-    ],
-    [
-     "Core i7-13620H",
-     "Hasee S8, Gaming A16",
-     "10",
-     "1.833",
-     "15.176"
-    ],
-    [
-     "Ryzen 7 250",
-     "LOQ",
-     "8",
-     "1.715",
-     "14.676"
-    ]
-   ]
-  },
-  {
-   "titulo": "Promoções",
-   "paragrafos": [
-    "Véspera da Black Friday. Dólar oficial 5,7446 (26/11): teto US$ 1.351, limite US$ 1.430.",
-    "Costco: Alienware 15.3 RTX 5060 16 GB/1 TB a US$ 1.099,99 até 30/11, só para sócio; potência da placa não publicada.",
-    "Suspeito, não comprar: Legion Y9000P de 32 GB no AliExpress a R$ 4.607."
-   ]
-  },
-  {
-   "titulo": "Custo desta atualização",
-   "paragrafos": [
-    "26/11/2026: janela de 5 h de 2% para 13% (+11 pontos); semanal de 33% para 34% (+1). Tempo total 34 min (16:09–16:43): Chrome 9 min, script 23 min (em paralelo com a pesquisa), análise e publicação 5 min. Custou mais que o normal na janela de 5 h por causa da pesquisa nova (análises da Notebookcheck do Legion 5i e do Crosshair). O número do /usage é inteiro e da conta toda."
-   ]
-  }
- ],
- "avaliacoes": {
-  "pn:1VH93USC64AH:32gb": {
-   "veredito": "Era a melhor opção",
-   "por_que": "A oferta de US$ 1.299,99 em venda direta da Best Buy acabou em 15/11: agora US$ 1.529 por terceiro na Best Buy e US$ 1.470,30 no Walmart, acima do limite. Volta se o preço voltar.",
-   "fortes": [
-    "US$ 1.299,99, R$ 8.045, R$ 455 abaixo do teto",
-    "Tela 2560×1600, 403 nits, 96% sRGB, sem piscar (medida na versão 5070)",
-    "Silencioso parado (23,9 dB) e teclado frio (26,6 °C)",
-    "1 TB, venda direta da Best Buy e 1,97 kg"
-   ],
-   "fracos": [
-    "Placa limitada: 85 W medidos na versão 5070; na 5060 o valor não está provado",
-    "Processador forte no dia a dia, mas mediano em trabalho pesado",
-    "2ª entrada de SSD mais lenta",
-    "Estoque nos EUA não confirmado em 13/11",
-    "Você não é fã do modelo"
-   ]
-  },
-  "pn:ANV16S-41-R2AJ:32gb": {
-   "veredito": "Era a melhor opção",
-   "por_que": "Não apareceu nos dados de 13/11; em 11/11 custava US$ 1.399,99, hoje acima do teto com o dólar a 5,65.",
-   "fortes": [
-    "32 GB e 1 TB por R$ 301 a mais que o Nitro V 16 com 512 GB",
-    "Processador melhor que o do Nitro V 16 (17.211 contra 15.225 em vários núcleos)",
-    "Amazon direto"
-   ],
-   "fracos": [
-    "Placa limitada a 85 W",
-    "Tela 1920×1200 sem brilho medido",
-    "Sem medição de ruído em uso leve nem de teclado",
-    "Carregador de 135 W; comentários relatam gasto de bateria em jogo, sem medição",
-    "R$ 60 acima do teto em 11/11 (dólar a 5,584)"
-   ]
-  },
-  "sp:hasee|hasee t8 pro|i7-14700hx|5060|32gb|1tb|alta": {
-   "veredito": "Mais potência com 32 GB",
-   "por_que": "Reúne processador forte, placa no máximo e tela 2,5K com 32 GB, mas é a opção de maior risco.",
-   "fortes": [
-    "i7-14700HX: 24.595 pontos, bem acima do Aero",
-    "RTX 5060 a 115 W (análise chinesa)",
-    "Tela 2560×1600 180 Hz, 100% sRGB pelo anúncio"
-   ],
-   "fracos": [
-    "Vendedor de terceiros, sem garantia no Brasil",
-    "Sem teste independente de ruído, teclado ou tela",
-    "2,6 kg",
-    "R$ 474 acima do teto (dólar a 5,65)"
-   ],
-   "ordem": 2
-  },
-  "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5070-laptop-gpu-intel-core-i7-13620h-fhd-32gb-memory-1tb-ssd/p/2WC-004U-00064": {
-   "veredito": "Única 5070 de 32 GB perto do teto",
-   "por_que": "Está aqui pela placa: RTX 5070 a 115 W com 32 GB. Só vale se jogo pesar mais que o resto.",
-   "fortes": [
-    "RTX 5070 a 115 W, segundo o anúncio",
-    "32 GB e 1 TB"
-   ],
-   "fracos": [
-    "Vendedor de terceiros, sem garantia no Brasil",
-    "Nenhum teste independente",
-    "Tela 1920×1080, 15,6\"",
-    "Processador comum (15.176 pontos)",
-    "R$ 48 acima do teto"
-   ],
-   "ordem": 5
-  },
-  "solo:https://www.newegg.com/msi-16/p/2WC-000C-0JUC1": {
-   "veredito": "Crosshair já com 32 GB",
-   "por_que": "É o visual que você gostou, sem comprar memória. O preço só existe porque um revendedor trocou a memória.",
-   "fortes": [
-    "i7-14650HX: 24.455 pontos, contra 16.014 do Aero",
-    "RTX 5060 a 115 W, contra 85 W do Aero",
-    "Tela 2560×1600 240 Hz",
-    "32 GB e 1 TB"
-   ],
-   "fracos": [
-    "Provável upgrade do revendedor: pode afetar a garantia de fábrica",
-    "Hubitx Tech, vendedor de terceiros com só 5 avaliações",
-    "Ventoinha alta nas análises, sem medição de ruído ou teclado",
-    "Tela sem medição de brilho e cor",
-    "2,3 kg, contra 1,97 kg do Aero",
-    "R$ 297 acima do teto"
-   ],
-   "ordem": 3
-  },
-  "pn:E14WFK-036US:16gb": {
-   "veredito": "Melhor preço entre os 16 GB",
-   "por_que": "Processador bem superior e placa no máximo por quase R$ 1.100 abaixo do teto, em venda direta.",
-   "fortes": [
-    "i7-14650HX: 24.455 pontos",
-    "RTX 5060 a 115 W pela ficha da MSI",
-    "Tela 2560×1600 240 Hz",
-    "Walmart direto"
-   ],
-   "fracos": [
-    "16 GB em 2×8, e subir para 32 GB custa cerca de R$ 2.850",
-    "SSD de 512 GB; 2ª entrada ainda como provável",
-    "Ventoinha alta nas análises, tela sem medição"
-   ]
-  },
-  "sp:acer|nitro 16s ai|ryzen ai 7 350|5060|16gb|1tb|fhd": {
-   "veredito": "Melhor Nitro em potência",
-   "por_que": "Entrou a seu pedido: placa no máximo, 1 TB e bateria longa. Não confundir com os Nitro V, mais fracos.",
-   "fortes": [
-    "RTX 5060 a 115 W (tabela Acer)",
-    "Tela 1920×1200, 400 nits, 100% sRGB pelo anúncio",
-    "Bateria de cerca de 6 h no vídeo do ThinkView",
-    "Venda direta da Amazon a R$ 8.546, quando há estoque"
-   ],
-   "fracos": [
-    "16 GB",
-    "Processador mediano em trabalho pesado",
-    "Barulhento com ventoinha no máximo (ThinkView)",
-    "O menor preço é de vendedor de terceiros",
-    "Em 13/11, US$ 1.419,99, R$ 288 acima do teto"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=4IPtQFloK-4",
-     "titulo": "A Gaming Laptop with Crazy Battery Life - Acer Nitro 16s AI Propanel Review",
-     "canal": "ThinkView",
-     "data": "30/09/2025",
-     "duracao": "7:39",
-     "obs": "em inglês; o vídeo citado na avaliação (bateria ~6 h)"
-    }
-   ]
-  },
-  "sp:lenovo|legion 5i|i7-14700hx|5060|16gb|1tb|alta": {
-   "veredito": "Mais equilibrado entre os 16 GB",
-   "por_que": "É o de 16 GB com mais medições boas, e venda direta. Tirou o OMEN 16 da lista pelo mesmo preço.",
-   "fortes": [
-    "i7-14700HX: 24.595 pontos",
-    "RTX 5060 a 115 W (medido na versão 5070)",
-    "Parado 24–28 dB; teclado 29,4 °C parado",
-    "Tela 2560×1600 sem piscar, 1,9 kg, 2ª entrada de SSD livre",
-    "Walmart direto"
-   ],
-   "fracos": [
-    "16 GB",
-    "15,1\"",
-    "R$ 398 acima do teto"
-   ]
-  },
-  "solo:https://www.amazon.com/dp/B0FRNMC7G1": {
-   "veredito": "5070 mais barata em tela 2,5K",
-   "por_que": "Está aqui pela tela 2560×1600 e pela RTX 5070, mas com placa limitada a 85 W.",
-   "fortes": [
-    "RTX 5070",
-    "Tela 2560×1600 180 Hz pelo título"
-   ],
-   "fracos": [
-    "Placa limitada a 85 W",
-    "16 GB e 512 GB",
-    "Vendedor de terceiros (SPTT LLC), 1 unidade em 01/11",
-    "Em 13/11: US$ 1.429, R$ 8.844, acima do teto"
-   ]
-  },
-  "pn:ANV16-72-73C7:32gb": {
-   "veredito": "Único 32 GB dentro do teto",
-   "por_que": "Voltou à lista com a saída do Aero: é o 32 GB mais barato, com 2ª entrada de SSD livre para compensar os 512 GB.",
-   "fortes": [
-    "R$ 8.254, dentro do teto",
-    "32 GB de fábrica em 2 pentes",
-    "2ª entrada de SSD livre e vazia",
-    "Mesma placa do Nitro V 16S"
-   ],
-   "fracos": [
-    "SSD de 512 GB",
-    "Processador mais fraco (15.225 pontos em vários núcleos)",
-    "Placa limitada a 85 W",
-    "Tela 1920×1200 sem brilho medido",
-    "Vendido pela Newegg (no Walmart, também via Newegg)"
-   ],
-   "ordem": 2
-  },
-  "sp:asus|strix g16|ryzen 9 9955hx|5060|16gb|1tb|fhd": {
-   "veredito": "Mais potência entre os 16 GB",
-   "por_que": "US$ 1.399 no Walmart direto (R$ 8.800, R$ 300 acima do teto): processador de 16 núcleos e 115 W, mas 2,5 kg e tela sem medição. Só se o processador pesar muito.",
-   "fortes": [
-    "RTX 5060 a 115 W (ASUS EUA), contra 85 W dos Nitro e do Aero",
-    "Ryzen 9 9955HX, 16 núcleos",
-    "1 TB e 2ª entrada de SSD (ficha ASUS)",
-    "Memória até 64 GB, 2 entradas",
-    "Walmart direto"
-   ],
-   "fracos": [
-    "16 GB num pente só",
-    "R$ 54 acima do teto",
-    "Tela 1920×1200 sem brilho publicado",
-    "2,50 kg",
-    "Ruído só aproximado (outra versão, 41–54 dB em carga)",
-    "Estoque não conferido"
-   ],
-   "ordem16": 10,
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=Qd-SXvTEjbk",
-     "titulo": "ASUS Strix G16 (2025) Review - Intel or AMD? Don't Choose Wrong!",
-     "canal": "Jarrod'sTech",
-     "data": "20/10/2025",
-     "duracao": "30:08",
-     "obs": "em inglês"
+      "titulo": "Aero X16 32 GB: não voltou",
+      "paragrafos": [
+        "Não apareceu em nenhuma loja lida em 29/11. Em 26/11: Walmart US$ 1.879,99; Best Buy US$ 1.799 por terceiro. Era US$ 1.299,99 até 15/11. Continua vigiado.",
+        "Nenhum 32 GB visto hoje cabe no limite. O Nitro V 16 32 GB/512 GB de US$ 1.419,99 no Walmart (R$ 8.619 com o dólar de hoje, kit com mouse, placa limitada a 85 W) é de 26/11 e não apareceu na busca de hoje. O Cyborg 15 de 32 GB/1 TB custa US$ 1.549 na Adorama, acima do limite."
+      ]
     },
     {
-     "url": "https://www.youtube.com/watch?v=fjfXtXJMsvY",
-     "titulo": "A RTX 5060 do ROG STRIX G16 2025 superou a RTX 4070 nos NOTEBOOKS GAMERS?",
-     "canal": "Lucas Ishii",
-     "data": "16/07/2025",
-     "duracao": "38:34",
-     "obs": "em português"
-    }
-   ]
-  },
-  "sp:acer|nitro v 16|core 7 240h|5060|32gb|512gb|fhd": {
-   "veredito": "32 GB mais barato (acima do teto)",
-   "por_que": "Com a saída do Aero, é o 32 GB mais barato: US$ 1.399,99 no Walmart, R$ 164 acima do teto. A 2ª entrada de SSD livre compensa os 512 GB.",
-   "fortes": [
-    "32 GB sem comprar memória",
-    "2ª entrada de SSD livre",
-    "US$ 1.399,99, o menor preço entre os 32 GB"
-   ],
-   "fracos": [
-    "R$ 8.664, R$ 164 acima do teto",
-    "Placa limitada a 85 W",
-    "Tela 1920×1200 e processador mediano em trabalho pesado",
-    "Vendedor de terceiros no Walmart (CR20 Electronics); estoque não conferido por mim"
-   ],
-   "ordem": 1
-  },
-  "solo:https://www.amazon.com/dp/B0DZZWMB2L": {
-   "veredito": "Saiu da faixa em 22/11",
-   "por_que": "Subiu para US$ 1.578,95 na Amazon (era US$ 1.179,99). Volta ao 1º lugar se o preço voltar.",
-   "fortes": [
-    "US$ 1.179,99, R$ 7.609, Amazon direto",
-    "RTX 5060 a 115 W (ASUS EUA)",
-    "i7-14650HX, 24.455 pontos em vários núcleos",
-    "1 TB, 2ª entrada de SSD, memória ampliável até 64 GB",
-    "Parado: 24–30 dB e teclado a 25,8 °C (outra versão do chassi)"
-   ],
-   "fracos": [
-    "2,5 kg",
-    "Tela 1920×1200, brilho não publicado",
-    "Até 54 dB em jogo",
-    "Avaliações na Amazon (19/11): 4,4/5 em 654, 10% com 1–2 estrelas; relatos repetidos de placa-mãe morta (sem ligar), superaquecimento, Wi-Fi/Bluetooth que somem, travamento com som, e suporte da ASUS lento. Garantia é nos EUA."
-   ]
-  },
-  "pn:83Q70068US:16gb": {
-   "veredito": "Legion mais barato em estoque; pisca menos vezes, mas mais devagar",
-   "ordem16": 6,
-   "por_que": "Potência máxima e OLED num corpo de 1,87 kg; a tela pisca em brilho baixo.",
-   "fortes": [
-    "US$ 1.249,99, R$ 8.060, B&H",
-    "RTX 5060 a 115 W (ficha oficial Lenovo, 15AHP11)",
-    "OLED 2560×1600 165 Hz, 500 nits, 100% DCI-P3",
-    "2 entradas de memória (máx. oficial 32 GB) e 2 de SSD M.2 2280 PCIe 4.0 (ficha oficial)",
-    "1,87 kg",
-    "Fonte de 245 W, bateria 80 Wh"
-   ],
-   "fracos": [
-    "Tela pisca a 656 Hz de 50% de brilho para baixo (Notebookcheck, 15AGP11), apesar do selo \"Flicker Free\" da ficha",
-    "Barulhento em jogo",
-    "Ryzen 7 250 mediano (8 núcleos, 14.676)",
-    "512 GB"
-   ],
-   "bom_para": "quem quer Legion leve, em estoque, e usa a tela acima de 50% de brilho",
-   "ficha": {
-    "Preço": "US$ 1.249,99 · com 9,5% US$ 1.368,74 · R$ 7.863, B&H direto, \"In Stock\" (ficha lida 26/11)",
-    "Processador": "Ryzen 7 250, 8 núcleos, 14.676 pontos: o mais fraco dos três Legion",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15AHP11)",
-    "Tela": "OLED 15,3\" 2560×1600 165 Hz, 500 nits, 100% DCI-P3",
-    "Piscar da tela": "Pisca a 656 Hz de 50% de brilho para baixo (Notebookcheck, 15AGP11), apesar do selo \"Flicker Free\"",
-    "Ruído": "Barulhento em jogo (Notebookcheck)",
-    "Calor": "Não medido neste modelo",
-    "Bateria": "80 Wh",
-    "Peso": "1,87 kg + carregador de 245 W",
-    "Ampliar": "2 entradas de memória (máx. 32 GB) e 2 de SSD M.2 2280 (ficha Lenovo)",
-    "Cor": "Preto (Eclipse Black)",
-    "Loja e garantia": "B&H direto; garantia Lenovo nos EUA"
-   },
-   "comparado": "Contra os Legion 5i: mesmo corpo; mais barato e mais leve, processador bem mais fraco. A tela pisca só abaixo de 50%, mas em frequência mais baixa (656 × 1.298 Hz), o que costuma incomodar mais quem é sensível.",
-   "fontes": [
-    "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=tpGsxyqR794",
-     "titulo": "Lenovo Legion 5a (2026) Gen 11 REVIEW - A Great All-Round Gaming Laptop! (With some flaws...)",
-     "canal": "Crimson Tech",
-     "data": "11/03/2026",
-     "duracao": "14:38",
-     "obs": "em inglês; mesmo modelo"
-    }
-   ]
-  },
-  "sp:lenovo|loq 15|ryzen 7 250|5060|16gb|512gb|fhd": {
-   "veredito": "Potência máxima mais barata, em 4 lojas",
-   "ordem16": 7,
-   "por_que": "115 W por R$ 7.416, mas é barulhento e quente.",
-   "fortes": [
-    "US$ 1.149,99 em Walmart, Amazon, Target e Best Buy",
-    "RTX 5060 a 115 W",
-    "Tela sem piscar",
-    "2ª entrada de SSD"
-   ],
-   "fracos": [
-    "43–48 dB parado no modo Desempenho",
-    "Teclado até 49 °C em jogo",
-    "2,4 kg, tela de 300 nits",
-    "512 GB"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=JcUQZQFTWhA",
-     "titulo": "LOQ 15 Review - A HUGE Late 2025 Update w/ RTX 5060",
-     "canal": "Hardware Canucks",
-     "data": "16/11/2025",
-     "duracao": "18:19",
-     "obs": "em inglês"
-    }
-   ]
-  },
-  "sp:gigabyte|aero x16|ryzen ai 7 350|5060|16gb|512gb|alta": {
-   "veredito": "Alternativa leve, silenciosa e com tela melhor",
-   "ordem16": 8,
-   "por_que": "Perde em potência para os de 115 W, mas ganha em peso, tela e ruído; tela sem piscar.",
-   "fortes": [
-    "US$ 1.239, R$ 7.990",
-    "1,97 kg (Strix 2,5 kg)",
-    "Tela 2560×1600, 403 nits, 96% sRGB, sem piscar (versão 5070)",
-    "Parado 23,9 dB e teclado 26,6 °C",
-    "2 entradas de memória e 2ª de SSD"
-   ],
-   "fracos": [
-    "Placa limitada: 85 W medidos na versão 5070",
-    "512 GB (a 2ª entrada é mais lenta, PCIe 4.0 x2)",
-    "Vendedor de terceiros na Amazon (Prime Distributor Global)"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=de2hDaZqfKI",
-     "titulo": "Gigabyte Aero X16 (2025) Review - The Stealthy Option",
-     "canal": "Jarrod'sTech",
-     "data": "01/07/2025",
-     "duracao": "16:48",
-     "obs": "em inglês"
-    }
-   ]
-  },
-  "solo:https://www.walmart.com/ip/20106954575": {
-   "veredito": "O mais silencioso e frio pelo mesmo preço; tela fraca",
-   "ordem16": 2,
-   "por_que": "O design que você gostou, com placa a 115 W, 1 TB e venda direta a US$ 1.199. Fica atrás do Crosshair só pela tela: cores pálidas e pouco brilho.",
-   "bom_para": "quem prioriza silêncio e teclado frio e não liga muito para cor de tela",
-   "ficha": {
-    "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542, Walmart direto (\"IN_STOCK\" lido na ficha hoje)",
-    "Processador": "Ryzen 7 8745HX, 8 núcleos; ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha HP Japão, mesma série 15-gb0000 e processador)",
-    "Tela": "15,3\" 1920×1200 (vendido como \"2K\"), 165 Hz, 300 nits, 62,5% sRGB (ficha HP): cores pálidas",
-    "Piscar da tela": "Não medido nesta tela (IPS; não achei teste). Risco desconhecido",
-    "Ruído": "Parado 25 dB (Notebookcheck, versão RTX 5070 do mesmo corpo); em jogo as análises divergem: \"baixo e grave\" (HotHardware) × \"alto\" (Tom's Guide)",
-    "Calor": "Teclado até 33,8 °C em carga (Notebookcheck, versão 5070): o mais frio da lista",
-    "Bateria": "70 Wh; ~16 h de vídeo na versão 5070 (HotHardware); Tom's Guide reclamou da bateria em outra versão",
-    "Peso": "2,27–2,42 kg (ficha HP)",
-    "Ampliar": "2 entradas de memória e 2ª entrada de SSD",
-    "Cor": "Preto iridescente (título do Walmart); não há branco",
-    "Loja e garantia": "Walmart direto; garantia HP nos EUA; só 14 avaliações no Walmart"
-   },
-   "comparado": "Contra o Crosshair (mesmo preço): mais silencioso e frio, design que você gostou; perde feio em tela e em processador. Contra o Legion 5i branco (US$ 1 a mais): o Legion é mais leve e tem tela muito melhor, mas OLED que pisca e 512 GB.",
-   "fortes": [
-    "RTX 5060 a 115 W (ficha HP)",
-    "Parado 25 dB, teclado até 33,8 °C",
-    "1 TB e 2ª entrada de SSD",
-    "Walmart direto",
-    "Design que você gostou"
-   ],
-   "fracos": [
-    "Tela 62,5% sRGB e 300 nits",
-    "Piscar da tela não medido",
-    "Processador de 8 núcleos",
-    "2,3–2,4 kg"
-   ],
-   "fontes": [
-    "https://www.notebookcheck.net/HP-HyperX-Omen-15-ga0000-Reviews-and-Specs.1390281.0.html",
-    "https://hothardware.com/reviews/hp-hyperx-omen-15-gaming-laptop-review?page=3",
-    "https://www.tomsguide.com/computing/gaming-laptops/hyperx-omen-15-review"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=G_bOz8dhsu0",
-     "titulo": "HP HyperX Omen 15 (2026) Review - Cool & Quiet, at a Cost",
-     "canal": "Jarrod'sTech",
-     "data": "21/08/2026",
-     "duracao": "25:10",
-     "obs": "em inglês; mesmo corpo, testes de ruído e calor"
-    }
-   ]
-  },
-  "sp:dell|alienware 15.3\"|ryzen 7 260|5060|16gb|1tb|fhd": {
-   "veredito": "Mais barato com 1 TB, potência desconhecida",
-   "ordem16": 9,
-   "por_que": "US$ 1.099,99 na Costco (Black Friday, só sócio), mas a potência da placa não foi achada e a memória vem em pente único.",
-   "fortes": [
-    "US$ 1.099,99, R$ 7.093, Costco direto, \"In Stock\" (ficha lida 22/11)",
-    "1 TB",
-    "Ryzen 7 260, ~17.211 pontos"
-   ],
-   "fracos": [
-    "Potência da RTX 5060 não publicada (a 5050 roda a 95 W)",
-    "Memória 1×16 GB, pente único (ficha Dell)",
-    "Tela 1920×1200, 300 nits",
-    "2,2 kg",
-    "Exige ser sócio da Costco; preço até 30/11",
-    "Entradas de SSD não confirmadas"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=-5mcKMtkUuA",
-     "titulo": "Alienware's Cheapest Gaming Laptop - Alienware 15 (2026) Review",
-     "canal": "Jarrod'sTech",
-     "data": "24/06/2026",
-     "duracao": "20:39",
-     "obs": "em inglês"
-    }
-   ]
-  },
-  "sp:lenovo|legion 5i|core 7 245hx|5060|16gb|512gb|alta": {
-   "veredito": "O branco: mais leve e bonito, mas a tela pisca",
-   "ordem16": 4,
-   "por_que": "É o Legion branco (Glacier White) que você viu: US$ 1.199,99 na Best Buy, modelo 83VK0068US. Potência máxima, OLED e 1,95 kg. Em 26/11 a ficha mostra \"Unavailable\" no Chrome (loja de Porto Rico, não prova falta nos EUA) e \"Reviews coming soon\": conferir na Best Buy antes.",
-   "bom_para": "quem quer o notebook mais leve e bonito, e tolera tela que pisca",
-   "ficha": {
-    "Preço": "US$ 1.199,99 · com 9,5% US$ 1.313,99 · R$ 7.548, Best Buy",
-    "Processador": "Core 7 245HX, 14 núcleos (ficha Lenovo); mais fraco que o 251HX de 18",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15IAX11)",
-    "Tela": "OLED 15,3\" 2560×1600 165 Hz; medida: 495 nits de média, 100% sRGB, HDR até 1.076 nits; muito reflexiva",
-    "Piscar da tela": "Pisca em todos os níveis de brilho: 1.298 Hz, 25% de amplitude (Notebookcheck, Legion 5 15IAX11). Para quem é sensível, é o ponto fraco principal",
-    "Ruído": "Parado 22,8–26,6 dB; jogando 52 dB no modo Desempenho (Notebookcheck, versão RTX 5070)",
-    "Calor": "Em carga, parte de cima até 42,2 °C, embaixo 49 °C (versão 5070)",
-    "Bateria": "80 Wh; \"autonomia longa\" com a placa integrada (Notebookcheck, sem número de horas)",
-    "Peso": "1,95 kg + carregador de 245 W (664 g)",
-    "Ampliar": "2 entradas de memória e 2 de SSD (uma só aceita SSD curto, 42 mm)",
-    "Cor": "Branco Glacier White (pintura especial, ficha Lenovo)",
-    "Loja e garantia": "Best Buy; vendedor não confirmado; garantia Lenovo nos EUA"
-   },
-   "comparado": "Contra o Legion 5i 251HX (US$ 150 a mais, preto): mesmo corpo e tela; o 251HX tem processador mais forte e está em estoque na B&H. Contra o Legion 5a (US$ 50 a mais): o 5a só pisca abaixo de 50% de brilho, mas a 656 Hz; tem processador mais fraco (8 núcleos).",
-   "fortes": [
-    "Branco",
-    "1,95 kg, o mais leve dos de 115 W",
-    "OLED 100% sRGB, ~500 nits",
-    "115 W",
-    "2 entradas de memória e de SSD"
-   ],
-   "fracos": [
-    "Tela pisca em todos os níveis (1.298 Hz)",
-    "512 GB",
-    "Compra não confirmada hoje (\"Unavailable\" no Chrome, sem avaliações)",
-    "Ventoinha alta no modo Desempenho",
-    "Tela muito reflexiva"
-   ],
-   "fontes": [
-    "https://www.notebookcheck.net/Lenovo-Legion-5-15IAX11-review-Optimized-for-1440p-gaming.1380978.0.html",
-    "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=FVCFh9ci4vc",
-     "titulo": "The Legion 5 got Better and Worse in 2026 - Choose Carefully",
-     "canal": "Jarrod'sTech",
-     "data": "11/09/2026",
-     "duracao": "22:50",
-     "obs": "em inglês; Legion 5i de 2026, mesmo corpo"
-    }
-   ]
-  },
-  "sp:msi|crosshair 16|ryzen 7 8840hx|5060|16gb|1tb|alta": {
-   "veredito": "Melhor dos 16 GB: tela boa e sem piscar",
-   "ordem16": 1,
-   "por_que": "Mesmo preço do OMEN (US$ 1.199, Walmart direto, \"IN_STOCK\" lido na ficha hoje), com a mesma potência de placa e 1 TB, mas com tela muito melhor e medida sem piscar. Perde para o OMEN em barulho e calor no jogo.",
-   "bom_para": "quem quer a melhor tela sem piscar pelo menor preço e aceita ventoinha alta quando joga",
-   "ficha": {
-    "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542 (dólar 5,7446 de 26/11), R$ 958 abaixo do teto",
-    "Processador": "Ryzen 7 8840HX, 12 núcleos / 24 linhas, até 5,1 GHz (ficha MSI E8WFK-053US)",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha MSI); a versão Intel do mesmo corpo usou ~112 W em jogo no modo Desempenho (Notebookcheck)",
-    "Tela": "16\" 2560×1600, 240 Hz, 100% DCI-P3 (ficha MSI); na versão Intel medida: 523 nits de média, 100% sRGB, contraste 886:1",
-    "Piscar da tela": "Não detectado na versão Intel do mesmo corpo (Notebookcheck, painel MNG007DA6-1). Neste modelo AMD não há medição: a ficha traz a mesma especificação de tela",
-    "Ruído": "Parado 26 dB; jogando 49,9 dB (Equilibrado), 53,6 dB (Desempenho), 58,6 dB no máximo (versão Intel)",
-    "Calor": "Em jogo, parte de cima até 42,4 °C (média 34,5 °C); apoio das mãos até 29,6 °C (versão Intel)",
-    "Bateria": "80 Wh; cerca de 6 h navegando no Wi-Fi com a placa integrada (versão Intel)",
-    "Peso": "2,23 kg + carregador de 240 W (725 g)",
-    "Ampliar": "2 entradas de memória (vem 2×8 GB) e 2 entradas de SSD M.2 2280 (versão Intel do corpo; nesta, \"provável\")",
-    "Cor": "Cinza escuro (Cosmo Gray nas fichas da linha); não há branco",
-    "Loja e garantia": "Walmart direto; garantia MSI nos EUA"
-   },
-   "comparado": "Contra o OMEN 15 (mesmo preço): ganha em tela (100% sRGB e ~520 nits contra 62,5% sRGB e 300 nits) e em processador (12 × 8 núcleos); perde em silêncio e calor no jogo e pesa quase o mesmo. Contra os Legion: telas IPS sem piscar contra OLED que pisca; os Legion são mais leves (1,87–1,95 kg).",
-   "fortes": [
-    "RTX 5060 a 115 W",
-    "Tela 2560×1600 240 Hz, 100% sRGB, sem piscar (medida na versão Intel)",
-    "1 TB, 2 entradas de memória e de SSD",
-    "Walmart direto, em estoque na ficha"
-   ],
-   "fracos": [
-    "Barulhento em jogo (até 53,6 dB no modo Desempenho)",
-    "Superfície quente em jogo (42 °C em cima)",
-    "Bateria mediana (~6 h)",
-    "Plástico que marca dedo",
-    "Medições são da versão Intel do mesmo corpo"
-   ],
-   "fontes": [
-    "https://storage-asset.msi.com/specSheet/us/nb/Crosshair%20A16%20HX%20E8WFK-053US.pdf",
-    "https://www.notebookcheck.net/MSI-Crosshair-16-HX-E14WFK-laptop-review-Core-gaming-without-the-extras.1433424.0.html"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=OyGUY7g8mHs",
-     "titulo": "MSI Crosshair A16 HX Hands On Review - This 16 Core RYZEN Laptop Is FAST",
-     "canal": "ETA PRIME",
-     "data": "12/09/2026",
-     "duracao": "10:43",
-     "obs": "em inglês; mesmo corpo com Ryzen 9 8940HX; patrocinado por MSI e AMD"
+      "titulo": "Processadores",
+      "paragrafos": [
+        "Regra: specs e preço, não o ano. Cinebench R23, médias da lista da Notebookcheck lida em 28/10. \"1 núcleo\" é o que deixa o dia a dia rápido; \"vários\" só importa em trabalho pesado."
+      ],
+      "tabela": [
+        [
+          "Processador",
+          "Máquinas",
+          "Núcleos",
+          "1 núcleo",
+          "Vários"
+        ],
+        [
+          "Ryzen 9 8940HX",
+          "OMEN 16",
+          "16",
+          "1.917",
+          "32.521"
+        ],
+        [
+          "Core i7-14700HX",
+          "Hasee T8 Pro, Legion 5i",
+          "20",
+          "2.103",
+          "24.595"
+        ],
+        [
+          "Core i7-14650HX",
+          "Crosshair 16, Aurora 16X",
+          "16",
+          "1.963",
+          "24.455"
+        ],
+        [
+          "Ryzen 7 260",
+          "Nitro V 16S, Alienware 15",
+          "8",
+          "1.770",
+          "17.211"
+        ],
+        [
+          "Ryzen AI 7 350",
+          "Aero X16",
+          "8",
+          "1.958",
+          "16.014"
+        ],
+        [
+          "Core 7 240H",
+          "Nitro V 16",
+          "10",
+          "1.715",
+          "15.225"
+        ],
+        [
+          "Core i7-13620H",
+          "Hasee S8, Gaming A16",
+          "10",
+          "1.833",
+          "15.176"
+        ],
+        [
+          "Ryzen 7 250",
+          "LOQ",
+          "8",
+          "1.715",
+          "14.676"
+        ]
+      ]
     },
     {
-     "url": "https://www.youtube.com/watch?v=WumTdFOV5n4",
-     "titulo": "I Spent Time With the MSI Crosshair A16 HX - Here's My Verdict",
-     "canal": "Tyron Tech",
-     "data": "16/11/2026",
-     "duracao": "7:02",
-     "obs": "em inglês; mesmo modelo, canal pequeno"
-    }
-   ]
-  },
-  "sp:hp|hyperx omen 15|ryzen 7 8745hx|5060|16gb|1tb|fhd": {
-   "veredito": "Mesmo OMEN 15, outra página do Walmart",
-   "por_que": "O design que você gostou, com placa a 115 W, 1 TB e venda direta a US$ 1.199. Fica atrás do Crosshair só pela tela: cores pálidas e pouco brilho.",
-   "bom_para": "quem prioriza silêncio e teclado frio e não liga muito para cor de tela",
-   "ficha": {
-    "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542, Walmart direto (\"IN_STOCK\" lido na ficha hoje)",
-    "Processador": "Ryzen 7 8745HX, 8 núcleos; ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha HP Japão, mesma série 15-gb0000 e processador)",
-    "Tela": "15,3\" 1920×1200 (vendido como \"2K\"), 165 Hz, 300 nits, 62,5% sRGB (ficha HP): cores pálidas",
-    "Piscar da tela": "Não medido nesta tela (IPS; não achei teste). Risco desconhecido",
-    "Ruído": "Parado 25 dB (Notebookcheck, versão RTX 5070 do mesmo corpo); em jogo as análises divergem: \"baixo e grave\" (HotHardware) × \"alto\" (Tom's Guide)",
-    "Calor": "Teclado até 33,8 °C em carga (Notebookcheck, versão 5070): o mais frio da lista",
-    "Bateria": "70 Wh; ~16 h de vídeo na versão 5070 (HotHardware); Tom's Guide reclamou da bateria em outra versão",
-    "Peso": "2,27–2,42 kg (ficha HP)",
-    "Ampliar": "2 entradas de memória e 2ª entrada de SSD",
-    "Cor": "Preto iridescente (título do Walmart); não há branco",
-    "Loja e garantia": "Walmart direto; garantia HP nos EUA; só 14 avaliações no Walmart"
-   },
-   "comparado": "Contra o Crosshair (mesmo preço): mais silencioso e frio, design que você gostou; perde feio em tela e em processador. Contra o Legion 5i branco (US$ 1 a mais): o Legion é mais leve e tem tela muito melhor, mas OLED que pisca e 512 GB.",
-   "fortes": [
-    "RTX 5060 a 115 W (ficha HP)",
-    "Parado 25 dB, teclado até 33,8 °C",
-    "1 TB e 2ª entrada de SSD",
-    "Walmart direto",
-    "Design que você gostou"
-   ],
-   "fracos": [
-    "Tela 62,5% sRGB e 300 nits",
-    "Piscar da tela não medido",
-    "Processador de 8 núcleos",
-    "2,3–2,4 kg"
-   ],
-   "fontes": [
-    "https://www.notebookcheck.net/HP-HyperX-Omen-15-ga0000-Reviews-and-Specs.1390281.0.html",
-    "https://hothardware.com/reviews/hp-hyperx-omen-15-gaming-laptop-review?page=3",
-    "https://www.tomsguide.com/computing/gaming-laptops/hyperx-omen-15-review"
-   ]
-  },
-  "solo:https://www.bhphotovideo.com/c/product/1998991-REG/lenovo_83vk002dus_15_3_legion_5_laptop.html": {
-   "veredito": "O Legion mais forte, em estoque",
-   "ordem16": 5,
-   "por_que": "Mesmo corpo do Legion branco, com processador de 18 núcleos (o mais forte dos 16 GB até o limite), em estoque na B&H. Tela OLED que pisca.",
-   "bom_para": "quem quer o processador mais forte num corpo leve e tolera tela que pisca",
-   "ficha": {
-    "Preço": "US$ 1.349,99 · com 9,5% US$ 1.478,24 · R$ 8.492, B&H direto, \"In Stock\" (ficha lida 26/11), R$ 8 abaixo do teto",
-    "Processador": "Core Ultra 7 251HX, 18 núcleos; 26.001 pontos no Cinebench R23 (Notebookcheck): o maior da lista",
-    "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15IAX11)",
-    "Tela": "OLED 15,3\" 2560×1600 165 Hz; 495 nits, 100% sRGB, HDR até 1.076 nits; muito reflexiva",
-    "Piscar da tela": "Pisca em todos os níveis de brilho: 1.298 Hz, 25% de amplitude (Notebookcheck, Legion 5 15IAX11). Para quem é sensível, é o ponto fraco principal",
-    "Ruído": "Parado 22,8–26,6 dB; jogando 52 dB no modo Desempenho (versão 5070)",
-    "Calor": "Em cima até 42,2 °C, embaixo 49 °C em carga",
-    "Bateria": "80 Wh; \"autonomia longa\" com a placa integrada",
-    "Peso": "1,95 kg + carregador de 245 W",
-    "Ampliar": "2 entradas de memória e 2 de SSD (uma de 42 mm)",
-    "Cor": "Não informada na B&H (provável preto)",
-    "Loja e garantia": "B&H direto; garantia Lenovo nos EUA"
-   },
-   "comparado": "Contra o branco (US$ 150 a menos): só ganha em processador (18 × 14 núcleos) e em estar em estoque. Contra o Crosshair (US$ 151 a menos): processador mais forte, 300 g mais leve e mais silencioso parado; perde em tela (pisca) e em SSD (512 GB × 1 TB).",
-   "fortes": [
-    "Processador mais forte da lista (26.001 pontos)",
-    "115 W",
-    "1,95 kg",
-    "B&H direto, em estoque"
-   ],
-   "fracos": [
-    "Tela pisca em todos os níveis",
-    "512 GB",
-    "R$ 8.492, no limite do teto",
-    "Ventoinha alta no modo Desempenho"
-   ],
-   "fontes": [
-    "https://www.notebookcheck.net/Lenovo-Legion-5-15IAX11-review-Optimized-for-1440p-gaming.1380978.0.html",
-    "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
-   ],
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=FVCFh9ci4vc",
-     "titulo": "The Legion 5 got Better and Worse in 2026 - Choose Carefully",
-     "canal": "Jarrod'sTech",
-     "data": "11/09/2026",
-     "duracao": "22:50",
-     "obs": "em inglês; Legion 5i de 2026, mesmo corpo"
+      "titulo": "Promoções",
+      "paragrafos": [
+        "Domingo depois da Black Friday. Dólar oficial 5,543 (27/11), mais baixo que em 26/11: teto US$ 1.400, limite US$ 1.482.",
+        "Best Buy: o Acer Nitro V 16 de 16 GB/512 GB, que estava a US$ 1.049,99, voltou para US$ 1.504,99.",
+        "Suspeito, não comprar: Legion Y9000P de 32 GB no AliExpress a R$ 4.373."
+      ]
     },
     {
-     "url": "https://www.youtube.com/watch?v=TwKx12wBn8g",
-     "titulo": "Legion 5 2026 Review: Don't Buy the Wrong One!",
-     "canal": "Just Josh",
-     "data": "02/05/2026",
-     "duracao": "14:43",
-     "obs": "em inglês; compara as versões de 2026"
+      "titulo": "Custo desta atualização",
+      "paragrafos": [
+        "29/11/2026: janela de 5 h de 2% para 7% (+5 pontos); semanal de 44% para 45% (+1). Tempo total 37 min (08:00–08:37): Chrome 6 min, script 26 min, análise e publicação 5 min. O número do /usage é inteiro e da conta toda."
+      ]
     }
-   ]
-  },
-  "solo:https://www.amazon.com/dp/B0HS48L27B": {
-   "veredito": "É de 16 GB, não 32; perde para o Crosshair",
-   "por_que": "Aparece entre os de 32 GB só porque o título da Amazon não diz a memória; a ficha da página diz 16 GB. Hoje custa US$ 1.359,99 (lido 26/11), mais caro que o Crosshair 16, que tem a mesma potência, tela melhor e venda direta.",
-   "bom_para": "só se aparecer bem abaixo do Crosshair (já custou US$ 1.099 no Walmart, em 15/11)",
-   "ficha": {
-    "Preço": "US$ 1.359,99 · com 9,5% US$ 1.489,19 · R$ 8.555 (lido na Amazon 26/11; o script tinha lido US$ 1.399,99), R$ 55 acima do teto",
-    "Processador": "Ryzen 7 8745HX, 8 núcleos / 16 linhas, até 5,1 GHz (anúncio); ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
-    "Placa de vídeo": "RTX 5060 a 115 W (ASUS), com chave para ligar a placa direto na tela (MUX)",
-    "Tela": "16\" 1920×1200 165 Hz; o anúncio diz 100% sRGB, sem medição independente",
-    "Piscar da tela": "Não medido nesta tela",
-    "Ruído": "Parado 32,2 dB; 38–57 dB em carga (Notebookcheck, análise 1122766, versão RTX 5070 do mesmo corpo FA608): mais barulhento parado que Crosshair e OMEN",
-    "Calor": "Parado 25 °C; ~40 °C em carga (mesma versão)",
-    "Bateria": "Não levantada",
-    "Peso": "2,21 kg",
-    "Ampliar": "2 entradas de memória (até 64 GB) e 2ª entrada de SSD",
-    "Cor": "Cinza (ficha da Amazon)",
-    "Loja e garantia": "Amazon, anúncio de revendedor que monta o próprio pacote (\"CyberGeek Customed\"); a ficha diz \"Windows 10 Home\", provável erro do anúncio; a troca de peça pelo revendedor pode complicar a garantia ASUS. Pelo Chrome (loja de Porto Rico) não entrega aqui, o que não prova nada nos EUA. SSD não informado na ficha lida"
-   },
-   "comparado": "Contra o Crosshair 16 (US$ 161 a menos, Walmart direto): mesma potência de placa, processador mais fraco (8 × 12 núcleos), tela inferior (1920×1200 sem medição × 2560×1600 medida sem piscar), mais barulho parado e vendedor de terceiro. Contra o OMEN 15 (US$ 161 a menos): mesmo processador, OMEN mais silencioso e com 1 TB confirmado.",
-   "fortes": [
-    "RTX 5060 a 115 W",
-    "2 entradas de memória (até 64 GB) e de SSD",
-    "Parado frio (25 °C)"
-   ],
-   "fracos": [
-    "16 GB (o título não diz)",
-    "US$ 161 mais caro que o Crosshair e o OMEN",
-    "Revendedor que monta o pacote; garantia incerta",
-    "SSD não informado",
-    "Tela sem medição"
-   ],
-   "fontes": [
-    "https://www.amazon.com/dp/B0HS48L27B"
-   ],
-   "ram_real": 16,
-   "ordem16": 11,
-   "nome": "ASUS TUF A16 · Ryzen 7 8745HX · RTX 5060 115 W · 16 GB",
-   "videos": [
-    {
-     "url": "https://www.youtube.com/watch?v=A0Qui0XNn7Q",
-     "titulo": "Asus TUF A16 (2025) REVIEW - The CHEAPEST 2025 Gaming Laptop! (Budget)",
-     "canal": "Crimson Tech",
-     "data": "16/07/2025",
-     "duracao": "11:36",
-     "obs": "em inglês; mesmo corpo FA608, outro processador"
+  ],
+  "avaliacoes": {
+    "pn:1VH93USC64AH:32gb": {
+      "veredito": "Era a melhor opção",
+      "por_que": "A oferta de US$ 1.299,99 em venda direta da Best Buy acabou em 15/11: agora US$ 1.529 por terceiro na Best Buy e US$ 1.470,30 no Walmart, acima do limite. Volta se o preço voltar.",
+      "fortes": [
+        "US$ 1.299,99, R$ 8.045, R$ 455 abaixo do teto",
+        "Tela 2560×1600, 403 nits, 96% sRGB, sem piscar (medida na versão 5070)",
+        "Silencioso parado (23,9 dB) e teclado frio (26,6 °C)",
+        "1 TB, venda direta da Best Buy e 1,97 kg"
+      ],
+      "fracos": [
+        "Placa limitada: 85 W medidos na versão 5070; na 5060 o valor não está provado",
+        "Processador forte no dia a dia, mas mediano em trabalho pesado",
+        "2ª entrada de SSD mais lenta",
+        "Estoque nos EUA não confirmado em 13/11",
+        "Você não é fã do modelo"
+      ]
+    },
+    "pn:ANV16S-41-R2AJ:32gb": {
+      "veredito": "Era a melhor opção",
+      "por_que": "Não apareceu nos dados de 13/11; em 11/11 custava US$ 1.399,99, hoje acima do teto com o dólar a 5,65.",
+      "fortes": [
+        "32 GB e 1 TB por R$ 301 a mais que o Nitro V 16 com 512 GB",
+        "Processador melhor que o do Nitro V 16 (17.211 contra 15.225 em vários núcleos)",
+        "Amazon direto"
+      ],
+      "fracos": [
+        "Placa limitada a 85 W",
+        "Tela 1920×1200 sem brilho medido",
+        "Sem medição de ruído em uso leve nem de teclado",
+        "Carregador de 135 W; comentários relatam gasto de bateria em jogo, sem medição",
+        "R$ 60 acima do teto em 11/11 (dólar a 5,584)"
+      ]
+    },
+    "sp:hasee|hasee t8 pro|i7-14700hx|5060|32gb|1tb|alta": {
+      "veredito": "Mais potência com 32 GB",
+      "por_que": "Reúne processador forte, placa no máximo e tela 2,5K com 32 GB, mas é a opção de maior risco.",
+      "fortes": [
+        "i7-14700HX: 24.595 pontos, bem acima do Aero",
+        "RTX 5060 a 115 W (análise chinesa)",
+        "Tela 2560×1600 180 Hz, 100% sRGB pelo anúncio"
+      ],
+      "fracos": [
+        "Vendedor de terceiros, sem garantia no Brasil",
+        "Sem teste independente de ruído, teclado ou tela",
+        "2,6 kg",
+        "R$ 474 acima do teto (dólar a 5,65)"
+      ],
+      "ordem": 2
+    },
+    "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5070-laptop-gpu-intel-core-i7-13620h-fhd-32gb-memory-1tb-ssd/p/2WC-004U-00064": {
+      "veredito": "Única 5070 de 32 GB perto do teto",
+      "por_que": "Está aqui pela placa: RTX 5070 a 115 W com 32 GB. Só vale se jogo pesar mais que o resto.",
+      "fortes": [
+        "RTX 5070 a 115 W, segundo o anúncio",
+        "32 GB e 1 TB"
+      ],
+      "fracos": [
+        "Vendedor de terceiros, sem garantia no Brasil",
+        "Nenhum teste independente",
+        "Tela 1920×1080, 15,6\"",
+        "Processador comum (15.176 pontos)",
+        "R$ 48 acima do teto"
+      ],
+      "ordem": 5
+    },
+    "solo:https://www.newegg.com/msi-16/p/2WC-000C-0JUC1": {
+      "veredito": "Crosshair já com 32 GB",
+      "por_que": "É o visual que você gostou, sem comprar memória. O preço só existe porque um revendedor trocou a memória.",
+      "fortes": [
+        "i7-14650HX: 24.455 pontos, contra 16.014 do Aero",
+        "RTX 5060 a 115 W, contra 85 W do Aero",
+        "Tela 2560×1600 240 Hz",
+        "32 GB e 1 TB"
+      ],
+      "fracos": [
+        "Provável upgrade do revendedor: pode afetar a garantia de fábrica",
+        "Hubitx Tech, vendedor de terceiros com só 5 avaliações",
+        "Ventoinha alta nas análises, sem medição de ruído ou teclado",
+        "Tela sem medição de brilho e cor",
+        "2,3 kg, contra 1,97 kg do Aero",
+        "R$ 297 acima do teto"
+      ],
+      "ordem": 3
+    },
+    "pn:E14WFK-036US:16gb": {
+      "veredito": "Melhor preço entre os 16 GB",
+      "por_que": "Processador bem superior e placa no máximo por quase R$ 1.100 abaixo do teto, em venda direta.",
+      "fortes": [
+        "i7-14650HX: 24.455 pontos",
+        "RTX 5060 a 115 W pela ficha da MSI",
+        "Tela 2560×1600 240 Hz",
+        "Walmart direto"
+      ],
+      "fracos": [
+        "16 GB em 2×8, e subir para 32 GB custa cerca de R$ 2.850",
+        "SSD de 512 GB; 2ª entrada ainda como provável",
+        "Ventoinha alta nas análises, tela sem medição"
+      ]
+    },
+    "sp:acer|nitro 16s ai|ryzen ai 7 350|5060|16gb|1tb|fhd": {
+      "veredito": "Melhor Nitro em potência",
+      "por_que": "Entrou a seu pedido: placa no máximo, 1 TB e bateria longa. Não confundir com os Nitro V, mais fracos.",
+      "fortes": [
+        "RTX 5060 a 115 W (tabela Acer)",
+        "Tela 1920×1200, 400 nits, 100% sRGB pelo anúncio",
+        "Bateria de cerca de 6 h no vídeo do ThinkView",
+        "Venda direta da Amazon a R$ 8.546, quando há estoque"
+      ],
+      "fracos": [
+        "16 GB",
+        "Processador mediano em trabalho pesado",
+        "Barulhento com ventoinha no máximo (ThinkView)",
+        "O menor preço é de vendedor de terceiros",
+        "Em 13/11, US$ 1.419,99, R$ 288 acima do teto"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=4IPtQFloK-4",
+          "titulo": "A Gaming Laptop with Crazy Battery Life - Acer Nitro 16s AI Propanel Review",
+          "canal": "ThinkView",
+          "data": "30/09/2025",
+          "duracao": "7:39",
+          "obs": "em inglês; o vídeo citado na avaliação (bateria ~6 h)"
+        }
+      ]
+    },
+    "sp:lenovo|legion 5i|i7-14700hx|5060|16gb|1tb|alta": {
+      "veredito": "Mais equilibrado entre os 16 GB",
+      "por_que": "É o de 16 GB com mais medições boas, e venda direta. Tirou o OMEN 16 da lista pelo mesmo preço.",
+      "fortes": [
+        "i7-14700HX: 24.595 pontos",
+        "RTX 5060 a 115 W (medido na versão 5070)",
+        "Parado 24–28 dB; teclado 29,4 °C parado",
+        "Tela 2560×1600 sem piscar, 1,9 kg, 2ª entrada de SSD livre",
+        "Walmart direto"
+      ],
+      "fracos": [
+        "16 GB",
+        "15,1\"",
+        "R$ 398 acima do teto"
+      ]
+    },
+    "solo:https://www.amazon.com/dp/B0FRNMC7G1": {
+      "veredito": "5070 mais barata em tela 2,5K",
+      "por_que": "Está aqui pela tela 2560×1600 e pela RTX 5070, mas com placa limitada a 85 W.",
+      "fortes": [
+        "RTX 5070",
+        "Tela 2560×1600 180 Hz pelo título"
+      ],
+      "fracos": [
+        "Placa limitada a 85 W",
+        "16 GB e 512 GB",
+        "Vendedor de terceiros (SPTT LLC), 1 unidade em 01/11",
+        "Em 13/11: US$ 1.429, R$ 8.844, acima do teto"
+      ]
+    },
+    "pn:ANV16-72-73C7:32gb": {
+      "veredito": "Único 32 GB dentro do teto",
+      "por_que": "Voltou à lista com a saída do Aero: é o 32 GB mais barato, com 2ª entrada de SSD livre para compensar os 512 GB.",
+      "fortes": [
+        "R$ 8.254, dentro do teto",
+        "32 GB de fábrica em 2 pentes",
+        "2ª entrada de SSD livre e vazia",
+        "Mesma placa do Nitro V 16S"
+      ],
+      "fracos": [
+        "SSD de 512 GB",
+        "Processador mais fraco (15.225 pontos em vários núcleos)",
+        "Placa limitada a 85 W",
+        "Tela 1920×1200 sem brilho medido",
+        "Vendido pela Newegg (no Walmart, também via Newegg)"
+      ],
+      "ordem": 2
+    },
+    "sp:asus|strix g16|ryzen 9 9955hx|5060|16gb|1tb|fhd": {
+      "veredito": "Mais potência entre os 16 GB",
+      "por_que": "US$ 1.399 no Walmart direto (R$ 8.800, R$ 300 acima do teto): processador de 16 núcleos e 115 W, mas 2,5 kg e tela sem medição. Só se o processador pesar muito.",
+      "fortes": [
+        "RTX 5060 a 115 W (ASUS EUA), contra 85 W dos Nitro e do Aero",
+        "Ryzen 9 9955HX, 16 núcleos",
+        "1 TB e 2ª entrada de SSD (ficha ASUS)",
+        "Memória até 64 GB, 2 entradas",
+        "Walmart direto"
+      ],
+      "fracos": [
+        "16 GB num pente só",
+        "R$ 54 acima do teto",
+        "Tela 1920×1200 sem brilho publicado",
+        "2,50 kg",
+        "Ruído só aproximado (outra versão, 41–54 dB em carga)",
+        "Estoque não conferido"
+      ],
+      "ordem16": 10,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=Qd-SXvTEjbk",
+          "titulo": "ASUS Strix G16 (2025) Review - Intel or AMD? Don't Choose Wrong!",
+          "canal": "Jarrod'sTech",
+          "data": "20/10/2025",
+          "duracao": "30:08",
+          "obs": "em inglês"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fjfXtXJMsvY",
+          "titulo": "A RTX 5060 do ROG STRIX G16 2025 superou a RTX 4070 nos NOTEBOOKS GAMERS?",
+          "canal": "Lucas Ishii",
+          "data": "16/07/2025",
+          "duracao": "38:34",
+          "obs": "em português"
+        }
+      ]
+    },
+    "sp:acer|nitro v 16|core 7 240h|5060|32gb|512gb|fhd": {
+      "veredito": "32 GB mais barato (acima do teto)",
+      "por_que": "Com a saída do Aero, é o 32 GB mais barato: US$ 1.399,99 no Walmart, R$ 164 acima do teto. A 2ª entrada de SSD livre compensa os 512 GB.",
+      "fortes": [
+        "32 GB sem comprar memória",
+        "2ª entrada de SSD livre",
+        "US$ 1.399,99, o menor preço entre os 32 GB"
+      ],
+      "fracos": [
+        "R$ 8.664, R$ 164 acima do teto",
+        "Placa limitada a 85 W",
+        "Tela 1920×1200 e processador mediano em trabalho pesado",
+        "Vendedor de terceiros no Walmart (CR20 Electronics); estoque não conferido por mim"
+      ],
+      "ordem": 1
+    },
+    "solo:https://www.amazon.com/dp/B0DZZWMB2L": {
+      "veredito": "Saiu da faixa em 22/11",
+      "por_que": "Subiu para US$ 1.578,95 na Amazon (era US$ 1.179,99). Volta ao 1º lugar se o preço voltar.",
+      "fortes": [
+        "US$ 1.179,99, R$ 7.609, Amazon direto",
+        "RTX 5060 a 115 W (ASUS EUA)",
+        "i7-14650HX, 24.455 pontos em vários núcleos",
+        "1 TB, 2ª entrada de SSD, memória ampliável até 64 GB",
+        "Parado: 24–30 dB e teclado a 25,8 °C (outra versão do chassi)"
+      ],
+      "fracos": [
+        "2,5 kg",
+        "Tela 1920×1200, brilho não publicado",
+        "Até 54 dB em jogo",
+        "Avaliações na Amazon (19/11): 4,4/5 em 654, 10% com 1–2 estrelas; relatos repetidos de placa-mãe morta (sem ligar), superaquecimento, Wi-Fi/Bluetooth que somem, travamento com som, e suporte da ASUS lento. Garantia é nos EUA."
+      ]
+    },
+    "pn:83Q70068US:16gb": {
+      "veredito": "Legion mais barato em estoque; pisca menos vezes, mas mais devagar",
+      "ordem16": 6,
+      "por_que": "Potência máxima e OLED num corpo de 1,87 kg; a tela pisca em brilho baixo.",
+      "fortes": [
+        "US$ 1.249,99, R$ 8.060, B&H",
+        "RTX 5060 a 115 W (ficha oficial Lenovo, 15AHP11)",
+        "OLED 2560×1600 165 Hz, 500 nits, 100% DCI-P3",
+        "2 entradas de memória (máx. oficial 32 GB) e 2 de SSD M.2 2280 PCIe 4.0 (ficha oficial)",
+        "1,87 kg",
+        "Fonte de 245 W, bateria 80 Wh"
+      ],
+      "fracos": [
+        "Tela pisca a 656 Hz de 50% de brilho para baixo (Notebookcheck, 15AGP11), apesar do selo \"Flicker Free\" da ficha",
+        "Barulhento em jogo",
+        "Ryzen 7 250 mediano (8 núcleos, 14.676)",
+        "512 GB"
+      ],
+      "bom_para": "quem quer Legion leve, em estoque, e usa a tela acima de 50% de brilho",
+      "ficha": {
+        "Preço": "US$ 1.249,99 · com 9,5% US$ 1.368,74 · R$ 7.863, B&H direto, \"In Stock\" (ficha lida 26/11)",
+        "Processador": "Ryzen 7 250, 8 núcleos, 14.676 pontos: o mais fraco dos três Legion",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15AHP11)",
+        "Tela": "OLED 15,3\" 2560×1600 165 Hz, 500 nits, 100% DCI-P3",
+        "Piscar da tela": "Pisca a 656 Hz de 50% de brilho para baixo (Notebookcheck, 15AGP11), apesar do selo \"Flicker Free\"",
+        "Ruído": "Barulhento em jogo (Notebookcheck)",
+        "Calor": "Não medido neste modelo",
+        "Bateria": "80 Wh",
+        "Peso": "1,87 kg + carregador de 245 W",
+        "Ampliar": "2 entradas de memória (máx. 32 GB) e 2 de SSD M.2 2280 (ficha Lenovo)",
+        "Cor": "Preto (Eclipse Black)",
+        "Loja e garantia": "B&H direto; garantia Lenovo nos EUA"
+      },
+      "comparado": "Contra os Legion 5i: mesmo corpo; mais barato e mais leve, processador bem mais fraco. A tela pisca só abaixo de 50%, mas em frequência mais baixa (656 × 1.298 Hz), o que costuma incomodar mais quem é sensível.",
+      "fontes": [
+        "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=tpGsxyqR794",
+          "titulo": "Lenovo Legion 5a (2026) Gen 11 REVIEW - A Great All-Round Gaming Laptop! (With some flaws...)",
+          "canal": "Crimson Tech",
+          "data": "11/03/2026",
+          "duracao": "14:38",
+          "obs": "em inglês; mesmo modelo"
+        }
+      ]
+    },
+    "sp:lenovo|loq 15|ryzen 7 250|5060|16gb|512gb|fhd": {
+      "veredito": "Potência máxima mais barata, em 4 lojas",
+      "ordem16": 7,
+      "por_que": "115 W por R$ 7.416, mas é barulhento e quente.",
+      "fortes": [
+        "US$ 1.149,99 em Walmart, Amazon, Target e Best Buy",
+        "RTX 5060 a 115 W",
+        "Tela sem piscar",
+        "2ª entrada de SSD"
+      ],
+      "fracos": [
+        "43–48 dB parado no modo Desempenho",
+        "Teclado até 49 °C em jogo",
+        "2,4 kg, tela de 300 nits",
+        "512 GB"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=JcUQZQFTWhA",
+          "titulo": "LOQ 15 Review - A HUGE Late 2025 Update w/ RTX 5060",
+          "canal": "Hardware Canucks",
+          "data": "16/11/2025",
+          "duracao": "18:19",
+          "obs": "em inglês"
+        }
+      ]
+    },
+    "sp:gigabyte|aero x16|ryzen ai 7 350|5060|16gb|512gb|alta": {
+      "veredito": "Alternativa leve, silenciosa e com tela melhor",
+      "ordem16": 8,
+      "por_que": "Perde em potência para os de 115 W, mas ganha em peso, tela e ruído; tela sem piscar.",
+      "fortes": [
+        "US$ 1.239, R$ 7.990",
+        "1,97 kg (Strix 2,5 kg)",
+        "Tela 2560×1600, 403 nits, 96% sRGB, sem piscar (versão 5070)",
+        "Parado 23,9 dB e teclado 26,6 °C",
+        "2 entradas de memória e 2ª de SSD"
+      ],
+      "fracos": [
+        "Placa limitada: 85 W medidos na versão 5070",
+        "512 GB (a 2ª entrada é mais lenta, PCIe 4.0 x2)",
+        "Vendedor de terceiros na Amazon (Prime Distributor Global)"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=de2hDaZqfKI",
+          "titulo": "Gigabyte Aero X16 (2025) Review - The Stealthy Option",
+          "canal": "Jarrod'sTech",
+          "data": "01/07/2025",
+          "duracao": "16:48",
+          "obs": "em inglês"
+        }
+      ]
+    },
+    "solo:https://www.walmart.com/ip/20106954575": {
+      "veredito": "O mais silencioso e frio pelo mesmo preço; tela fraca",
+      "ordem16": 2,
+      "por_que": "O design que você gostou, com placa a 115 W, 1 TB e venda direta a US$ 1.199. Fica atrás do Crosshair só pela tela: cores pálidas e pouco brilho.",
+      "bom_para": "quem prioriza silêncio e teclado frio e não liga muito para cor de tela",
+      "ficha": {
+        "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542, Walmart direto (\"IN_STOCK\" lido na ficha hoje)",
+        "Processador": "Ryzen 7 8745HX, 8 núcleos; ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha HP Japão, mesma série 15-gb0000 e processador)",
+        "Tela": "15,3\" 1920×1200 (vendido como \"2K\"), 165 Hz, 300 nits, 62,5% sRGB (ficha HP): cores pálidas",
+        "Piscar da tela": "Não medido nesta tela (IPS; não achei teste). Risco desconhecido",
+        "Ruído": "Parado 25 dB (Notebookcheck, versão RTX 5070 do mesmo corpo); em jogo as análises divergem: \"baixo e grave\" (HotHardware) × \"alto\" (Tom's Guide)",
+        "Calor": "Teclado até 33,8 °C em carga (Notebookcheck, versão 5070): o mais frio da lista",
+        "Bateria": "70 Wh; ~16 h de vídeo na versão 5070 (HotHardware); Tom's Guide reclamou da bateria em outra versão",
+        "Peso": "2,27–2,42 kg (ficha HP)",
+        "Ampliar": "2 entradas de memória e 2ª entrada de SSD",
+        "Cor": "Preto iridescente (título do Walmart); não há branco",
+        "Loja e garantia": "Walmart direto; garantia HP nos EUA; só 14 avaliações no Walmart"
+      },
+      "comparado": "Contra o Crosshair (mesmo preço): mais silencioso e frio, design que você gostou; perde feio em tela e em processador. Contra o Legion 5i branco (US$ 1 a mais): o Legion é mais leve e tem tela muito melhor, mas OLED que pisca e 512 GB.",
+      "fortes": [
+        "RTX 5060 a 115 W (ficha HP)",
+        "Parado 25 dB, teclado até 33,8 °C",
+        "1 TB e 2ª entrada de SSD",
+        "Walmart direto",
+        "Design que você gostou"
+      ],
+      "fracos": [
+        "Tela 62,5% sRGB e 300 nits",
+        "Piscar da tela não medido",
+        "Processador de 8 núcleos",
+        "2,3–2,4 kg"
+      ],
+      "fontes": [
+        "https://www.notebookcheck.net/HP-HyperX-Omen-15-ga0000-Reviews-and-Specs.1390281.0.html",
+        "https://hothardware.com/reviews/hp-hyperx-omen-15-gaming-laptop-review?page=3",
+        "https://www.tomsguide.com/computing/gaming-laptops/hyperx-omen-15-review"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=G_bOz8dhsu0",
+          "titulo": "HP HyperX Omen 15 (2026) Review - Cool & Quiet, at a Cost",
+          "canal": "Jarrod'sTech",
+          "data": "21/08/2026",
+          "duracao": "25:10",
+          "obs": "em inglês; mesmo corpo, testes de ruído e calor"
+        }
+      ]
+    },
+    "sp:dell|alienware 15.3\"|ryzen 7 260|5060|16gb|1tb|fhd": {
+      "veredito": "Mais barato com 1 TB, potência desconhecida",
+      "ordem16": 9,
+      "por_que": "US$ 1.099,99 na Costco (Black Friday, só sócio), mas a potência da placa não foi achada e a memória vem em pente único.",
+      "fortes": [
+        "US$ 1.099,99, R$ 7.093, Costco direto, \"In Stock\" (ficha lida 22/11)",
+        "1 TB",
+        "Ryzen 7 260, ~17.211 pontos"
+      ],
+      "fracos": [
+        "Potência da RTX 5060 não publicada (a 5050 roda a 95 W)",
+        "Memória 1×16 GB, pente único (ficha Dell)",
+        "Tela 1920×1200, 300 nits",
+        "2,2 kg",
+        "Exige ser sócio da Costco; preço até 30/11",
+        "Entradas de SSD não confirmadas"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=-5mcKMtkUuA",
+          "titulo": "Alienware's Cheapest Gaming Laptop - Alienware 15 (2026) Review",
+          "canal": "Jarrod'sTech",
+          "data": "24/06/2026",
+          "duracao": "20:39",
+          "obs": "em inglês"
+        }
+      ]
+    },
+    "sp:lenovo|legion 5i|core 7 245hx|5060|16gb|512gb|alta": {
+      "veredito": "O branco: mais leve e bonito, mas a tela pisca",
+      "ordem16": 4,
+      "por_que": "É o Legion branco (Glacier White) que você viu: US$ 1.199,99 na Best Buy, modelo 83VK0068US. Potência máxima, OLED e 1,95 kg. Em 26/11 a ficha mostra \"Unavailable\" no Chrome (loja de Porto Rico, não prova falta nos EUA) e \"Reviews coming soon\": conferir na Best Buy antes.",
+      "bom_para": "quem quer o notebook mais leve e bonito, e tolera tela que pisca",
+      "ficha": {
+        "Preço": "US$ 1.199,99 · com 9,5% US$ 1.313,99 · R$ 7.548, Best Buy",
+        "Processador": "Core 7 245HX, 14 núcleos (ficha Lenovo); mais fraco que o 251HX de 18",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15IAX11)",
+        "Tela": "OLED 15,3\" 2560×1600 165 Hz; medida: 495 nits de média, 100% sRGB, HDR até 1.076 nits; muito reflexiva",
+        "Piscar da tela": "Pisca em todos os níveis de brilho: 1.298 Hz, 25% de amplitude (Notebookcheck, Legion 5 15IAX11). Para quem é sensível, é o ponto fraco principal",
+        "Ruído": "Parado 22,8–26,6 dB; jogando 52 dB no modo Desempenho (Notebookcheck, versão RTX 5070)",
+        "Calor": "Em carga, parte de cima até 42,2 °C, embaixo 49 °C (versão 5070)",
+        "Bateria": "80 Wh; \"autonomia longa\" com a placa integrada (Notebookcheck, sem número de horas)",
+        "Peso": "1,95 kg + carregador de 245 W (664 g)",
+        "Ampliar": "2 entradas de memória e 2 de SSD (uma só aceita SSD curto, 42 mm)",
+        "Cor": "Branco Glacier White (pintura especial, ficha Lenovo)",
+        "Loja e garantia": "Best Buy; vendedor não confirmado; garantia Lenovo nos EUA"
+      },
+      "comparado": "Contra o Legion 5i 251HX (US$ 150 a mais, preto): mesmo corpo e tela; o 251HX tem processador mais forte e está em estoque na B&H. Contra o Legion 5a (US$ 50 a mais): o 5a só pisca abaixo de 50% de brilho, mas a 656 Hz; tem processador mais fraco (8 núcleos).",
+      "fortes": [
+        "Branco",
+        "1,95 kg, o mais leve dos de 115 W",
+        "OLED 100% sRGB, ~500 nits",
+        "115 W",
+        "2 entradas de memória e de SSD"
+      ],
+      "fracos": [
+        "Tela pisca em todos os níveis (1.298 Hz)",
+        "512 GB",
+        "Compra não confirmada hoje (\"Unavailable\" no Chrome, sem avaliações)",
+        "Ventoinha alta no modo Desempenho",
+        "Tela muito reflexiva"
+      ],
+      "fontes": [
+        "https://www.notebookcheck.net/Lenovo-Legion-5-15IAX11-review-Optimized-for-1440p-gaming.1380978.0.html",
+        "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=FVCFh9ci4vc",
+          "titulo": "The Legion 5 got Better and Worse in 2026 - Choose Carefully",
+          "canal": "Jarrod'sTech",
+          "data": "11/09/2026",
+          "duracao": "22:50",
+          "obs": "em inglês; Legion 5i de 2026, mesmo corpo"
+        }
+      ]
+    },
+    "sp:msi|crosshair 16|ryzen 7 8840hx|5060|16gb|1tb|alta": {
+      "veredito": "Melhor dos 16 GB: tela boa e sem piscar",
+      "ordem16": 1,
+      "por_que": "Mesmo preço do OMEN (US$ 1.199, Walmart direto, \"IN_STOCK\" lido na ficha hoje), com a mesma potência de placa e 1 TB, mas com tela muito melhor e medida sem piscar. Perde para o OMEN em barulho e calor no jogo.",
+      "bom_para": "quem quer a melhor tela sem piscar pelo menor preço e aceita ventoinha alta quando joga",
+      "ficha": {
+        "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542 (dólar 5,7446 de 26/11), R$ 958 abaixo do teto",
+        "Processador": "Ryzen 7 8840HX, 12 núcleos / 24 linhas, até 5,1 GHz (ficha MSI E8WFK-053US)",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha MSI); a versão Intel do mesmo corpo usou ~112 W em jogo no modo Desempenho (Notebookcheck)",
+        "Tela": "16\" 2560×1600, 240 Hz, 100% DCI-P3 (ficha MSI); na versão Intel medida: 523 nits de média, 100% sRGB, contraste 886:1",
+        "Piscar da tela": "Não detectado na versão Intel do mesmo corpo (Notebookcheck, painel MNG007DA6-1). Neste modelo AMD não há medição: a ficha traz a mesma especificação de tela",
+        "Ruído": "Parado 26 dB; jogando 49,9 dB (Equilibrado), 53,6 dB (Desempenho), 58,6 dB no máximo (versão Intel)",
+        "Calor": "Em jogo, parte de cima até 42,4 °C (média 34,5 °C); apoio das mãos até 29,6 °C (versão Intel)",
+        "Bateria": "80 Wh; cerca de 6 h navegando no Wi-Fi com a placa integrada (versão Intel)",
+        "Peso": "2,23 kg + carregador de 240 W (725 g)",
+        "Ampliar": "2 entradas de memória (vem 2×8 GB) e 2 entradas de SSD M.2 2280 (versão Intel do corpo; nesta, \"provável\")",
+        "Cor": "Cinza escuro (Cosmo Gray nas fichas da linha); não há branco",
+        "Loja e garantia": "Walmart direto; garantia MSI nos EUA"
+      },
+      "comparado": "Contra o OMEN 15 (mesmo preço): ganha em tela (100% sRGB e ~520 nits contra 62,5% sRGB e 300 nits) e em processador (12 × 8 núcleos); perde em silêncio e calor no jogo e pesa quase o mesmo. Contra os Legion: telas IPS sem piscar contra OLED que pisca; os Legion são mais leves (1,87–1,95 kg).",
+      "fortes": [
+        "RTX 5060 a 115 W",
+        "Tela 2560×1600 240 Hz, 100% sRGB, sem piscar (medida na versão Intel)",
+        "1 TB, 2 entradas de memória e de SSD",
+        "Walmart direto, em estoque na ficha"
+      ],
+      "fracos": [
+        "Barulhento em jogo (até 53,6 dB no modo Desempenho)",
+        "Superfície quente em jogo (42 °C em cima)",
+        "Bateria mediana (~6 h)",
+        "Plástico que marca dedo",
+        "Medições são da versão Intel do mesmo corpo"
+      ],
+      "fontes": [
+        "https://storage-asset.msi.com/specSheet/us/nb/Crosshair%20A16%20HX%20E8WFK-053US.pdf",
+        "https://www.notebookcheck.net/MSI-Crosshair-16-HX-E14WFK-laptop-review-Core-gaming-without-the-extras.1433424.0.html"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=OyGUY7g8mHs",
+          "titulo": "MSI Crosshair A16 HX Hands On Review - This 16 Core RYZEN Laptop Is FAST",
+          "canal": "ETA PRIME",
+          "data": "12/09/2026",
+          "duracao": "10:43",
+          "obs": "em inglês; mesmo corpo com Ryzen 9 8940HX; patrocinado por MSI e AMD"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WumTdFOV5n4",
+          "titulo": "I Spent Time With the MSI Crosshair A16 HX - Here's My Verdict",
+          "canal": "Tyron Tech",
+          "data": "16/11/2026",
+          "duracao": "7:02",
+          "obs": "em inglês; mesmo modelo, canal pequeno"
+        }
+      ]
+    },
+    "sp:hp|hyperx omen 15|ryzen 7 8745hx|5060|16gb|1tb|fhd": {
+      "veredito": "Mesmo OMEN 15, outra página do Walmart",
+      "por_que": "O design que você gostou, com placa a 115 W, 1 TB e venda direta a US$ 1.199. Fica atrás do Crosshair só pela tela: cores pálidas e pouco brilho.",
+      "bom_para": "quem prioriza silêncio e teclado frio e não liga muito para cor de tela",
+      "ficha": {
+        "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542, Walmart direto (\"IN_STOCK\" lido na ficha hoje)",
+        "Processador": "Ryzen 7 8745HX, 8 núcleos; ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha HP Japão, mesma série 15-gb0000 e processador)",
+        "Tela": "15,3\" 1920×1200 (vendido como \"2K\"), 165 Hz, 300 nits, 62,5% sRGB (ficha HP): cores pálidas",
+        "Piscar da tela": "Não medido nesta tela (IPS; não achei teste). Risco desconhecido",
+        "Ruído": "Parado 25 dB (Notebookcheck, versão RTX 5070 do mesmo corpo); em jogo as análises divergem: \"baixo e grave\" (HotHardware) × \"alto\" (Tom's Guide)",
+        "Calor": "Teclado até 33,8 °C em carga (Notebookcheck, versão 5070): o mais frio da lista",
+        "Bateria": "70 Wh; ~16 h de vídeo na versão 5070 (HotHardware); Tom's Guide reclamou da bateria em outra versão",
+        "Peso": "2,27–2,42 kg (ficha HP)",
+        "Ampliar": "2 entradas de memória e 2ª entrada de SSD",
+        "Cor": "Preto iridescente (título do Walmart); não há branco",
+        "Loja e garantia": "Walmart direto; garantia HP nos EUA; só 14 avaliações no Walmart"
+      },
+      "comparado": "Contra o Crosshair (mesmo preço): mais silencioso e frio, design que você gostou; perde feio em tela e em processador. Contra o Legion 5i branco (US$ 1 a mais): o Legion é mais leve e tem tela muito melhor, mas OLED que pisca e 512 GB.",
+      "fortes": [
+        "RTX 5060 a 115 W (ficha HP)",
+        "Parado 25 dB, teclado até 33,8 °C",
+        "1 TB e 2ª entrada de SSD",
+        "Walmart direto",
+        "Design que você gostou"
+      ],
+      "fracos": [
+        "Tela 62,5% sRGB e 300 nits",
+        "Piscar da tela não medido",
+        "Processador de 8 núcleos",
+        "2,3–2,4 kg"
+      ],
+      "fontes": [
+        "https://www.notebookcheck.net/HP-HyperX-Omen-15-ga0000-Reviews-and-Specs.1390281.0.html",
+        "https://hothardware.com/reviews/hp-hyperx-omen-15-gaming-laptop-review?page=3",
+        "https://www.tomsguide.com/computing/gaming-laptops/hyperx-omen-15-review"
+      ]
+    },
+    "solo:https://www.bhphotovideo.com/c/product/1998991-REG/lenovo_83vk002dus_15_3_legion_5_laptop.html": {
+      "veredito": "O Legion mais forte, em estoque",
+      "ordem16": 5,
+      "por_que": "Mesmo corpo do Legion branco, com processador de 18 núcleos (o mais forte dos 16 GB até o limite), em estoque na B&H. Tela OLED que pisca.",
+      "bom_para": "quem quer o processador mais forte num corpo leve e tolera tela que pisca",
+      "ficha": {
+        "Preço": "US$ 1.349,99 · com 9,5% US$ 1.478,24 · R$ 8.492, B&H direto, \"In Stock\" (ficha lida 26/11), R$ 8 abaixo do teto",
+        "Processador": "Core Ultra 7 251HX, 18 núcleos; 26.001 pontos no Cinebench R23 (Notebookcheck): o maior da lista",
+        "Placa de vídeo": "RTX 5060 a 115 W (ficha Lenovo 15IAX11)",
+        "Tela": "OLED 15,3\" 2560×1600 165 Hz; 495 nits, 100% sRGB, HDR até 1.076 nits; muito reflexiva",
+        "Piscar da tela": "Pisca em todos os níveis de brilho: 1.298 Hz, 25% de amplitude (Notebookcheck, Legion 5 15IAX11). Para quem é sensível, é o ponto fraco principal",
+        "Ruído": "Parado 22,8–26,6 dB; jogando 52 dB no modo Desempenho (versão 5070)",
+        "Calor": "Em cima até 42,2 °C, embaixo 49 °C em carga",
+        "Bateria": "80 Wh; \"autonomia longa\" com a placa integrada",
+        "Peso": "1,95 kg + carregador de 245 W",
+        "Ampliar": "2 entradas de memória e 2 de SSD (uma de 42 mm)",
+        "Cor": "Não informada na B&H (provável preto)",
+        "Loja e garantia": "B&H direto; garantia Lenovo nos EUA"
+      },
+      "comparado": "Contra o branco (US$ 150 a menos): só ganha em processador (18 × 14 núcleos) e em estar em estoque. Contra o Crosshair (US$ 151 a menos): processador mais forte, 300 g mais leve e mais silencioso parado; perde em tela (pisca) e em SSD (512 GB × 1 TB).",
+      "fortes": [
+        "Processador mais forte da lista (26.001 pontos)",
+        "115 W",
+        "1,95 kg",
+        "B&H direto, em estoque"
+      ],
+      "fracos": [
+        "Tela pisca em todos os níveis",
+        "512 GB",
+        "R$ 8.492, no limite do teto",
+        "Ventoinha alta no modo Desempenho"
+      ],
+      "fontes": [
+        "https://www.notebookcheck.net/Lenovo-Legion-5-15IAX11-review-Optimized-for-1440p-gaming.1380978.0.html",
+        "https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15IAX11/Legion_5_15IAX11_Spec.pdf"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=FVCFh9ci4vc",
+          "titulo": "The Legion 5 got Better and Worse in 2026 - Choose Carefully",
+          "canal": "Jarrod'sTech",
+          "data": "11/09/2026",
+          "duracao": "22:50",
+          "obs": "em inglês; Legion 5i de 2026, mesmo corpo"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TwKx12wBn8g",
+          "titulo": "Legion 5 2026 Review: Don't Buy the Wrong One!",
+          "canal": "Just Josh",
+          "data": "02/05/2026",
+          "duracao": "14:43",
+          "obs": "em inglês; compara as versões de 2026"
+        }
+      ]
+    },
+    "solo:https://www.amazon.com/dp/B0HS48L27B": {
+      "veredito": "É de 16 GB, não 32; perde para o Crosshair",
+      "por_que": "Aparece entre os de 32 GB só porque o título da Amazon não diz a memória; a ficha da página diz 16 GB. Hoje custa US$ 1.359,99 (lido 26/11), mais caro que o Crosshair 16, que tem a mesma potência, tela melhor e venda direta.",
+      "bom_para": "só se aparecer bem abaixo do Crosshair (já custou US$ 1.099 no Walmart, em 15/11)",
+      "ficha": {
+        "Preço": "US$ 1.359,99 · com 9,5% US$ 1.489,19 · R$ 8.555 (lido na Amazon 26/11; o script tinha lido US$ 1.399,99), R$ 55 acima do teto",
+        "Processador": "Ryzen 7 8745HX, 8 núcleos / 16 linhas, até 5,1 GHz (anúncio); ~18.450 pontos no Cinebench R23 (estimativa Notebookcheck)",
+        "Placa de vídeo": "RTX 5060 a 115 W (ASUS), com chave para ligar a placa direto na tela (MUX)",
+        "Tela": "16\" 1920×1200 165 Hz; o anúncio diz 100% sRGB, sem medição independente",
+        "Piscar da tela": "Não medido nesta tela",
+        "Ruído": "Parado 32,2 dB; 38–57 dB em carga (Notebookcheck, análise 1122766, versão RTX 5070 do mesmo corpo FA608): mais barulhento parado que Crosshair e OMEN",
+        "Calor": "Parado 25 °C; ~40 °C em carga (mesma versão)",
+        "Bateria": "Não levantada",
+        "Peso": "2,21 kg",
+        "Ampliar": "2 entradas de memória (até 64 GB) e 2ª entrada de SSD",
+        "Cor": "Cinza (ficha da Amazon)",
+        "Loja e garantia": "Amazon, anúncio de revendedor que monta o próprio pacote (\"CyberGeek Customed\"); a ficha diz \"Windows 10 Home\", provável erro do anúncio; a troca de peça pelo revendedor pode complicar a garantia ASUS. Pelo Chrome (loja de Porto Rico) não entrega aqui, o que não prova nada nos EUA. SSD não informado na ficha lida"
+      },
+      "comparado": "Contra o Crosshair 16 (US$ 161 a menos, Walmart direto): mesma potência de placa, processador mais fraco (8 × 12 núcleos), tela inferior (1920×1200 sem medição × 2560×1600 medida sem piscar), mais barulho parado e vendedor de terceiro. Contra o OMEN 15 (US$ 161 a menos): mesmo processador, OMEN mais silencioso e com 1 TB confirmado.",
+      "fortes": [
+        "RTX 5060 a 115 W",
+        "2 entradas de memória (até 64 GB) e de SSD",
+        "Parado frio (25 °C)"
+      ],
+      "fracos": [
+        "16 GB (o título não diz)",
+        "US$ 161 mais caro que o Crosshair e o OMEN",
+        "Revendedor que monta o pacote; garantia incerta",
+        "SSD não informado",
+        "Tela sem medição"
+      ],
+      "fontes": [
+        "https://www.amazon.com/dp/B0HS48L27B"
+      ],
+      "ram_real": 16,
+      "ordem16": 11,
+      "nome": "ASUS TUF A16 · Ryzen 7 8745HX · RTX 5060 115 W · 16 GB",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=A0Qui0XNn7Q",
+          "titulo": "Asus TUF A16 (2025) REVIEW - The CHEAPEST 2025 Gaming Laptop! (Budget)",
+          "canal": "Crimson Tech",
+          "data": "16/07/2025",
+          "duracao": "11:36",
+          "obs": "em inglês; mesmo corpo FA608, outro processador"
+        }
+      ]
+    },
+    "solo:https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m00002us": {
+      "veredito": "O Legion com OLED que não pisca (medido na versão Intel)",
+      "por_que": "A página da Lenovo não diz a memória no título e por isso o site o tinha posto entre os de 32 GB; a ficha oficial (PSREF, modelo 83M00002US) diz 1×16 GB. É o Legion de 2025 (15,1\"), outro corpo dos Legion de 2026: a versão Intel desse corpo foi medida sem piscar. Custa US$ 1.419,99 hoje na Lenovo; a página avisa que cai para US$ 1.399,99 à meia-noite (horário de Nova York) da Black Friday.",
+      "bom_para": "quem quer um Legion com tela OLED sem piscar e aceita pagar ~R$ 1.300 a mais que o Crosshair",
+      "ficha": {
+        "Preço": "US$ 1.419,99 hoje (US$ 1.399,99 na Black Friday) · com 9,5% US$ 1.554,89 · R$ 8.932 (R$ 8.806 a US$ 1.399,99), acima do teto de R$ 8.500",
+        "Processador": "Ryzen 7 260, 8 núcleos / 16 linhas, até 5,1 GHz (PSREF); ~17.211 pontos",
+        "Placa de vídeo": "RTX 5060 a 115 W (PSREF)",
+        "Tela": "OLED 15,1\" 2560×1600 165 Hz, 500 nits (1.000 de pico), 100% DCI-P3, brilhante (PSREF)",
+        "Piscar da tela": "Sem piscar na versão Intel do mesmo corpo (Legion 5i 15IRX10, LaptopMedia); nesta versão AMD, não medido",
+        "Ruído": "Parado 24–28 dB; 39,6–50,1 dB em carga (versão Intel do mesmo corpo, aproximado)",
+        "Calor": "Teclado 29,4 °C parado, até 41,6 °C em carga (versão Intel)",
+        "Bateria": "80 Wh; carregador de 245 W (PSREF)",
+        "Peso": "a partir de 1,9 kg (PSREF)",
+        "Ampliar": "Vem com 1 pente de 16 GB; 2 entradas, máx. oficial 32 GB. SSD de 1 TB e 2 entradas M.2 (PSREF)",
+        "Cor": "Preto (Eclipse Black), teclado com luz em 24 zonas",
+        "Loja e garantia": "Lenovo EUA direto (\"Add To Cart\" na página; estoque não confirmado)"
+      },
+      "comparado": "Contra os Legion de 2026 (5i branco, 5i 251HX, 5a): o único com OLED medido sem piscar e com 1 TB; processador de 8 núcleos e mais caro. Contra o Crosshair (US$ 221 mais barato): ganha em peso (1,9 × 2,23 kg) e silêncio, perde em preço; ambos medidos sem piscar.",
+      "fortes": [
+        "OLED sem piscar (versão Intel do mesmo corpo)",
+        "115 W",
+        "1 TB e 2 entradas de SSD",
+        "1,9 kg",
+        "Lenovo direto"
+      ],
+      "fracos": [
+        "16 GB num pente só (memória mais lenta até pôr o 2º)",
+        "R$ 8.806–8.932, acima do teto",
+        "Processador de 8 núcleos",
+        "Piscar não medido nesta versão AMD"
+      ],
+      "fontes": [
+        "https://psref.lenovo.com/Detail/Legion/Legion_5_15AHP10?M=83M00002US",
+        "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m00002us"
+      ],
+      "ram_real": 16,
+      "ordem16": 3,
+      "nome": "Lenovo Legion 5 Gen 10 (2025) · Ryzen 7 260 · RTX 5060 115 W · 16 GB · 1 TB · OLED 15,1\"",
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=PBu4J1Y8-Go",
+          "titulo": "Lenovo Legion 5 - already the best RTX 5060 laptop?",
+          "canal": "Notebookcheck",
+          "data": "21/07/2025",
+          "duracao": "13:30",
+          "obs": "em inglês; Legion 5 de 2025"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=TuPBAgJDokQ",
+          "titulo": "O LEGION FINALMENTE SUPEROU os CONCORRENTES?! Lenovo Legion 5i Gen10 com TELA OLED e uma RTX 5060",
+          "canal": "Lucas Ishii",
+          "data": "18/11/2025",
+          "duracao": "40:16",
+          "obs": "em português; versão Intel do mesmo corpo"
+        }
+      ]
     }
-   ]
   },
-  "solo:https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m00002us": {
-   "veredito": "O Legion com OLED que não pisca (medido na versão Intel)",
-   "por_que": "A página da Lenovo não diz a memória no título e por isso o site o tinha posto entre os de 32 GB; a ficha oficial (PSREF, modelo 83M00002US) diz 1×16 GB. É o Legion de 2025 (15,1\"), outro corpo dos Legion de 2026: a versão Intel desse corpo foi medida sem piscar. Custa US$ 1.419,99 hoje na Lenovo; a página avisa que cai para US$ 1.399,99 à meia-noite (horário de Nova York) da Black Friday.",
-   "bom_para": "quem quer um Legion com tela OLED sem piscar e aceita pagar ~R$ 1.300 a mais que o Crosshair",
-   "ficha": {
-    "Preço": "US$ 1.419,99 hoje (US$ 1.399,99 na Black Friday) · com 9,5% US$ 1.554,89 · R$ 8.932 (R$ 8.806 a US$ 1.399,99), acima do teto de R$ 8.500",
-    "Processador": "Ryzen 7 260, 8 núcleos / 16 linhas, até 5,1 GHz (PSREF); ~17.211 pontos",
-    "Placa de vídeo": "RTX 5060 a 115 W (PSREF)",
-    "Tela": "OLED 15,1\" 2560×1600 165 Hz, 500 nits (1.000 de pico), 100% DCI-P3, brilhante (PSREF)",
-    "Piscar da tela": "Sem piscar na versão Intel do mesmo corpo (Legion 5i 15IRX10, LaptopMedia); nesta versão AMD, não medido",
-    "Ruído": "Parado 24–28 dB; 39,6–50,1 dB em carga (versão Intel do mesmo corpo, aproximado)",
-    "Calor": "Teclado 29,4 °C parado, até 41,6 °C em carga (versão Intel)",
-    "Bateria": "80 Wh; carregador de 245 W (PSREF)",
-    "Peso": "a partir de 1,9 kg (PSREF)",
-    "Ampliar": "Vem com 1 pente de 16 GB; 2 entradas, máx. oficial 32 GB. SSD de 1 TB e 2 entradas M.2 (PSREF)",
-    "Cor": "Preto (Eclipse Black), teclado com luz em 24 zonas",
-    "Loja e garantia": "Lenovo EUA direto (\"Add To Cart\" na página; estoque não confirmado)"
-   },
-   "comparado": "Contra os Legion de 2026 (5i branco, 5i 251HX, 5a): o único com OLED medido sem piscar e com 1 TB; processador de 8 núcleos e mais caro. Contra o Crosshair (US$ 221 mais barato): ganha em peso (1,9 × 2,23 kg) e silêncio, perde em preço; ambos medidos sem piscar.",
-   "fortes": [
-    "OLED sem piscar (versão Intel do mesmo corpo)",
-    "115 W",
-    "1 TB e 2 entradas de SSD",
-    "1,9 kg",
-    "Lenovo direto"
-   ],
-   "fracos": [
-    "16 GB num pente só (memória mais lenta até pôr o 2º)",
-    "R$ 8.806–8.932, acima do teto",
-    "Processador de 8 núcleos",
-    "Piscar não medido nesta versão AMD"
-   ],
-   "fontes": [
-    "https://psref.lenovo.com/Detail/Legion/Legion_5_15AHP10?M=83M00002US",
-    "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m00002us"
-   ],
-   "ram_real": 16,
-   "ordem16": 3,
-   "nome": "Lenovo Legion 5 Gen 10 (2025) · Ryzen 7 260 · RTX 5060 115 W · 16 GB · 1 TB · OLED 15,1\"",
-   "videos": [
+  "fora": [
     {
-     "url": "https://www.youtube.com/watch?v=PBu4J1Y8-Go",
-     "titulo": "Lenovo Legion 5 - already the best RTX 5060 laptop?",
-     "canal": "Notebookcheck",
-     "data": "21/07/2025",
-     "duracao": "13:30",
-     "obs": "em inglês; Legion 5 de 2025"
+      "chave": "solo:https://www.bestbuy.com/product/acer-nitro-v-16-16-inch-180hz-gaming-laptop-core-7-240h-rtx-5060-32gb-512gb-ssd-obsidian-black/JJ8V8HGP24",
+      "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 32 GB · 512GB",
+      "url": "https://www.bestbuy.com/product/acer-nitro-v-16-16-inch-180hz-gaming-laptop-core-7-240h-rtx-5060-32gb-512gb-ssd-obsidian-black/JJ8V8HGP24",
+      "motivo": "O mesmo Nitro V 16, mais caro."
     },
     {
-     "url": "https://www.youtube.com/watch?v=TuPBAgJDokQ",
-     "titulo": "O LEGION FINALMENTE SUPEROU os CONCORRENTES?! Lenovo Legion 5i Gen10 com TELA OLED e uma RTX 5060",
-     "canal": "Lucas Ishii",
-     "data": "18/11/2025",
-     "duracao": "40:16",
-     "obs": "em português; versão Intel do mesmo corpo"
+      "chave": "pn:ANV16-72-72ZY:16gb",
+      "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5070 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0FRNL6NQ7",
+      "motivo": "Nitro V 16 com RTX 5070, 16 GB e 512 GB, processador comum e R$ 404 acima do teto: não compensa frente ao Nitro 16S AI."
+    },
+    {
+      "chave": "sp:gigabyte|gaming a16|i7-13620h|5060|32gb|1tb|fhd",
+      "nome": "Gigabyte Gaming A16 · i7-13620H · RTX 5060 · 32 GB · 1TB",
+      "url": "https://www.walmart.com/ip/21288504227",
+      "motivo": "Você pediu para tirar: desempenho pior que o Aero X16."
+    },
+    {
+      "chave": "sp:gigabyte|gaming a16|i7-13620h|5070|16gb|1tb|fhd",
+      "nome": "Gigabyte Gaming A16 · i7-13620H · RTX 5070 · 16 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0FDMF1CVP",
+      "motivo": "Você pediu para tirar: mesma linha do Gaming A16."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/20457558355",
+      "nome": "Lenovo Loq 15 · Ryzen 7 250 · RTX 5060 · 32 GB",
+      "url": "https://www.walmart.com/ip/20457558355",
+      "motivo": "Esgotado, provável upgrade do revendedor e processador mais fraco."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/21140362103",
+      "nome": "Acer · RTX 5060 · 512GB",
+      "url": "https://www.walmart.com/ip/21140362103",
+      "motivo": "Provável Nitro V 16 com upgrade do revendedor; o Nitro V 16S é melhor."
+    },
+    {
+      "chave": "sp:hp|omen 16|ryzen 9 8940hx|5060|16gb|512gb|fhd",
+      "nome": "HP Omen 16 · Ryzen 9 8940HX · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0FSS4VX72",
+      "motivo": "Pelo mesmo preço, o Legion 5i tem tela melhor, 1 TB e venda direta. O OMEN 16 tem 512 GB, tela de 62% sRGB e vendedor de terceiros."
+    },
+    {
+      "chave": "solo:https://www.amazon.com/dp/B0HKVZ7WBZ",
+      "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0HKVZ7WBZ",
+      "motivo": "É um A18 sem ficha nem teste, vendido por terceiros."
+    },
+    {
+      "chave": "solo:https://www.adorama.com/msi-katana-15-hx-b14wgk-293us-gaming-laptop/p/msikhxb14293",
+      "nome": "MSI Katana 15 HX · RTX 5070 · 16 GB · 1 TB",
+      "url": "https://www.adorama.com/msi-katana-15-hx-b14wgk-293us-gaming-laptop/p/msikhxb14293",
+      "motivo": "Encomenda: Adorama prevê 12/2026, depois da Black Friday. A versão RTX 5060 de 32 GB custa US$ 1.749 (R$ 10.383), também em encomenda, e passa do limite."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/16625005777",
+      "nome": "MSI Katana 15 · RTX 5070 · 1 TB (Walmart)",
+      "url": "https://www.walmart.com/ip/16625005777",
+      "motivo": "Esgotado no Walmart."
+    },
+    {
+      "chave": "sp:lenovo|legion pro 7i|ultra 9 275hx|5080|64gb|4tb|alta",
+      "nome": "Lenovo Legion Pro 7i · RTX 5080 · 64 GB · 4 TB",
+      "url": "https://www.amazon.com/dp/B096M4V5Q3",
+      "motivo": "Preço suspeito: US$ 1.299 por uma máquina que só em memória custaria mais que isso, vendida por terceiro (Delca Electronics) num anúncio antigo reaproveitado. Não comprar."
+    },
+    {
+      "chave": "pn:FA608UMI-NB73:16gb",
+      "nome": "ASUS TUF A16 FA608UMI · Ryzen 7 260 · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.walmart.com/ip/6001434674",
+      "motivo": "Mesmo processador e mesmo preço (US$ 1.399,99) do Nitro V 16S, que tem 32 GB e 1 TB em venda direta; este tem metade dos dois e vem de terceiro (Newegg)."
+    },
+    {
+      "chave": "solo:https://www.amazon.com/dp/B0FRNHHLZ5",
+      "nome": "Acer Nitro V 17 · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0FRNHHLZ5",
+      "motivo": "Rejulgado em 19/11 (16 GB agora entra): o mais barato (US$ 1.049,99), mas Ryzen 5, tela 1920×1080 de 17\", potência da placa não informada e 512 GB. Perde para o LOQ 15 (US$ 100 a mais, placa a 115 W)."
+    },
+    {
+      "chave": "solo:https://www.amazon.com/dp/B0GT6WK6PM",
+      "nome": "MSI Cyborg 17 · Core 5 210H · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0GT6WK6PM",
+      "motivo": "Processador de entrada (Core 5), 16 GB e 512 GB, vendido por terceiro (GS Electronics). Perde para o Aero em memória, SSD, tela e processador, e custa US$ 25 a mais."
+    },
+    {
+      "chave": "sp:lenovo|loq 15|i7-13650hx|5060|16gb|512gb|fhd",
+      "nome": "Lenovo LOQ 15 · i7-13650HX · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0HJGPYQXK",
+      "motivo": "Acima do teto (R$ 8.691) com 16 GB e 512 GB, vendido por terceiro (ProPrime). Em 01/11 o Legion 5i tinha 1 TB, tela melhor e venda direta por cerca de R$ 200 a mais."
+    },
+    {
+      "chave": "pn:1VH93USC94AH:16gb",
+      "nome": "Gigabyte Aero X16 · RTX 5060 · 16 GB · 1TB (Walmart)",
+      "url": "https://www.walmart.com/ip/17228810720",
+      "motivo": "O mesmo Aero de 16 GB e 1 TB, US$ 50 mais caro que na Amazon."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/18314365162",
+      "nome": "Lenovo · Ryzen 7 250 · RTX 5060 · 16 GB · 512GB (Walmart)",
+      "url": "https://www.walmart.com/ip/18314365162",
+      "motivo": "Anúncio sem o modelo, de terceiro; Ryzen 7 250 é o processador mais fraco da tabela. O LOQ 15 com a mesma configuração custa US$ 100 a menos na Best Buy."
+    },
+    {
+      "chave": "sp:hp|victus 15|ryzen ai 7 350|5060|16gb|1tb|fhd",
+      "nome": "HP Victus 15 · Ryzen AI 7 350 · RTX 5060 · 16 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0FLRWF779",
+      "motivo": "Mesmo processador e memória do Aero de 16 GB e 1 TB, que custa US$ 27 a menos e tem tela 2560×1600."
+    },
+    {
+      "chave": "pn:ANV17-41-R8ML:16gb",
+      "nome": "Acer Nitro V 17 · RTX 5060 · 16 GB · 512GB (Target)",
+      "url": "https://www.target.com/p/acer-nitro-v-17-3-fhd-ips-gaming-laptop-anv17-41-r8ml-nvidia-geforce-rtx-5060-16gb-ram-512gb-storage/-/A-1006150952",
+      "motivo": "Rejulgado em 19/11: o mesmo Nitro V 17 (Ryzen 5) mais caro que na Amazon e esgotado na Target."
+    },
+    {
+      "chave": "pn:ANV16-72-70F4:16gb",
+      "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0FS8BZDQ9",
+      "motivo": "O mesmo Nitro V 16 com metade da memória, só US$ 60 abaixo da versão de 32 GB."
+    },
+    {
+      "chave": "solo:https://www.amazon.com/dp/B0HMGYKX26",
+      "nome": "HP · Ryzen 7 8745HX · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0HMGYKX26",
+      "motivo": "O HyperX OMEN 15 com o mesmo processador, 16 GB e 1 TB custa US$ 1.199 no Walmart direto, US$ 151 a menos."
+    },
+    {
+      "chave": "sp:dell|alienware 15|ryzen 7 260|5060|16gb|512gb|fhd",
+      "nome": "Dell Alienware 15 · Ryzen 7 260 · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0HLCYXNT5",
+      "motivo": "Mesmo processador do Nitro V 16S, que tem 32 GB e 1 TB em venda direta pelo mesmo preço; este é de terceiro."
+    },
+    {
+      "chave": "sp:dell|alienware 15|ryzen 7 260|5060|16gb|1tb|fhd",
+      "nome": "Dell Alienware 15 · Ryzen 7 260 · 16 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0HLD7JGF5",
+      "motivo": "Mais caro que o Nitro V 16S (32 GB, 1 TB, venda direta), com o mesmo processador e metade da memória."
+    },
+    {
+      "chave": "sp:asus|tuf gaming a18|ryzen 7 260|5060|16gb|1tb|fhd",
+      "nome": "ASUS TUF A18 · Ryzen 7 260 · 16 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0H8R7TBRX",
+      "motivo": "US$ 36 mais caro que o Strix G16 (US$ 1.399, Walmart direto), que tem processador bem mais forte (Ryzen 9 9955HX contra Ryzen 7 260) e placa a 115 W; este é de terceiro (Montana Joe) e tem tela de 18 polegadas."
+    },
+    {
+      "chave": "pn:B2RWFKG-074US:16gb",
+      "nome": "MSI Cyborg 15 · RTX 5060 · 16 GB · 1TB (GS Electronics)",
+      "url": "https://www.amazon.com/dp/B0FSGJZDNT",
+      "motivo": "O mesmo Cyborg 15 sai por US$ 1.304,99 no Walmart; sem 2ª entrada de SSD."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/20785416889",
+      "nome": "Lenovo · i7-13650HX · RTX 5060 · 16 GB · 512GB (Walmart)",
+      "url": "https://www.walmart.com/ip/20785416889",
+      "motivo": "Provável LOQ 15, já tirado: acima do teto com 16 GB e 512 GB, de terceiro (Velztorm PC)."
+    },
+    {
+      "chave": "solo:https://pt.aliexpress.com/item/1005013558055044.html",
+      "nome": "Legion Y9000P · Ultra 9 275HX · RTX 5060 · 32 GB · 1TB (AliExpress)",
+      "url": "https://pt.aliexpress.com/item/1005013558055044.html",
+      "motivo": "Preço impossível para essa máquina (R$ 5.024): anúncio suspeito, não comprar."
+    },
+    {
+      "chave": "sp:hp|victus 15|ryzen 7 7445hs|5090|16gb|512gb|fhd",
+      "nome": "HP Victus 15 · Ryzen 7 7445HS · \"RTX 5090\" · 16 GB · 512GB",
+      "url": "https://www.amazon.com/dp/B0HDQV9YB7",
+      "motivo": "Combinação que não existe (Victus 15 não leva RTX 5090) a US$ 1.079, de terceiro: anúncio errado ou suspeito."
+    },
+    {
+      "chave": "solo:https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
+      "nome": "Hasee · i7-13650HX · RTX 5060 · 16 GB (Newegg)",
+      "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
+      "motivo": "Anúncio incoerente: o título diz 16 GB e RTX 5060, o link diz RTX 5080, 32 GB e 2 TB."
+    },
+    {
+      "chave": "solo:https://www.newegg.com/msi-15-0/p/1TS-0016-05F44",
+      "nome": "MSI · RTX 5060 · 16 GB · 512GB (Newegg)",
+      "url": "https://www.newegg.com/msi-15-0/p/1TS-0016-05F44",
+      "motivo": "Rejulgado em 19/11: anúncio sem o modelo, de terceiro; mais caro que o Strix G16 sem nada a mais."
+    },
+    {
+      "chave": "solo:https://www.amazon.com/dp/B0GKQFF6K7",
+      "nome": "MSI · RTX 5060 · 16 GB · 1TB (GS Electronics)",
+      "url": "https://www.amazon.com/dp/B0GKQFF6K7",
+      "motivo": "Mesmo preço (US$ 1.299,99) do Aero de 32 GB e 1 TB em venda direta, com metade da memória e de terceiro."
+    },
+    {
+      "chave": "solo:https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
+      "nome": "Lenovo · i7-13650HX · RTX 5060 · 16 GB · 512GB (Happy Bear)",
+      "url": "https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
+      "motivo": "Provável LOQ 15, já tirado: 16 GB e 512 GB, de terceiro, mais caro que o Aero de 32 GB."
+    },
+    {
+      "chave": "sp:msi|cyborg 15|core 7 240h|5060|16gb|1tb|fhd",
+      "nome": "MSI Cyborg 15 · Core 7 240H · 16 GB · 1TB (Newegg)",
+      "url": "https://www.newegg.com/msi-cyborg-15-6-geforce-rtx-5060-laptop-gpu-intel-core-7-240h-fhd-16gb-memory-1tb-ssd/p/2WC-000C-0JTV3",
+      "motivo": "Placa limitada a 55–70 W, 16 GB e acima do teto, de terceiro."
+    },
+    {
+      "chave": "sp:acer|nitro v 15|i7-13620h|5060|16gb|512gb|fhd",
+      "nome": "Acer Nitro V 15 · i7-13620H · 16 GB · 512GB",
+      "url": "https://www.newegg.com/acer-america-15-6-rtx-5060-intel-core-i7-13620h-16gb-memory-512gb-ssd/p/2WC-000K-03PA7",
+      "motivo": "Acima do teto com 16 GB, 512 GB e processador comum, de terceiro."
+    },
+    {
+      "chave": "sp:hasee|hasee t8 pro|i9-14900hx|5060|16gb|1tb|alta",
+      "nome": "Hasee T8 Pro · i9-14900HX · RTX 5060 · 16 GB · 1TB",
+      "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i9-14900hx-qhd-16gb-memory-1tb-ssd/p/2WC-004U-00069",
+      "motivo": "O mesmo Hasee T8 Pro com i7-14700HX e 32 GB custa só US$ 20 a mais."
+    },
+    {
+      "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|512gb|alta",
+      "nome": "MECHREVO Aurora 16x · i7-14650HX · RTX 5060 · 16 GB · 512GB (Amazon, CyberGamers)",
+      "url": "https://www.amazon.com/dp/B0H7BJW482",
+      "motivo": "Rejulgado em 19/11: mesmo processador do Strix G16, mas US$ 20 mais caro, metade do SSD, potência da placa não informada, marca sem garantia aqui e vendedor de terceiros."
+    },
+    {
+      "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|1tb|alta",
+      "nome": "MECHREVO Aurora 16x · i7-14650HX · RTX 5060 · 16 GB · 1TB (Amazon, CyberGamers)",
+      "url": "https://www.amazon.com/dp/B0H7BBK1LC",
+      "motivo": "Acima do teto (US$ 1.349,99) com 16 GB, de terceiro e potência da placa não informada; o Strix G16 custa US$ 49 a mais com processador e placa provadamente superiores, em venda direta."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/20906950993",
+      "nome": "MSI Cyborg 15 Max · Core 7 240H · RTX 5070 · 16 GB",
+      "url": "https://www.walmart.com/ip/20906950993",
+      "motivo": "Cyborg 15: RTX 5070 presa a 60 W; perde para o Strix G16, de 115 W e mais barato."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/21074302857",
+      "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
+      "url": "https://www.walmart.com/ip/21074302857",
+      "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/20566065108",
+      "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
+      "url": "https://www.walmart.com/ip/20566065108",
+      "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
+    },
+    {
+      "chave": "solo:https://www.walmart.com/ip/18103172799",
+      "nome": "MSI Cyborg 15 · Ryzen 9 270 · RTX 5060 · 16 GB · 1TB",
+      "url": "https://www.walmart.com/ip/18103172799",
+      "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
+    },
+    {
+      "chave": "pn:B2HWFKG-006US:16gb",
+      "nome": "MSI Cyborg A15 · RTX 5060 · 16 GB · 1TB",
+      "url": "https://us-store.msi.com/Laptops/Gaming-Series/Cyborg-A15-AI-B2HWFKG-006US",
+      "motivo": "Placa a 55 W e mais caro que o Strix G16."
+    },
+    {
+      "chave": "sp:asus|tuf a16|ryzen 7 8745hx|5060|16gb|512gb|fhd",
+      "nome": "ASUS TUF A16 · Ryzen 7 8745HX · RTX 5060 · 16 GB · 512GB",
+      "url": "https://www.walmart.com/ip/High-Performance-Laptop-Computer-for-Everyday-Use/20135016910",
+      "motivo": "Conferido em 19/11: o US$ 1.099 de 15/11 acabou; agora US$ 1.499,99 por terceiro (Value Tech), acima do limite."
+    },
+    {
+      "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
+      "nome": "Hasee S8 · i7-13620H · RTX 5060 · 16 GB · 1 TB (Newegg)",
+      "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
+      "motivo": "É de 16 GB (título diz \"16G\"). US$ 1.189,99, só US$ 9 abaixo do Crosshair 16, que é venda direta, tem processador mais forte (12 × 10 núcleos), tela 2560×1600 medida sem piscar e teste independente; este é de terceiro, com tela 1920×1080 e nenhum teste."
+    },
+    {
+      "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
+      "nome": "Hasee S8 · i7-13620H · RTX 5060 · 16 GB · 1 TB (Newegg, 2º anúncio)",
+      "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
+      "motivo": "É de 16 GB (título diz \"16G\"). US$ 1.189,99, só US$ 9 abaixo do Crosshair 16, que é venda direta, tem processador mais forte (12 × 10 núcleos), tela 2560×1600 medida sem piscar e teste independente; este é de terceiro, com tela 1920×1080 e nenhum teste."
+    },
+    {
+      "chave": "solo:https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
+      "nome": "Acer Nitro V 16S · Core 7 240H · RTX 5070 · 16 GB · 1 TB (B&H)",
+      "url": "https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
+      "motivo": "RTX 5070 presa a 85 W (tabela Acer), na prática perto de uma 5060 a 115 W; custa US$ 1.399 (R$ 8.800), US$ 200 a mais que o Crosshair 16, que tem tela melhor e o mesmo 1 TB."
+    },
+    {
+      "chave": "pn:ANV16S-71-71BS:16gb",
+      "nome": "Acer Nitro V 16S ANV16S-71-71BS · RTX 5070 · 16 GB · 1 TB",
+      "url": "https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
+      "motivo": "Mesmo aparelho já descartado (outra chave): RTX 5070 presa a 85 W (tabela Acer), na prática perto de uma 5060 a 115 W; US$ 1.399 (R$ 8.491), US$ 200 a mais que o Crosshair 16, que tem tela melhor e o mesmo 1 TB."
     }
-   ]
-  }
- },
- "fora": [
-  {
-   "chave": "solo:https://www.bestbuy.com/product/acer-nitro-v-16-16-inch-180hz-gaming-laptop-core-7-240h-rtx-5060-32gb-512gb-ssd-obsidian-black/JJ8V8HGP24",
-   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 32 GB · 512GB",
-   "url": "https://www.bestbuy.com/product/acer-nitro-v-16-16-inch-180hz-gaming-laptop-core-7-240h-rtx-5060-32gb-512gb-ssd-obsidian-black/JJ8V8HGP24",
-   "motivo": "O mesmo Nitro V 16, mais caro."
-  },
-  {
-   "chave": "pn:ANV16-72-72ZY:16gb",
-   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5070 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0FRNL6NQ7",
-   "motivo": "Nitro V 16 com RTX 5070, 16 GB e 512 GB, processador comum e R$ 404 acima do teto: não compensa frente ao Nitro 16S AI."
-  },
-  {
-   "chave": "sp:gigabyte|gaming a16|i7-13620h|5060|32gb|1tb|fhd",
-   "nome": "Gigabyte Gaming A16 · i7-13620H · RTX 5060 · 32 GB · 1TB",
-   "url": "https://www.walmart.com/ip/21288504227",
-   "motivo": "Você pediu para tirar: desempenho pior que o Aero X16."
-  },
-  {
-   "chave": "sp:gigabyte|gaming a16|i7-13620h|5070|16gb|1tb|fhd",
-   "nome": "Gigabyte Gaming A16 · i7-13620H · RTX 5070 · 16 GB · 1TB",
-   "url": "https://www.amazon.com/dp/B0FDMF1CVP",
-   "motivo": "Você pediu para tirar: mesma linha do Gaming A16."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/20457558355",
-   "nome": "Lenovo Loq 15 · Ryzen 7 250 · RTX 5060 · 32 GB",
-   "url": "https://www.walmart.com/ip/20457558355",
-   "motivo": "Esgotado, provável upgrade do revendedor e processador mais fraco."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/21140362103",
-   "nome": "Acer · RTX 5060 · 512GB",
-   "url": "https://www.walmart.com/ip/21140362103",
-   "motivo": "Provável Nitro V 16 com upgrade do revendedor; o Nitro V 16S é melhor."
-  },
-  {
-   "chave": "sp:hp|omen 16|ryzen 9 8940hx|5060|16gb|512gb|fhd",
-   "nome": "HP Omen 16 · Ryzen 9 8940HX · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0FSS4VX72",
-   "motivo": "Pelo mesmo preço, o Legion 5i tem tela melhor, 1 TB e venda direta. O OMEN 16 tem 512 GB, tela de 62% sRGB e vendedor de terceiros."
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0HKVZ7WBZ",
-   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0HKVZ7WBZ",
-   "motivo": "É um A18 sem ficha nem teste, vendido por terceiros."
-  },
-  {
-   "chave": "solo:https://www.adorama.com/msi-katana-15-hx-b14wgk-293us-gaming-laptop/p/msikhxb14293",
-   "nome": "MSI Katana 15 HX · RTX 5070 · 16 GB · 1 TB",
-   "url": "https://www.adorama.com/msi-katana-15-hx-b14wgk-293us-gaming-laptop/p/msikhxb14293",
-   "motivo": "Encomenda: Adorama prevê 12/2026, depois da Black Friday. A versão RTX 5060 de 32 GB custa US$ 1.749 (R$ 10.383), também em encomenda, e passa do limite."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/16625005777",
-   "nome": "MSI Katana 15 · RTX 5070 · 1 TB (Walmart)",
-   "url": "https://www.walmart.com/ip/16625005777",
-   "motivo": "Esgotado no Walmart."
-  },
-  {
-   "chave": "sp:lenovo|legion pro 7i|ultra 9 275hx|5080|64gb|4tb|alta",
-   "nome": "Lenovo Legion Pro 7i · RTX 5080 · 64 GB · 4 TB",
-   "url": "https://www.amazon.com/dp/B096M4V5Q3",
-   "motivo": "Preço suspeito: US$ 1.299 por uma máquina que só em memória custaria mais que isso, vendida por terceiro (Delca Electronics) num anúncio antigo reaproveitado. Não comprar."
-  },
-  {
-   "chave": "pn:FA608UMI-NB73:16gb",
-   "nome": "ASUS TUF A16 FA608UMI · Ryzen 7 260 · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.walmart.com/ip/6001434674",
-   "motivo": "Mesmo processador e mesmo preço (US$ 1.399,99) do Nitro V 16S, que tem 32 GB e 1 TB em venda direta; este tem metade dos dois e vem de terceiro (Newegg)."
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0FRNHHLZ5",
-   "nome": "Acer Nitro V 17 · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0FRNHHLZ5",
-   "motivo": "Rejulgado em 19/11 (16 GB agora entra): o mais barato (US$ 1.049,99), mas Ryzen 5, tela 1920×1080 de 17\", potência da placa não informada e 512 GB. Perde para o LOQ 15 (US$ 100 a mais, placa a 115 W)."
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0GT6WK6PM",
-   "nome": "MSI Cyborg 17 · Core 5 210H · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0GT6WK6PM",
-   "motivo": "Processador de entrada (Core 5), 16 GB e 512 GB, vendido por terceiro (GS Electronics). Perde para o Aero em memória, SSD, tela e processador, e custa US$ 25 a mais."
-  },
-  {
-   "chave": "sp:lenovo|loq 15|i7-13650hx|5060|16gb|512gb|fhd",
-   "nome": "Lenovo LOQ 15 · i7-13650HX · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0HJGPYQXK",
-   "motivo": "Acima do teto (R$ 8.691) com 16 GB e 512 GB, vendido por terceiro (ProPrime). Em 01/11 o Legion 5i tinha 1 TB, tela melhor e venda direta por cerca de R$ 200 a mais."
-  },
-  {
-   "chave": "pn:1VH93USC94AH:16gb",
-   "nome": "Gigabyte Aero X16 · RTX 5060 · 16 GB · 1TB (Walmart)",
-   "url": "https://www.walmart.com/ip/17228810720",
-   "motivo": "O mesmo Aero de 16 GB e 1 TB, US$ 50 mais caro que na Amazon."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/18314365162",
-   "nome": "Lenovo · Ryzen 7 250 · RTX 5060 · 16 GB · 512GB (Walmart)",
-   "url": "https://www.walmart.com/ip/18314365162",
-   "motivo": "Anúncio sem o modelo, de terceiro; Ryzen 7 250 é o processador mais fraco da tabela. O LOQ 15 com a mesma configuração custa US$ 100 a menos na Best Buy."
-  },
-  {
-   "chave": "sp:hp|victus 15|ryzen ai 7 350|5060|16gb|1tb|fhd",
-   "nome": "HP Victus 15 · Ryzen AI 7 350 · RTX 5060 · 16 GB · 1TB",
-   "url": "https://www.amazon.com/dp/B0FLRWF779",
-   "motivo": "Mesmo processador e memória do Aero de 16 GB e 1 TB, que custa US$ 27 a menos e tem tela 2560×1600."
-  },
-  {
-   "chave": "pn:ANV17-41-R8ML:16gb",
-   "nome": "Acer Nitro V 17 · RTX 5060 · 16 GB · 512GB (Target)",
-   "url": "https://www.target.com/p/acer-nitro-v-17-3-fhd-ips-gaming-laptop-anv17-41-r8ml-nvidia-geforce-rtx-5060-16gb-ram-512gb-storage/-/A-1006150952",
-   "motivo": "Rejulgado em 19/11: o mesmo Nitro V 17 (Ryzen 5) mais caro que na Amazon e esgotado na Target."
-  },
-  {
-   "chave": "pn:ANV16-72-70F4:16gb",
-   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0FS8BZDQ9",
-   "motivo": "O mesmo Nitro V 16 com metade da memória, só US$ 60 abaixo da versão de 32 GB."
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0HMGYKX26",
-   "nome": "HP · Ryzen 7 8745HX · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0HMGYKX26",
-   "motivo": "O HyperX OMEN 15 com o mesmo processador, 16 GB e 1 TB custa US$ 1.199 no Walmart direto, US$ 151 a menos."
-  },
-  {
-   "chave": "sp:dell|alienware 15|ryzen 7 260|5060|16gb|512gb|fhd",
-   "nome": "Dell Alienware 15 · Ryzen 7 260 · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0HLCYXNT5",
-   "motivo": "Mesmo processador do Nitro V 16S, que tem 32 GB e 1 TB em venda direta pelo mesmo preço; este é de terceiro."
-  },
-  {
-   "chave": "sp:dell|alienware 15|ryzen 7 260|5060|16gb|1tb|fhd",
-   "nome": "Dell Alienware 15 · Ryzen 7 260 · 16 GB · 1TB",
-   "url": "https://www.amazon.com/dp/B0HLD7JGF5",
-   "motivo": "Mais caro que o Nitro V 16S (32 GB, 1 TB, venda direta), com o mesmo processador e metade da memória."
-  },
-  {
-   "chave": "sp:asus|tuf gaming a18|ryzen 7 260|5060|16gb|1tb|fhd",
-   "nome": "ASUS TUF A18 · Ryzen 7 260 · 16 GB · 1TB",
-   "url": "https://www.amazon.com/dp/B0H8R7TBRX",
-   "motivo": "US$ 36 mais caro que o Strix G16 (US$ 1.399, Walmart direto), que tem processador bem mais forte (Ryzen 9 9955HX contra Ryzen 7 260) e placa a 115 W; este é de terceiro (Montana Joe) e tem tela de 18 polegadas."
-  },
-  {
-   "chave": "pn:B2RWFKG-074US:16gb",
-   "nome": "MSI Cyborg 15 · RTX 5060 · 16 GB · 1TB (GS Electronics)",
-   "url": "https://www.amazon.com/dp/B0FSGJZDNT",
-   "motivo": "O mesmo Cyborg 15 sai por US$ 1.304,99 no Walmart; sem 2ª entrada de SSD."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/20785416889",
-   "nome": "Lenovo · i7-13650HX · RTX 5060 · 16 GB · 512GB (Walmart)",
-   "url": "https://www.walmart.com/ip/20785416889",
-   "motivo": "Provável LOQ 15, já tirado: acima do teto com 16 GB e 512 GB, de terceiro (Velztorm PC)."
-  },
-  {
-   "chave": "solo:https://pt.aliexpress.com/item/1005013558055044.html",
-   "nome": "Legion Y9000P · Ultra 9 275HX · RTX 5060 · 32 GB · 1TB (AliExpress)",
-   "url": "https://pt.aliexpress.com/item/1005013558055044.html",
-   "motivo": "Preço impossível para essa máquina (R$ 5.024): anúncio suspeito, não comprar."
-  },
-  {
-   "chave": "sp:hp|victus 15|ryzen 7 7445hs|5090|16gb|512gb|fhd",
-   "nome": "HP Victus 15 · Ryzen 7 7445HS · \"RTX 5090\" · 16 GB · 512GB",
-   "url": "https://www.amazon.com/dp/B0HDQV9YB7",
-   "motivo": "Combinação que não existe (Victus 15 não leva RTX 5090) a US$ 1.079, de terceiro: anúncio errado ou suspeito."
-  },
-  {
-   "chave": "solo:https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
-   "nome": "Hasee · i7-13650HX · RTX 5060 · 16 GB (Newegg)",
-   "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
-   "motivo": "Anúncio incoerente: o título diz 16 GB e RTX 5060, o link diz RTX 5080, 32 GB e 2 TB."
-  },
-  {
-   "chave": "solo:https://www.newegg.com/msi-15-0/p/1TS-0016-05F44",
-   "nome": "MSI · RTX 5060 · 16 GB · 512GB (Newegg)",
-   "url": "https://www.newegg.com/msi-15-0/p/1TS-0016-05F44",
-   "motivo": "Rejulgado em 19/11: anúncio sem o modelo, de terceiro; mais caro que o Strix G16 sem nada a mais."
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0GKQFF6K7",
-   "nome": "MSI · RTX 5060 · 16 GB · 1TB (GS Electronics)",
-   "url": "https://www.amazon.com/dp/B0GKQFF6K7",
-   "motivo": "Mesmo preço (US$ 1.299,99) do Aero de 32 GB e 1 TB em venda direta, com metade da memória e de terceiro."
-  },
-  {
-   "chave": "solo:https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
-   "nome": "Lenovo · i7-13650HX · RTX 5060 · 16 GB · 512GB (Happy Bear)",
-   "url": "https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
-   "motivo": "Provável LOQ 15, já tirado: 16 GB e 512 GB, de terceiro, mais caro que o Aero de 32 GB."
-  },
-  {
-   "chave": "sp:msi|cyborg 15|core 7 240h|5060|16gb|1tb|fhd",
-   "nome": "MSI Cyborg 15 · Core 7 240H · 16 GB · 1TB (Newegg)",
-   "url": "https://www.newegg.com/msi-cyborg-15-6-geforce-rtx-5060-laptop-gpu-intel-core-7-240h-fhd-16gb-memory-1tb-ssd/p/2WC-000C-0JTV3",
-   "motivo": "Placa limitada a 55–70 W, 16 GB e acima do teto, de terceiro."
-  },
-  {
-   "chave": "sp:acer|nitro v 15|i7-13620h|5060|16gb|512gb|fhd",
-   "nome": "Acer Nitro V 15 · i7-13620H · 16 GB · 512GB",
-   "url": "https://www.newegg.com/acer-america-15-6-rtx-5060-intel-core-i7-13620h-16gb-memory-512gb-ssd/p/2WC-000K-03PA7",
-   "motivo": "Acima do teto com 16 GB, 512 GB e processador comum, de terceiro."
-  },
-  {
-   "chave": "sp:hasee|hasee t8 pro|i9-14900hx|5060|16gb|1tb|alta",
-   "nome": "Hasee T8 Pro · i9-14900HX · RTX 5060 · 16 GB · 1TB",
-   "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i9-14900hx-qhd-16gb-memory-1tb-ssd/p/2WC-004U-00069",
-   "motivo": "O mesmo Hasee T8 Pro com i7-14700HX e 32 GB custa só US$ 20 a mais."
-  },
-  {
-   "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|512gb|alta",
-   "nome": "MECHREVO Aurora 16x · i7-14650HX · RTX 5060 · 16 GB · 512GB (Amazon, CyberGamers)",
-   "url": "https://www.amazon.com/dp/B0H7BJW482",
-   "motivo": "Rejulgado em 19/11: mesmo processador do Strix G16, mas US$ 20 mais caro, metade do SSD, potência da placa não informada, marca sem garantia aqui e vendedor de terceiros."
-  },
-  {
-   "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|1tb|alta",
-   "nome": "MECHREVO Aurora 16x · i7-14650HX · RTX 5060 · 16 GB · 1TB (Amazon, CyberGamers)",
-   "url": "https://www.amazon.com/dp/B0H7BBK1LC",
-   "motivo": "Acima do teto (US$ 1.349,99) com 16 GB, de terceiro e potência da placa não informada; o Strix G16 custa US$ 49 a mais com processador e placa provadamente superiores, em venda direta."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/20906950993",
-   "nome": "MSI Cyborg 15 Max · Core 7 240H · RTX 5070 · 16 GB",
-   "url": "https://www.walmart.com/ip/20906950993",
-   "motivo": "Cyborg 15: RTX 5070 presa a 60 W; perde para o Strix G16, de 115 W e mais barato."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/21074302857",
-   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
-   "url": "https://www.walmart.com/ip/21074302857",
-   "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/20566065108",
-   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
-   "url": "https://www.walmart.com/ip/20566065108",
-   "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/18103172799",
-   "nome": "MSI Cyborg 15 · Ryzen 9 270 · RTX 5060 · 16 GB · 1TB",
-   "url": "https://www.walmart.com/ip/18103172799",
-   "motivo": "Placa a 55 W e mais caro que o Strix G16 (115 W, 1 TB)."
-  },
-  {
-   "chave": "pn:B2HWFKG-006US:16gb",
-   "nome": "MSI Cyborg A15 · RTX 5060 · 16 GB · 1TB",
-   "url": "https://us-store.msi.com/Laptops/Gaming-Series/Cyborg-A15-AI-B2HWFKG-006US",
-   "motivo": "Placa a 55 W e mais caro que o Strix G16."
-  },
-  {
-   "chave": "sp:asus|tuf a16|ryzen 7 8745hx|5060|16gb|512gb|fhd",
-   "nome": "ASUS TUF A16 · Ryzen 7 8745HX · RTX 5060 · 16 GB · 512GB",
-   "url": "https://www.walmart.com/ip/High-Performance-Laptop-Computer-for-Everyday-Use/20135016910",
-   "motivo": "Conferido em 19/11: o US$ 1.099 de 15/11 acabou; agora US$ 1.499,99 por terceiro (Value Tech), acima do limite."
-  },
-  {
-   "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
-   "nome": "Hasee S8 · i7-13620H · RTX 5060 · 16 GB · 1 TB (Newegg)",
-   "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
-   "motivo": "É de 16 GB (título diz \"16G\"). US$ 1.189,99, só US$ 9 abaixo do Crosshair 16, que é venda direta, tem processador mais forte (12 × 10 núcleos), tela 2560×1600 medida sem piscar e teste independente; este é de terceiro, com tela 1920×1080 e nenhum teste."
-  },
-  {
-   "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
-   "nome": "Hasee S8 · i7-13620H · RTX 5060 · 16 GB · 1 TB (Newegg, 2º anúncio)",
-   "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
-   "motivo": "É de 16 GB (título diz \"16G\"). US$ 1.189,99, só US$ 9 abaixo do Crosshair 16, que é venda direta, tem processador mais forte (12 × 10 núcleos), tela 2560×1600 medida sem piscar e teste independente; este é de terceiro, com tela 1920×1080 e nenhum teste."
-  },
-  {
-   "chave": "solo:https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
-   "nome": "Acer Nitro V 16S · Core 7 240H · RTX 5070 · 16 GB · 1 TB (B&H)",
-   "url": "https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
-   "motivo": "RTX 5070 presa a 85 W (tabela Acer), na prática perto de uma 5060 a 115 W; custa US$ 1.399 (R$ 8.800), US$ 200 a mais que o Crosshair 16, que tem tela melhor e o mesmo 1 TB."
-  }
- ]
+  ]
 }

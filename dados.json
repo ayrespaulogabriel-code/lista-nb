@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29T11:35:19.788Z",
+ "gerado": "2026-11-29T11:36:39.120Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
@@ -573,11 +573,7 @@
     }
    ],
    "menor_visto": 1289.49,
-   "promo": {
-    "queda_usd": 1.5,
-    "queda_pct": 0.1,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [],
    "conferir": [],
    "ssd2": "sim",
@@ -2551,11 +2547,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1364,
-   "promo": {
-    "queda_usd": 1.96,
-    "queda_pct": 0.1,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "em avaliação",
     "conferir",
@@ -3136,11 +3128,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1349,
-   "promo": {
-    "queda_usd": 10,
-    "queda_pct": 0.7,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -3398,11 +3386,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1475,
-   "promo": {
-    "queda_usd": 3,
-    "queda_pct": 0.2,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -3985,5 +3969,5 @@
    "pos": 79
   }
  ],
- "varredura_em": "2026-11-29T11:35:19.788Z"
+ "varredura_em": "2026-11-29T11:36:39.120Z"
 }
