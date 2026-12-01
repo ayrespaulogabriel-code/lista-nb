@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T12:00:47.871Z",
+ "gerado": "2026-12-01T12:02:57.280Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
@@ -575,11 +575,7 @@
     }
    ],
    "menor_visto": 1395.14,
-   "promo": {
-    "queda_usd": 24.85,
-    "queda_pct": 1.8,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [],
    "conferir": [],
    "ssd2": "sim",
@@ -620,11 +616,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1099,
-   "promo": {
-    "queda_usd": 250,
-    "queda_pct": 18.5,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -1295,7 +1287,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 2 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -1338,7 +1331,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 2 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -1974,7 +1968,8 @@
     "não confirmado"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 2 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2641,11 +2636,7 @@
     }
    ],
    "menor_visto": 1049.99,
-   "promo": {
-    "queda_usd": 98.77,
-    "queda_pct": 6.6,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto"
    ],
@@ -4081,5 +4072,5 @@
    "pos": 81
   }
  ],
- "varredura_em": "2026-12-01T12:00:47.871Z"
+ "varredura_em": "2026-12-01T12:02:57.280Z"
 }

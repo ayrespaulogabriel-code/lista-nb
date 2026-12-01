@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-29",
+  "data": "2026-12-01",
   "secoes": [
     {
       "titulo": "Melhor opção",
@@ -7,7 +7,7 @@
         {
           "nome": "MSI Crosshair 16 (A16 HX) · Ryzen 7 8840HX · RTX 5060 115 W · 16 GB · 1 TB",
           "url": "https://www.walmart.com/ip/20881124433",
-          "texto": "US$ 1.199 no Walmart direto (busca de 29/11; estoque lido na ficha em 26/11): R$ 7.277 com o imposto, R$ 1.223 abaixo do teto. Mesmo preço do OMEN 15, com tela muito melhor (100% sRGB, ~520 nits) e medida sem piscar (versão Intel do mesmo corpo). Ponto fraco: ventoinha alta e superfície quente quando joga. Se silêncio pesar mais que tela, o OMEN 15, também a US$ 1.199. Nenhum 32 GB visto hoje cabe no limite."
+          "texto": "US$ 1.199 no Walmart direto (coleta de 01/12): R$ 7.287 com o imposto, R$ 1.213 abaixo do teto. Mesmo preço do OMEN 15, com tela muito melhor (100% sRGB, ~520 nits) e medida sem piscar (versão Intel do mesmo corpo). Ponto fraco: ventoinha alta e superfície quente quando joga. Se silêncio pesar mais que tela, o OMEN 15, também a US$ 1.199. Novo hoje: TUF A16 com RTX 5070 a US$ 1.474,99 na Best Buy (R$ 8.964), placa mais forte, mas R$ 1.677 a mais. Nenhum 32 GB visto hoje cabe no limite."
         }
       ]
     },
@@ -155,8 +155,8 @@
     {
       "titulo": "Aero X16 32 GB: não voltou",
       "paragrafos": [
-        "Não apareceu em nenhuma loja lida em 29/11. Em 26/11: Walmart US$ 1.879,99; Best Buy US$ 1.799 por terceiro. Era US$ 1.299,99 até 15/11. Continua vigiado.",
-        "Nenhum 32 GB visto hoje cabe no limite. O Nitro V 16 32 GB/512 GB de US$ 1.419,99 no Walmart (R$ 8.619 com o dólar de hoje, kit com mouse, placa limitada a 85 W) é de 26/11 e não apareceu na busca de hoje. O Cyborg 15 de 32 GB/1 TB custa US$ 1.549 na Adorama, acima do limite."
+        "Não apareceu em nenhuma loja lida em 30/11 e 01/12. Em 26/11: Walmart US$ 1.879,99; Best Buy US$ 1.799 por terceiro. Era US$ 1.299,99 até 15/11. Continua vigiado.",
+        "Nenhum 32 GB visto hoje cabe no limite. O mais próximo: Cyborg 15 de 32 GB/1 TB a US$ 1.549 na Adorama (placa a 55–70 W) e Alienware 15.3 de 32 GB a US$ 1.799,99 na Best Buy."
       ]
     },
     {
@@ -233,15 +233,15 @@
     {
       "titulo": "Promoções",
       "paragrafos": [
-        "Domingo depois da Black Friday. Dólar oficial 5,543 (27/11), mais baixo que em 26/11: teto US$ 1.400, limite US$ 1.482.",
-        "Best Buy: o Acer Nitro V 16 de 16 GB/512 GB, que estava a US$ 1.049,99, voltou para US$ 1.504,99.",
-        "Suspeito, não comprar: Legion Y9000P de 32 GB no AliExpress a R$ 4.373."
+        "Cyber Monday (lojas lidas na noite de 30/11; coleta automática na manhã de 01/12). Dólar oficial 5,5501 (30/11): teto US$ 1.398, limite US$ 1.480.",
+        "Best Buy: o Nitro V 16 de 16 GB/512 GB continua a US$ 1.504,99. Novo: TUF A16 RTX 5070 a US$ 1.474,99 (preço de comparação US$ 2.224,99). B&H: Legion 5i de 16 GB subiu de US$ 1.349 para 1.999.",
+        "Suspeito, não comprar: HP Victus 15 com \"RTX 5080/5090\" e 64 GB a US$ 1.199–1.340 na Amazon, de terceiros. O Y9000P de 32 GB a preço irreal sumiu do AliExpress."
       ]
     },
     {
       "titulo": "Custo desta atualização",
       "paragrafos": [
-        "29/11/2026: janela de 5 h de 2% para 7% (+5 pontos); semanal de 44% para 45% (+1). Tempo total 37 min (08:00–08:37): Chrome 6 min, script 26 min, análise e publicação 5 min. O número do /usage é inteiro e da conta toda."
+        "Rodada em duas partes, porque a sessão foi interrompida depois da leitura das lojas. Parte 1, 30/11 23:13–23:19: Chrome e navegador do app, 6 min; janela de 5 h começou em 31% (o fim não foi medido) e semanal em 75%. Parte 2, 01/12 08:28–09:10: script 32 min, análise e publicação ~10 min; janela de 5 h de 2% para 11% (+9), semanal de 77% para 78% (+1). Tempo total ~48 min. O semanal subiu 75%→78% (+3) ao todo, mas a noite inclui o que outras sessões gastaram. O número do /usage é inteiro e da conta toda."
       ]
     }
   ],
@@ -422,7 +422,7 @@
     },
     "sp:asus|strix g16|ryzen 9 9955hx|5060|16gb|1tb|fhd": {
       "veredito": "Mais potência entre os 16 GB",
-      "por_que": "US$ 1.399 no Walmart direto (R$ 8.800, R$ 300 acima do teto): processador de 16 núcleos e 115 W, mas 2,5 kg e tela sem medição. Só se o processador pesar muito.",
+      "por_que": "US$ 1.399 no Walmart direto (coleta de 01/12): R$ 8.502 com o imposto, R$ 6 acima do teto. Processador de 16 núcleos e placa a 115 W, mas 2,5 kg e tela sem medição. Só se o processador pesar muito; para jogo, o TUF A16 com RTX 5070 (R$ 462 a mais) rende mais.",
       "fortes": [
         "RTX 5060 a 115 W (ASUS EUA), contra 85 W dos Nitro e do Aero",
         "Ryzen 9 9955HX, 16 núcleos",
@@ -432,7 +432,7 @@
       ],
       "fracos": [
         "16 GB num pente só",
-        "R$ 54 acima do teto",
+        "R$ 6 acima do teto",
         "Tela 1920×1200 sem brilho publicado",
         "2,50 kg",
         "Ruído só aproximado (outra versão, 41–54 dB em carga)",
@@ -903,7 +903,7 @@
         "https://www.amazon.com/dp/B0HS48L27B"
       ],
       "ram_real": 16,
-      "ordem16": 11,
+      "ordem16": 12,
       "nome": "ASUS TUF A16 · Ryzen 7 8745HX · RTX 5060 115 W · 16 GB",
       "videos": [
         {
@@ -971,6 +971,43 @@
           "data": "18/11/2025",
           "duracao": "40:16",
           "obs": "em português; versão Intel do mesmo corpo"
+        }
+      ]
+    },
+    "sp:asus|tuf a16|ryzen 9 8940hx|5070|16gb|512gb|fhd": {
+      "veredito": "O único com RTX 5070 a 115 W dentro do limite",
+      "por_que": "US$ 1.474,99 na Best Buy, vendido pela própria loja, retirada hoje em Hialeah (ficha lida em 01/12): R$ 8.964 com o imposto, R$ 464 acima do teto e R$ 36 abaixo do limite. Placa de vídeo um degrau acima de todos os outros 16 GB, processador de 16 núcleos. Custa R$ 1.677 a mais que o Crosshair 16, com metade do SSD e tela sem medição: só se jogo pesado for prioridade.",
+      "fortes": [
+        "RTX 5070 a 115 W (ASUS; chassis.md), os outros 16 GB vão até RTX 5060",
+        "Ryzen 9 8940HX, 16 núcleos (~32.500 no Cinebench R23 vários núcleos)",
+        "2ª entrada de SSD (chassis.md, Notebookcheck 1122766)",
+        "Memória até 64 GB, 2 pentes",
+        "Best Buy direto, retirada hoje (Hialeah, 01/12)"
+      ],
+      "fracos": [
+        "SSD de 512 GB (a 2ª entrada resolve depois)",
+        "R$ 464 acima do teto",
+        "Tela 1920×1200 165 Hz sem medição de brilho nem de piscar",
+        "2,21 kg",
+        "Ruído aproximado na versão RTX 5070: 38–57 dB em carga (alto em jogo; chassis.md)"
+      ],
+      "ordem16": 11,
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=gELmuJ42WaU",
+          "titulo": "Best Asus TUF 2025 Gaming Laptop Yet?! | Asus TUF FA608PP Review",
+          "canal": "Binosha Tech",
+          "data": "não lida",
+          "duracao": "11:37",
+          "obs": "em inglês; mesmo modelo (FA608PP)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UguWmqEEH7c",
+          "titulo": "ASUS TUF A16 – RTX 5070 + Ryzen 9 8940HX – 19 Games Tested",
+          "canal": "PC Support & Gaming Test",
+          "data": "não lida",
+          "duracao": "9:27",
+          "obs": "em inglês; só jogos, mesma configuração"
         }
       ]
     }
@@ -1257,6 +1294,18 @@
       "nome": "Acer Nitro V 16S ANV16S-71-71BS · RTX 5070 · 16 GB · 1 TB",
       "url": "https://www.bhphotovideo.com/c/product/1911070-REG/acer_anv16s_71_71bs_16_nitro_16s_gaming.html",
       "motivo": "Mesmo aparelho já descartado (outra chave): RTX 5070 presa a 85 W (tabela Acer), na prática perto de uma 5060 a 115 W; US$ 1.399 (R$ 8.491), US$ 200 a mais que o Crosshair 16, que tem tela melhor e o mesmo 1 TB."
+    },
+    {
+      "chave": "sp:hp|victus 15|ryzen 7 7445hs|5080|64gb|1tb|fhd",
+      "nome": "HP Victus 15 · Ryzen 7 7445HS · \"RTX 5080\" · 64 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0HDS33DSS",
+      "motivo": "Combinação que não existe (Victus 15 com Ryzen 7 7445HS não leva RTX 5080/5090) a US$ 1.199, de terceiro: anúncio errado ou suspeito, igual ao de 29/11."
+    },
+    {
+      "chave": "sp:hp|victus 15|ryzen 7 7445hs|5090|64gb|1tb|fhd",
+      "nome": "HP Victus 15 · Ryzen 7 7445HS · \"RTX 5090\" · 64 GB · 1TB",
+      "url": "https://www.amazon.com/dp/B0HDRNHHFN",
+      "motivo": "Combinação que não existe (Victus 15 com Ryzen 7 7445HS não leva RTX 5080/5090) a US$ 1.339,99, de terceiro: anúncio errado ou suspeito, igual ao de 29/11."
     }
   ]
 }
