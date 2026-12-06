@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T02:53:11.568Z",
+ "gerado": "2026-12-06T02:54:59.661Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
@@ -1137,11 +1137,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1187,
-   "promo": {
-    "queda_usd": 33,
-    "queda_pct": 2.5,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -1313,11 +1309,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1249,
-   "promo": {
-    "queda_usd": 9.51,
-    "queda_pct": 0.7,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -2373,11 +2365,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1349,
-   "promo": {
-    "queda_usd": 10,
-    "queda_pct": 0.7,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -2975,11 +2963,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1364,
-   "promo": {
-    "queda_usd": 1.47,
-    "queda_pct": 0.1,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -3033,7 +3017,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 4 dias atrás"
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3177,7 +3161,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "preço de 4 dias atrás"
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3190,5 +3174,5 @@
    "pos": 62
   }
  ],
- "varredura_em": "2026-12-06T02:53:11.568Z"
+ "varredura_em": "2026-12-06T02:54:59.661Z"
 }
