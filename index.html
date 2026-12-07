@@ -159,7 +159,7 @@ $('b-lista').onclick=()=>aba('lista');$('b-ana').onclick=()=>aba('ana');
 (async()=>{
   try{D=await(await fetch('dados.json',{cache:'no-store'})).json();}catch(e){$('idade').textContent='não consegui carregar os dados';return;}
   $('idade').textContent='atualizado '+quando(D.gerado);
-  $('cambio').textContent=`Câmbio ${D.cambio.valor.toLocaleString('pt-BR',{minimumFractionDigits:4})} (${D.cambio.fonte}, ${dataBR(D.cambio.data)}). Preço final = etiqueta × 1,095 × câmbio. Teto: US$ ${D.teto_usd.toLocaleString('pt-BR')}. A página da loja é sempre a palavra final.`;
+  $('cambio').textContent=`Câmbio ${D.cambio.valor.toLocaleString('pt-BR',{minimumFractionDigits:4})} (${D.cambio.fonte}, ${dataBR(D.cambio.data)}). Preço final = etiqueta × 1,095 × câmbio. Teto: 32 GB até US$ ${(D.teto32_usd||D.limite_usd).toLocaleString('pt-BR')} de etiqueta; 16 GB até US$ ${D.teto_usd.toLocaleString('pt-BR')}. A página da loja é sempre a palavra final.`;
   if((Date.now()-new Date(D.gerado))/36e5>36)$('alerta').innerHTML='<div class="alerta">Dados com mais de 36 horas. Os preços podem estar velhos.</div>';
   const an=await fetch('analise.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>null);
   AV=an?.avaliacoes||{};FORA=an?.fora||[];
