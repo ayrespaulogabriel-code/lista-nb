@@ -1,5 +1,5 @@
 {
- "data": "2026-12-07",
+ "data": "2026-12-11",
  "secoes": [
   {
    "titulo": "Melhor opção",
@@ -7,12 +7,12 @@
     {
      "nome": "Gigabyte Aero X16 · Ryzen AI 7 350 · RTX 5060 · 32 GB · 1 TB",
      "url": "https://www.bestbuy.com/product/gigabyte-aero-x16-copilot-pc-16-25601600-wqxga-amd-ryzen-al-7-350-1tb-ssd-32gb-ddr5-ram-geforce-rtx-5060-space-gray/J3GWPQCXYT/sku/6635752",
-     "texto": "Novo limite pedido em 07/12: 32 GB até US$ 2.000 de etiqueta. O Aero X16 de 32 GB voltou a US$ 1.299,99 na Best Buy: R$ 8.104 com o imposto e o dólar de 04/12 (5,6934), US$ 300 abaixo do 32 GB seguinte. Tela sem piscar, silencioso, 1,97 kg; placa limitada. Estoque nos EUA não confirmado (o Chrome está com loja de Porto Rico). Se quiser potência: HyperX OMEN 15 com RTX 5070 e Ultra 9 275HX, US$ 1.799,99 na Costco, venda direta e em estoque."
+     "texto": "Sem mudança no topo dos 32 GB (limite de US$ 2.000 de etiqueta). Aero X16 de 32 GB: US$ 1.299,99 na Best Buy na última leitura (07/12); hoje a Best Buy abriu a ficha sem preço nem estoque (Chrome com loja de Porto Rico), então preço e estoque de hoje não confirmados. Com imposto e o dólar de 11/12 (5,7407): R$ 8.172. Tela sem piscar, silencioso, 1,97 kg; placa limitada. Se quiser potência: HyperX OMEN 15 com RTX 5070 e Ultra 9 275HX, US$ 1.799,99 na Costco (lido na busca hoje, venda direta; R$ 11.315). Os 17 anúncios novos de 32 GB (Strix G16, TUF A18, Gigabyte A16 Pro/A18, OMEN 15/16/17, LOQ 15, Katana, Cyborg, VenturePro) perdem para um dos dois."
     },
     {
      "nome": "Entre os 16 GB (critério de antes, até R$ 9.000)",
      "url": "https://www.walmart.com/ip/20881124433",
-     "texto": "Sem mudança no topo: MSI Crosshair 16 (Ryzen 7 8840HX, RTX 5060 a 115 W, 1 TB, tela sem piscar) e HyperX OMEN 15, os dois a US$ 1.199 no Walmart direto. Novo e não avaliado: ASUS TUF F16 16 GB a US$ 1.199 no Sam's Club direto."
+     "texto": "Sem mudança no topo: MSI Crosshair 16 (Ryzen 7 8840HX, RTX 5060 a 115 W, 1 TB, tela sem piscar) e HyperX OMEN 15, os dois a US$ 1.199 no Walmart direto (R$ 7.537). Novo: ASUS Strix G16 16 GB 1 TB a US$ 1.316 no Walmart (marketplace), mesma potência, US$ 117 mais caro: fora."
     }
    ]
   },
@@ -247,8 +247,8 @@
   {
    "titulo": "Custo desta atualização",
    "paragrafos": [
-    "07/12/2026, 08:25–09:07: janela de 5 h 2%→13% (+11); semanal 76%→77% (+1); 42 min (Chrome 8, script 30, análise 4). O número do /usage é inteiro e da conta toda.",
-    "Análise enxuta de propósito (semanal acima de 75%): os 8 em ordem levam o que já estava levantado nos corpos; ficha completa, vídeos e medições ficaram só para os dois primeiros."
+    "11/12/2026, 18:44–19:22: janela de 5 h 6%→12% (+6); semanal 49%→50% (+1); 38 min (Chrome 6, script 29, análise 3). O número do /usage é inteiro e da conta toda.",
+    "Triagem só: nenhum anúncio novo podia mudar o topo, então nenhuma ficha foi aberta."
    ]
   }
  ],
@@ -1961,6 +1961,114 @@
    "nome": "Lenovo · RTX 5060",
    "url": "https://www.lenovo.com/us/en/p/laptops/loq-laptops/loq-15-series/lenovo-loq-15irx10/83jecto1wwus1",
    "motivo": "Memória não lida no título nem na ficha; não aberto nesta rodada; vendedor não lido."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000N-0GZ91",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 32 GB",
+   "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000N-0GZ91",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 669,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (Happy Bear). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:asus|strix g16|i7-14650hx|5060|32gb|1tb|fhd",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-1-tb-ssd/p/2WC-000N-0GZ87",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 699,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (Happy Bear). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:msi|katana 15|i7-14650hx|5060|32gb|1tb|alta",
+   "nome": "MSI Katana 15 · i7-14650HX · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.amazon.com/dp/B0HC6RMZKZ",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 619,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (Courage Deals). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:msi|cyborg 15|core 7 240h|5070|32gb|2tb|fhd",
+   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5070 · 32 GB · 2TB",
+   "url": "https://www.amazon.com/dp/B0H7VYZKZ3",
+   "motivo": "MSI Cyborg 15: placa limitada a 55–60 W (ficha MSI); perde para o Nitro V 16 e o Aero X16; vendedor de marketplace (Rocket Computer). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19076300733",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/19076300733",
+   "motivo": "RTX 5070 US$ 50,00 abaixo do OMEN 15 da Costco, mas com processador mais fraco (Ryzen 7 260 contra Ultra 9 275HX), sem ficha de potência nem teste achado; vendedor de marketplace (não lido); a Costco vende direto, tela 2,5K 100% sRGB. Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19099455923",
+   "nome": "Gigabyte A16 Pro · Core 7 240H · RTX 5070 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/19099455923",
+   "motivo": "RTX 5070 US$ 49,99 abaixo do OMEN 15 da Costco, mas com processador mais fraco (Core 7 240H contra Ultra 9 275HX), sem ficha de potência nem teste achado; vendedor de marketplace (não lido); a Costco vende direto, tela 2,5K 100% sRGB. Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233640",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233640",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 591,85 a mais, sem vantagem com fonte que compense; vendedor de marketplace (Velztorm). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/p/2WC-000Z-01GN0",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/p/2WC-000Z-01GN0",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 599,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (não lido). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.amazon.com/dp/B0HJTS6S33",
+   "nome": "HP · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.amazon.com/dp/B0HJTS6S33",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 599,01 a mais, sem vantagem com fonte que compense; vendedor não lido. Triagem de 11/12."
+  },
+  {
+   "chave": "sp:hp|omen 16|ultra 9 285h|5070|32gb|1tb|alta",
+   "nome": "HP Omen 16 · Ultra 9 285H · RTX 5070 · 32 GB · 1TB",
+   "url": "https://www.amazon.com/dp/B0FF3P9P32",
+   "motivo": "RTX 5070 como o OMEN 15 da Costco (US$ 1.799,99, venda direta, tela 2,5K 100% sRGB), custando US$ 200,00 a mais; vendedor não lido. Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/p/2WC-000J-03G05",
+   "nome": "Lenovo Loq 15 · i7-13650HX · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/p/2WC-000J-03G05",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 520,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (não lido). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:lenovo|loq 15|i7-13650hx|5060|32gb|2tb|fhd",
+   "nome": "Lenovo Loq 15 · i7-13650HX · RTX 5060 · 32 GB · 2TB",
+   "url": "https://www.walmart.com/ip/18100617855",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 650,00 a mais, sem vantagem com fonte que compense; vendedor de marketplace (Happy Ranger). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.costco.com/s?keyword=4201049214",
+   "nome": "MSI Venturepro 16 · Core 9 270H · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.costco.com/s?keyword=4201049214",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 300,00 a mais; linha de escritório com tela sensível ao toque, potência da placa não levantada. Venda direta da Costco (exige carteirinha); link da ficha não guardado (item 4201049214). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:hp|omen 15|ultra 7 255h|5060|32gb|1tb|fhd",
+   "nome": "HP Omen 15 · Ultra 7 255H · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/hp-omen-15-0-geforce-rtx-5060-laptop-gpu-intel-core-ultra-7-255h-wuxga-32gb-ddr5-memory/p/2WC-0001-05ZH8",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 464,50 a mais, sem vantagem com fonte que compense; vendedor não lido. Triagem de 11/12."
+  },
+  {
+   "chave": "sp:hp|omen 17|ryzen ai 9 365|5060|32gb|1tb|fhd",
+   "nome": "HP Omen 17 · Ryzen AI 9 365 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/18462816609",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 490,00 a mais, sem vantagem com fonte que compense; vendedor de marketplace (não lido). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/18840154714",
+   "nome": "ASUS Tuf A18 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/18840154714",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 560,00 a mais, sem vantagem com fonte que compense; vendedor de marketplace (não lido). Triagem de 11/12."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19290860064",
+   "nome": "ASUS Tuf Gaming A18 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/19290860064",
+   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 699,01 a mais, sem vantagem com fonte que compense; vendedor de marketplace (não lido). Triagem de 11/12."
+  },
+  {
+   "chave": "sp:asus|strix g16|i7-14650hx|5060|16gb|1tb|fhd",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 16 GB · 1TB",
+   "url": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-2025-Gaming-Laptop-16-FHD-16-10-165Hz-3ms-Display-NVIDIA-GeForce-RTX-5060-Laptop-GPU-Intel-Core-i7-Processor-14650HX-16GB-DDR5-1TB/17188856977",
+   "motivo": "Mesma potência (115 W) e 1 TB do Crosshair 16 (US$ 1.199, Walmart direto, tela sem piscar), custando US$ 117,00 a mais; vendedor não lido. Triagem de 11/12."
   }
  ]
 }

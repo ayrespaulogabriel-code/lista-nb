@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T22:19:37.583Z",
+ "gerado": "2026-12-11T22:21:22.365Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
@@ -2921,11 +2921,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1820,
-   "promo": {
-    "queda_usd": 5,
-    "queda_pct": 0.3,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -4796,11 +4792,7 @@
     }
    ],
    "menor_visto": 1349,
-   "promo": {
-    "queda_usd": 50,
-    "queda_pct": 3.6,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -5009,11 +5001,7 @@
     }
    ],
    "menor_visto": 1099.99,
-   "promo": {
-    "queda_usd": 50,
-    "queda_pct": 4.3,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -5109,11 +5097,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1099,
-   "promo": {
-    "queda_usd": 250,
-    "queda_pct": 18.5,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -5401,11 +5385,7 @@
     }
    ],
    "menor_visto": 1249.99,
-   "promo": {
-    "queda_usd": 0.01,
-    "queda_pct": 0,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -5450,11 +5430,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1316,
-   "promo": {
-    "queda_usd": 139.27,
-    "queda_pct": 9.6,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -6742,11 +6718,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1349,
-   "promo": {
-    "queda_usd": 20,
-    "queda_pct": 1.4,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -7202,11 +7174,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1399.99,
-   "promo": {
-    "queda_usd": 30,
-    "queda_pct": 2.1,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -7273,5 +7241,5 @@
    "pos": 150
   }
  ],
- "varredura_em": "2026-12-11T22:19:37.583Z"
+ "varredura_em": "2026-12-11T22:21:22.365Z"
 }
