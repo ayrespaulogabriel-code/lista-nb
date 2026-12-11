@@ -1,46 +1,46 @@
 {
- "gerado": "2026-12-07T12:07:04.975Z",
+ "gerado": "2026-12-11T22:19:37.583Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
-  "valor": 5.6934,
-  "data": "2026-12-04",
+  "valor": 5.7407,
+  "data": "2026-12-11",
   "fonte": "PTAX venda, Banco Central"
  },
  "imposto": 1.095,
- "teto_usd": 1363,
- "limite_usd": 1443,
+ "teto_usd": 1352,
+ "limite_usd": 1431,
  "teto_rs": 8500,
  "limite_rs": 9000,
  "teto32_usd": 2000,
  "cobertura": [
   {
    "loja": "Amazon",
-   "itens": 521,
+   "itens": 531,
    "paginas": 56,
    "motivo": null,
    "link": null,
    "estado": "ok",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "obrigatoria": true
   },
   {
    "loja": "Best Buy",
-   "itens": 3,
+   "itens": 4,
    "paginas": 2,
    "estado": "parcial",
    "motivo": "resposta 403, bloqueio",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "link": "https://www.bestbuy.com/site/searchpage.jsp?st=gaming+laptop&intl=nosplash&qp=currentprice_facet%3DPrice~700%20to%202000&sp=%2Bcurrentprice%20skuidsaas&cp=2",
    "claude": {
-    "itens": 53,
-    "paginas": 1,
-    "estado": "ok",
-    "motivo": "busca \"gaming laptop 32gb\" de US$ 1.000 a 2.000 (loja dos EUA)",
-    "link": "preço só aparece depois de rolar a página",
-    "em": "2026-12-07T11:30:00.000Z"
+    "itens": 0,
+    "paginas": 2,
+    "estado": "não verificado",
+    "motivo": "fichas do Nitro V 16 (10935874) e do Aero X16 32 GB (6635752) abriram pela loja dos EUA (?intl=nosplash), mas sem preço nem linha de disponibilidade na página (Chrome com loja de Porto Rico",
+    "link": "navegador interno do app indisponível nesta sessão)",
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
@@ -50,35 +50,35 @@
    "paginas": 2,
    "estado": "não verificado",
    "motivo": "resposta 429, a loja recusou a busca de dados",
-   "lido_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
    "ok_em": null,
    "link": "https://www.costco.com/s?keyword=rtx%205070%20laptop",
    "claude": {
-    "itens": 11,
+    "itens": 24,
     "paginas": 2,
-    "estado": "parcial",
-    "motivo": "busca RTX 5060 não montou de novo (77 \"Loading\" após 12 s, igual 26/11 a 05/12)",
-    "link": "busca RTX 5070: 2 notebooks de 32 GB até US$ 2.000, resto desktop",
-    "em": "2026-12-07T11:30:00.000Z"
+    "estado": "ok",
+    "motivo": "as duas buscas montaram hoje (0 \"Loading\" após 12 s)",
+    "link": "notebooks de 32 GB até US$ 2.000: VenturePro 16, HyperX OMEN 15 RTX 5070, Strix G18",
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
   {
    "loja": "Walmart",
-   "itens": 70,
+   "itens": 97,
    "paginas": 5,
    "estado": "parcial",
    "motivo": "resposta 200, bloqueio",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "link": "https://www.walmart.com/search?q=rtx%205060%20laptop&min_price=700&max_price=2000&page=2",
    "claude": {
-    "itens": 134,
+    "itens": 140,
     "paginas": 3,
     "estado": "ok",
-    "motivo": "páginas 1 e 2 de RTX 5060 (44+40) e página 1 de RTX 5070 (50",
+    "motivo": "páginas 1 e 2 de RTX 5060 (50+40) e página 1 de RTX 5070 (50",
     "link": "placas avulsas ignoradas)",
-    "em": "2026-12-07T11:30:00.000Z"
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
@@ -88,47 +88,47 @@
    "paginas": 2,
    "estado": "não verificado",
    "motivo": "resposta 403, bloqueio",
-   "lido_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
    "ok_em": null,
    "link": "https://www.bhphotovideo.com/c/search?q=rtx%205070%20laptop",
    "claude": {
-    "itens": 26,
+    "itens": 25,
     "paginas": 2,
     "estado": "ok",
     "motivo": "página 1 de RTX 5060 e RTX 5070",
-    "link": "32 GB só acima de US$ 2.000 (Helios Neo 16 AI 2.099",
-    "em": "2026-12-07T11:30:00.000Z"
+    "link": "32 GB só acima de US$ 2.000 (Legion 5i 2.399",
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
   {
    "loja": "Newegg",
-   "itens": 235,
+   "itens": 216,
    "paginas": 8,
    "estado": "ok",
    "motivo": null,
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "link": null,
    "claude": {
-    "itens": 157,
+    "itens": 158,
     "paginas": 4,
     "estado": "ok",
-    "motivo": "páginas 1 e 2 de RTX 5060 (43+36) e RTX 5070 (42+36)",
-    "link": "32 GB até US$ 2.000: 16+6 (5060) e 6+4 (5070), quase todos de marketplace",
-    "em": "2026-12-07T11:30:00.000Z"
+    "motivo": "páginas 1 e 2 de RTX 5060 (44+37) e RTX 5070 (41+36)",
+    "link": "32 GB até US$ 2.000: 9+3 (5060) e 3+2 (5070), vendedor não lido",
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
   {
    "loja": "Target",
-   "itens": 27,
+   "itens": 26,
    "paginas": 4,
    "motivo": null,
    "link": null,
    "estado": "ok",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "obrigatoria": true
   },
   {
@@ -137,8 +137,8 @@
    "paginas": 2,
    "estado": "parcial",
    "motivo": "resposta 200, pediu confirmação de que não é robô",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "link": "https://www.samsclub.com/s/rtx%205060%20laptop",
    "claude": {
     "itens": 20,
@@ -146,7 +146,7 @@
     "estado": "ok",
     "motivo": "página 1 de RTX 5060",
     "link": "só 1 com RTX 5060, de 16 GB",
-    "em": "2026-12-07T11:30:00.000Z"
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": true
   },
@@ -156,68 +156,68 @@
    "paginas": 1,
    "estado": "não verificado",
    "motivo": "resposta 403, anti-robô",
-   "lido_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
    "ok_em": null,
    "link": "https://www.adorama.com/l/?searchinfo=rtx%205060%20laptop",
    "claude": {
-    "itens": 6,
+    "itens": 5,
     "paginas": 1,
     "estado": "ok",
     "motivo": "página 1 de RTX 5060",
-    "link": "32 GB: Cyborg 15 B2RWFKG 1.549",
-    "em": "2026-12-07T11:30:00.000Z"
+    "link": "nenhum de 32 GB (todos 16 GB)",
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": false
   },
   {
    "loja": "Staples",
-   "itens": 17,
+   "itens": 16,
    "paginas": 4,
    "motivo": null,
    "link": null,
    "estado": "ok",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "obrigatoria": false
   },
   {
    "loja": "Lojas oficiais",
-   "itens": 52,
+   "itens": 53,
    "paginas": 8,
    "motivo": "resposta 200, bloqueio",
    "link": "https://store.acer.com/en-us/laptops/gaming?product_list_order=price_asc",
    "estado": "parcial",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "obrigatoria": false
   },
   {
    "loja": "AliExpress",
-   "itens": 49,
+   "itens": 53,
    "paginas": 2,
    "estado": "ok",
    "motivo": null,
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "link": null,
    "claude": {
     "itens": 18,
     "paginas": 1,
     "estado": "ok",
-    "motivo": "nenhum notebook de 32 GB (só desktop e mini PC)",
+    "motivo": "nenhum notebook RTX 5060+ de 32 GB",
     "link": "https://www.aliexpress.us/w/wholesale-rtx-5060-laptop.html",
-    "em": "2026-12-07T11:30:00.000Z"
+    "em": "2026-12-11T21:48:00.000Z"
    },
    "obrigatoria": false
   },
   {
    "loja": "GamingLaptop.Deals",
-   "itens": 8,
+   "itens": 17,
    "paginas": 1,
    "motivo": null,
    "estado": "ok",
-   "lido_em": "2026-12-07T12:02:28.646Z",
-   "ok_em": "2026-12-07T12:02:28.646Z",
+   "lido_em": "2026-12-11T22:19:37.583Z",
+   "ok_em": "2026-12-11T22:19:37.583Z",
    "obrigatoria": false
   }
  ],
@@ -235,14 +235,14 @@
    "tela": "alta",
    "usd": 1949.99,
    "com_imposto": 2135.24,
-   "rs": 12157,
+   "rs": 12258,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/hp-15-3-led-no-32gb-memory-1024-gb-ssd-black/p/1TS-000D-1UEA9",
    "vendedor": "Coldriver20 Electronics Inc.",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T12:01:01.246Z",
+   "visto": "2026-12-11T22:17:15.336Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -277,18 +277,18 @@
    "gpu": "5060",
    "ram": 32,
    "ssd": "512GB",
-   "polegadas": 16,
+   "polegadas": null,
    "tela": "fhd",
    "usd": 1949,
    "com_imposto": 2134.15,
-   "rs": 12151,
+   "rs": 12252,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/p/2WC-000N-0GZ97",
    "vendedor": "Happy Bear",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T12:01:09.797Z",
+   "visto": "2026-12-11T22:17:23.628Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -323,14 +323,14 @@
    "tela": "fhd",
    "usd": 1949,
    "com_imposto": 2134.15,
-   "rs": 12151,
+   "rs": 12252,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000N-0GZ97",
    "vendedor": "Happy Bear",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T12:01:16.923Z",
+   "visto": "2026-12-11T22:17:31.339Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -357,6 +357,94 @@
    "pos": 3
   },
   {
+   "chave": "solo:https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000N-0GZ91",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 32 GB",
+   "titulo": "ASUS ROG Strix G16 Gaming Laptop 16 FHD+ 165Hz NVIDIA GeForce RTX 5060 Intel Core i7-14650HX 32GB DDR5 RAM 512G SSD Wi-Fi 7 BT 5.4 RGB KB HDMI 2.1 RJ-45 1080p Webcam Dual Speaker Windows 11 Home Gray - Newegg.com",
+   "marca": "ASUS",
+   "cpu": "i7-14650HX",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": null,
+   "polegadas": null,
+   "tela": "fhd",
+   "usd": 1969,
+   "com_imposto": 2156.05,
+   "rs": 12377,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000N-0GZ91",
+   "vendedor": "Happy Bear",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:17:40.486Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1969,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
+   "placa": "máxima, 115 W (ASUS EUA)",
+   "watts": 115,
+   "ruido": "24–30 / 41–54 dB (aprox., G615 5080)",
+   "topo": "25,8 °C / até 39,6 °C (aprox.)",
+   "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 4
+  },
+  {
+   "chave": "sp:asus|strix g16|i7-14650hx|5060|32gb|1tb|fhd",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 32 GB · 1TB",
+   "titulo": "ASUS ROG Strix G16 Gaming Laptop 16 FHD+ 165Hz NVIDIA GeForce RTX 5060 Intel Core i7-14650HX 32GB DDR5 RAM 1TB SSD Wi-Fi 7 BT 5.4 RGB KB HDMI 2.1 RJ-45 1080p Webcam Dual Speaker Windows 11 Pro Gray - Newegg.com",
+   "marca": "ASUS",
+   "cpu": "i7-14650HX",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": "fhd",
+   "usd": 1999,
+   "com_imposto": 2188.9,
+   "rs": 12566,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-32gb-memory-1-tb-ssd/p/2WC-000N-0GZ87",
+   "vendedor": "Happy Bear",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:17:48.862Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1999,
+   "promo": null,
+   "etiquetas": [],
+   "conferir": [],
+   "ssd2": "sim",
+   "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
+   "placa": "máxima, 115 W (ASUS EUA)",
+   "watts": 115,
+   "ruido": "24–30 / 41–54 dB (aprox., G615 5080)",
+   "topo": "25,8 °C / até 39,6 °C (aprox.)",
+   "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 5
+  },
+  {
    "chave": "sp:lenovo|legion pro 5i|i7-14650hx|5060|32gb|1tb|alta",
    "nome": "Lenovo Legion Pro 5i · i7-14650HX · RTX 5060 · 32 GB · 1TB",
    "titulo": "Lenovo Legion Pro 5i Gaming Laptop, Intel Core i7-14650HX, 32 GB DDR5 RAM, 1 TB PCIe SSD, 16\" WQXGA (2560x1600), Nvidia GeForce RTX 5060, 24-Zone RGB Backlit, W11 Pro, Eclipse Black Traix MousePad",
@@ -369,7 +457,7 @@
    "tela": "alta",
    "usd": 1773,
    "com_imposto": 1941.43,
-   "rs": 11053,
+   "rs": 11145,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/21549261266",
@@ -386,7 +474,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca"
+    "preço visto só na busca",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -399,7 +488,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 4
+   "pos": 6
   },
   {
    "chave": "sp:asus|tuf f16|i7-14650hx|5060|32gb|1tb|fhd",
@@ -414,14 +503,14 @@
    "tela": "fhd",
    "usd": 1918.48,
    "com_imposto": 2100.74,
-   "rs": 11960,
+   "rs": 12060,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FX8G9FP7",
    "vendedor": "TGC Distributors",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:57:42.285Z",
+   "visto": "2026-12-11T22:14:58.429Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -441,7 +530,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 5
+   "pos": 7
   },
   {
    "chave": "sp:asus|tuf gaming f16|i7-14650hx|5060|32gb|1tb|fhd",
@@ -456,18 +545,26 @@
    "tela": "fhd",
    "usd": 1959,
    "com_imposto": 2145.11,
-   "rs": 12213,
+   "rs": 12314,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G5NZ7XLB",
    "vendedor": "TechCool",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:57:48.837Z",
+   "visto": "2026-12-11T22:15:06.360Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
-   "outras": [],
+   "outras": [
+    {
+     "loja": "Walmart",
+     "usd": 1999.99,
+     "url": "https://www.walmart.com/ip/18319009240",
+     "vendedor": "Happy Ranger",
+     "visto": "2026-12-11T22:11:10.575Z"
+    }
+   ],
    "menor_visto": 1959,
    "promo": null,
    "etiquetas": [],
@@ -483,7 +580,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 6
+   "pos": 8
   },
   {
    "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|32gb|1tb|alta",
@@ -498,14 +595,14 @@
    "tela": "alta",
    "usd": 1599.99,
    "com_imposto": 1751.99,
-   "rs": 9975,
+   "rs": 10058,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H7RXWVPP",
    "vendedor": "CyberGamers",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:55:37.807Z",
+   "visto": "2026-12-11T22:13:11.057Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -525,7 +622,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 7
+   "pos": 9
   },
   {
    "chave": "sp:msi|katana 15|i7-14650hx|5070|32gb|512gb|alta",
@@ -540,14 +637,14 @@
    "tela": "alta",
    "usd": 1866,
    "com_imposto": 2043.27,
-   "rs": 11633,
+   "rs": 11730,
    "excecao16": false,
    "loja": "Newegg",
-   "url": "https://www.newegg.com/p/2WC-000C-0JEF3",
+   "url": "https://www.newegg.com/msi-15-6-geforce-rtx-5070-laptop-gpu-intel-core-i7-14650hx-qhd-32gb-memory-512-gb-ssd/p/2WC-000C-0JEF3",
    "vendedor": "Happy Bear",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T12:01:25.935Z",
+   "visto": "2026-12-07T12:01:34.370Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -556,7 +653,54 @@
    "promo": null,
    "etiquetas": [
     "em avaliação",
+    "conferir",
     "não confirmado"
+   ],
+   "conferir": [
+    "preço de 4 dias atrás"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 10
+  },
+  {
+   "chave": "sp:msi|katana 15|i7-14650hx|5060|32gb|1tb|alta",
+   "nome": "MSI Katana 15 · i7-14650HX · RTX 5060 · 32 GB · 1TB",
+   "titulo": "msi Katana 15 HX Gaming Laptop, 15.6\" 165Hz WQHD IPS Display, 14th Intel i7-14650HX 16-Core, NVIDIA GeForce RTX 5060, 32GB DDR5 1TB SSD, Four-Zone RGB Backlit KB, Wi-Fi 6E, HD Camera, Win11 Pro",
+   "marca": "MSI",
+   "cpu": "i7-14650HX",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 15.6,
+   "tela": "alta",
+   "usd": 1919,
+   "com_imposto": 2101.3,
+   "rs": 12063,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0HC6RMZKZ",
+   "vendedor": "Courage Deals",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:15:13.478Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1919,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação"
    ],
    "conferir": [],
    "ssd2": "não confirmado",
@@ -570,7 +714,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 8
+   "pos": 11
   },
   {
    "chave": "sp:msi|katana 15|i7-14650hx|5070|32gb|1tb|alta",
@@ -585,22 +729,22 @@
    "tela": "alta",
    "usd": 1928,
    "com_imposto": 2111.16,
-   "rs": 12020,
+   "rs": 12120,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FQXPC5Y5",
    "vendedor": "Snow Bell",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:58:03.669Z",
+   "visto": "2026-12-11T22:15:20.724Z",
    "fonte": "pagina",
-   "antes": null,
+   "antes": 1928,
    "suspeito": false,
    "outras": [
     {
      "loja": "Newegg",
-     "usd": 1959,
-     "url": "https://www.newegg.com/msi-15-6-geforce-rtx-5070-laptop-gpu-intel-core-i7-14650hx-wqxga-32gb-memory/p/2WC-000C-0JE37",
+     "usd": 1969,
+     "url": "https://www.newegg.com/msi-15-6-geforce-rtx-5070-laptop-gpu-intel-core-i7-14650hx-wqxga-32gb-memory/p/2WC-000C-0JE17",
      "vendedor": null,
      "visto": "2026-12-07T11:39:12.079Z"
     }
@@ -622,7 +766,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 9
+   "pos": 12
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G1Y79XQ9",
@@ -637,7 +781,7 @@
    "tela": "alta",
    "usd": 1999,
    "com_imposto": 2188.9,
-   "rs": 12462,
+   "rs": 12566,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G1Y79XQ9",
@@ -656,7 +800,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -669,7 +814,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 10
+   "pos": 13
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0H2D81NMM",
@@ -684,14 +829,14 @@
    "tela": "alta",
    "usd": 1999.99,
    "com_imposto": 2189.99,
-   "rs": 12468,
+   "rs": 12572,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H2D81NMM",
    "vendedor": "Best Tech Deal Corp",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:58:18.616Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -717,7 +862,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 11
+   "pos": 14
   },
   {
    "chave": "solo:https://www.walmart.com/ip/18794508349",
@@ -732,13 +877,13 @@
    "tela": "fhd",
    "usd": 1999.99,
    "com_imposto": 2189.99,
-   "rs": 12468,
+   "rs": 12572,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/18794508349",
    "vendedor": "Happy Ranger",
    "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:52:09.335Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -764,7 +909,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 12
+   "pos": 15
   },
   {
    "chave": "sp:gigabyte|aero x16|ryzen ai 7 350|5060|32gb|1tb|alta",
@@ -779,7 +924,7 @@
    "tela": "alta",
    "usd": 1299.99,
    "com_imposto": 1423.49,
-   "rs": 8104,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Best Buy",
    "url": "https://www.bestbuy.com/product/gigabyte-aero-x16-copilot-pc-16-25601600-wqxga-amd-ryzen-al-7-350-1tb-ssd-32gb-ddr5-ram-geforce-rtx-5060-space-gray/J3GWPQCXYT/sku/6635752",
@@ -796,7 +941,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 entradas, até 64 GB, nada soldado (Gigabyte)",
@@ -809,7 +955,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 13
+   "pos": 16
   },
   {
    "chave": "sp:gigabyte|aero x16|ryzen ai 7 350|5070|32gb|1tb|alta",
@@ -824,7 +970,7 @@
    "tela": "alta",
    "usd": 1949.99,
    "com_imposto": 2135.24,
-   "rs": 12157,
+   "rs": 12258,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FDMM46TT",
@@ -846,8 +992,12 @@
    ],
    "menor_visto": 1949.99,
    "promo": null,
-   "etiquetas": [],
-   "conferir": [],
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço de 4 dias atrás"
+   ],
    "ssd2": "sim",
    "memoria": "2 entradas, até 64 GB, nada soldado (Gigabyte)",
    "placa": "limitada: 85 W medidos na versão RTX 5070 (NBC 1022304); para a 5060, valor não provado por essa fonte (Gigabyte não publica)",
@@ -859,7 +1009,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 14
+   "pos": 17
   },
   {
    "chave": "sp:acer|nitro v 16|core 7 240h|5060|32gb|512gb|fhd",
@@ -874,7 +1024,7 @@
    "tela": "fhd",
    "usd": 1589.99,
    "com_imposto": 1741.04,
-   "rs": 9912,
+   "rs": 9995,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/acer-america-16-0-led-no-32gb-memory-512-gb-ssd-black/p/1TS-000X-069G3",
@@ -888,8 +1038,12 @@
    "outras": [],
    "menor_visto": 1349.99,
    "promo": null,
-   "etiquetas": [],
-   "conferir": [],
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço de 4 dias atrás"
+   ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
    "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
@@ -901,7 +1055,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 15
+   "pos": 18
   },
   {
    "chave": "pn:ANV16-72-73C7:32gb",
@@ -916,7 +1070,7 @@
    "tela": "fhd",
    "usd": 1599.99,
    "com_imposto": 1751.99,
-   "rs": 9975,
+   "rs": 10058,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/acer-america-nitro-v-16-0-geforce-rtx-5060-laptop-gpu-up-to-5-20-ghz-wuxga-32gb-memory-512gb-pcie-gen-4-ssd-ssd/p/N82E16834360411",
@@ -930,8 +1084,12 @@
    "outras": [],
    "menor_visto": 1349.99,
    "promo": null,
-   "etiquetas": [],
-   "conferir": [],
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço de 4 dias atrás"
+   ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
    "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
@@ -943,7 +1101,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 16
+   "pos": 19
   },
   {
    "chave": "solo:https://www.bestbuy.com/site/10935874",
@@ -958,7 +1116,7 @@
    "tela": null,
    "usd": 1599.99,
    "com_imposto": 1751.99,
-   "rs": 9975,
+   "rs": 10058,
    "excecao16": false,
    "loja": "Best Buy",
    "url": "https://www.bestbuy.com/site/10935874",
@@ -976,7 +1134,8 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -989,7 +1148,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 17
+   "pos": 20
   },
   {
    "chave": "pn:ANV16S-41-R2AJ:32gb",
@@ -1004,14 +1163,14 @@
    "tela": "fhd",
    "usd": 1758.88,
    "com_imposto": 1925.97,
-   "rs": 10965,
+   "rs": 11056,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0F195W823",
    "vendedor": "Delca Electronics",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:55:30.866Z",
+   "visto": "2026-12-11T22:13:04.314Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1031,49 +1190,7 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 18
-  },
-  {
-   "chave": "sp:acer|nitro v16|core 7 240h|5070|32gb|1tb|fhd",
-   "nome": "Acer Nitro V16 · Core 7 240H · RTX 5070 · 32 GB · 1TB",
-   "titulo": "Acer Nitro V16 Gaming Laptop, GeForce RTX 5070 DLSS4, 16\" WUXGA LED 180Hz (100% sRGB), Intel Core 7 240H, 32GB DDR5 1TB Gen4 SSD, Backlit Keyboard, RJ 45, SD Card Slot, WiFi 6E, Win 11 with Accessory",
-   "marca": "Acer",
-   "cpu": "Core 7 240H",
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 16,
-   "tela": "fhd",
-   "usd": 1879.99,
-   "com_imposto": 2058.59,
-   "rs": 11720,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0GQYYFQT1",
-   "vendedor": "Prime Distributor Global",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-07T11:58:33.971Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1879.99,
-   "promo": null,
-   "etiquetas": [],
-   "conferir": [],
-   "ssd2": "sim",
-   "memoria": "2 pentes, máx. oficial 32 GB",
-   "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
-   "watts": 85,
-   "ruido": "sem números; LM: processador ~100 °C (versão i9)",
-   "topo": "sem medição",
-   "tela_ficha": "1920×1200 180 Hz, brilho não medido; versão 2,5K 425 nits, 93% sRGB, sem PWM",
-   "cinebench": {
-    "um": 1715,
-    "varios": 15225
-   },
-   "pos": 19
+   "pos": 21
   },
   {
    "chave": "sp:acer|nitro v 16s|ryzen 7 260|5060|32gb|1tb|fhd",
@@ -1088,14 +1205,14 @@
    "tela": "fhd",
    "usd": 1949,
    "com_imposto": 2134.15,
-   "rs": 12151,
+   "rs": 12252,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H8D7Z3LF",
    "vendedor": "nice STORE",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:58:40.880Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1115,7 +1232,49 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 20
+   "pos": 22
+  },
+  {
+   "chave": "sp:acer|nitro v16|core 7 240h|5070|32gb|1tb|fhd",
+   "nome": "Acer Nitro V16 · Core 7 240H · RTX 5070 · 32 GB · 1TB",
+   "titulo": "Acer Nitro V16 Gaming Laptop, GeForce RTX 5070 DLSS4, 16\" WUXGA LED 180Hz (100% sRGB), Intel Core 7 240H, 32GB DDR5 1TB Gen4 SSD, Backlit Keyboard, RJ 45, SD Card Slot, WiFi 6E, Win 11 with Accessory",
+   "marca": "Acer",
+   "cpu": "Core 7 240H",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": "fhd",
+   "usd": 1999.99,
+   "com_imposto": 2189.99,
+   "rs": 12572,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0GQYYFQT1",
+   "vendedor": "Prime Distributor Global",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:15:27.704Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1879.99,
+   "promo": null,
+   "etiquetas": [],
+   "conferir": [],
+   "ssd2": "sim",
+   "memoria": "2 pentes, máx. oficial 32 GB",
+   "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
+   "watts": 85,
+   "ruido": "sem números; LM: processador ~100 °C (versão i9)",
+   "topo": "sem medição",
+   "tela_ficha": "1920×1200 180 Hz, brilho não medido; versão 2,5K 425 nits, 93% sRGB, sem PWM",
+   "cinebench": {
+    "um": 1715,
+    "varios": 15225
+   },
+   "pos": 23
   },
   {
    "chave": "sp:msi|cyborg 15|core 7 240h|5060|32gb|1tb|fhd",
@@ -1130,7 +1289,7 @@
    "tela": "fhd",
    "usd": 1549,
    "com_imposto": 1696.15,
-   "rs": 9657,
+   "rs": 9737,
    "excecao16": false,
    "loja": "Adorama",
    "url": "https://www.adorama.com/msi-cyborg-15-b2rwfkg-15-6-gaming-laptop-intel-core-7-240h-rtx-5060/p/msicyborg15b",
@@ -1153,7 +1312,7 @@
      "usd": 1899,
      "url": "https://www.newegg.com/msi-raider-15-6-geforce-rtx-5060-laptop-gpu-2-50-ghz-fhd-32gb-memory-1tb-pcie-ssd-ssd/p/2WC-000C-0JTP2",
      "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
+     "visto": "2026-12-11T21:57:05.454Z"
     }
    ],
    "menor_visto": 1549,
@@ -1162,7 +1321,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -1175,7 +1335,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 21
+   "pos": 24
   },
   {
    "chave": "pn:B2RWFKG-421US:32gb",
@@ -1190,14 +1350,14 @@
    "tela": null,
    "usd": 1649.99,
    "com_imposto": 1806.74,
-   "rs": 10286,
+   "rs": 10372,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/msi-15-6-geforce-rtx-5060/p/1TS-0016-05F26",
    "vendedor": "Electronic Express",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T12:01:58.046Z",
+   "visto": "2026-12-11T22:18:40.204Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1217,29 +1377,29 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 22
+   "pos": 25
   },
   {
    "chave": "sp:msi|cyborg 15|core 7 240h|5070|32gb|1tb|fhd",
-   "nome": "MSI Cyborg 15 · core 7 240H · RTX 5070 · 32 GB · 1TB",
-   "titulo": "msi Cyborg 15 Gaming Laptop 15.6\" FHD IPS 144Hz Intel 10-core 7 240H (Beats Ultra 7 268V) 32GB RAM 1TB SSD GeForce RTX 5070 GDDR7 (Up to 798 AI Tops) 4-Zone RGB Backlit Type-C Win11 ICP Acc",
+   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5070 · 32 GB · 1TB",
+   "titulo": "msi 2026 Gaming Laptop | Cyborg 15 | Intel 10-Core 7 240H | NVIDIA GeForce RTX 5070 | 32GB DDR5 | 1TB SSD | 15.6\" 1920x1080 144Hz | Win11 Home - Wi-Fi 6E - BT 5.3 - RGB Backlit KB - Black",
    "marca": "MSI",
-   "cpu": "core 7 240H",
+   "cpu": "Core 7 240H",
    "gpu": "5070",
    "ram": 32,
    "ssd": "1TB",
    "polegadas": 15.6,
    "tela": "fhd",
-   "usd": 1749,
-   "com_imposto": 1915.15,
-   "rs": 10904,
+   "usd": 1779,
+   "com_imposto": 1948,
+   "rs": 11183,
    "excecao16": false,
    "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0H2Z2XLJC",
-   "vendedor": "FutureTech Electronics",
+   "url": "https://www.amazon.com/dp/B0H7VXGHBP",
+   "vendedor": "Rocket Computer",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:58:48.379Z",
+   "visto": "2026-12-11T22:15:34.210Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1249,7 +1409,7 @@
      "usd": 1999,
      "url": "https://www.newegg.com/msi-15-6-2-50ghz-geforce-rtx-5070-laptop-gpu-32gb-memory-1-tb-ssd-black/p/1TS-0016-05FR6",
      "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
+     "visto": "2026-12-11T21:57:05.454Z"
     }
    ],
    "menor_visto": 1749,
@@ -1267,7 +1427,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 23
+   "pos": 26
   },
   {
    "chave": "sp:msi|cyborg 15|i7-13620h|5070|32gb|1tb|fhd",
@@ -1280,16 +1440,16 @@
    "ssd": "1TB",
    "polegadas": 15.6,
    "tela": "fhd",
-   "usd": 1769.99,
-   "com_imposto": 1938.14,
-   "rs": 11035,
+   "usd": 1779.99,
+   "com_imposto": 1949.09,
+   "rs": 11189,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H1PFLMN7",
-   "vendedor": "FutureTech Electronics",
+   "vendedor": "Primie Sales",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:58:55.062Z",
+   "visto": "2026-12-11T22:15:41.686Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1309,7 +1469,49 @@
     "um": 1833,
     "varios": 15176
    },
-   "pos": 24
+   "pos": 27
+  },
+  {
+   "chave": "sp:msi|cyborg 15|core 7 240h|5070|32gb|2tb|fhd",
+   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5070 · 32 GB · 2TB",
+   "titulo": "msi 2026 Gaming Laptop | Cyborg 15 | Intel 10-Core 7 240H | NVIDIA GeForce RTX 5070 | 32GB DDR5 | 2TB SSD | 15.6\" 1920x1080 144Hz | Win11 Home - Wi-Fi 6E - BT 5.3 - RGB Backlit KB - Black",
+   "marca": "MSI",
+   "cpu": "Core 7 240H",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "2TB",
+   "polegadas": 15.6,
+   "tela": "fhd",
+   "usd": 1949,
+   "com_imposto": 2134.15,
+   "rs": 12252,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0H7VYZKZ3",
+   "vendedor": "Rocket Computer",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:15:48.971Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1949,
+   "promo": null,
+   "etiquetas": [],
+   "conferir": [],
+   "ssd2": "não",
+   "memoria": "2 entradas, até 96 GB (MSI)",
+   "placa": "limitada: 55 W (B13W, B2RW), 70 W (C2W); RTX 5070 a 60 W (B13W, B2RW, B2HW)",
+   "watts": 55,
+   "ruido": "sem medição",
+   "topo": "sem medição",
+   "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
+   "cinebench": {
+    "um": 1715,
+    "varios": 15225
+   },
+   "pos": 28
   },
   {
    "chave": "sp:lenovo|legion 5|ryzen 7 260|5060|32gb|1tb|alta",
@@ -1324,14 +1526,14 @@
    "tela": "alta",
    "usd": 1999,
    "com_imposto": 2188.9,
-   "rs": 12462,
+   "rs": 12566,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FKP8RWTD",
    "vendedor": "ProPrime",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:59:02.885Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1351,12 +1553,12 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 25
+   "pos": 29
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0FXZ8T459",
    "nome": "Gigabyte · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "GIGABYTE Gaming A18 - AMD Ryzen 7 260 GeForce RTX 5060 18\" Laptop",
+   "titulo": "GIGABYTE Gaming A18 - AMD Ryzen 7 260 GeForce RTX 5060 18\" Laptop 165Hz, 2560x1600 WQXGA IPS, 1TB SSD, 32GB DDR5 RAM, Windows 11 Home, Black Steel",
    "marca": "Gigabyte",
    "cpu": "Ryzen 7 260",
    "gpu": "5060",
@@ -1366,14 +1568,14 @@
    "tela": "alta",
    "usd": 1629,
    "com_imposto": 1783.75,
-   "rs": 10156,
+   "rs": 10240,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FXZ8T459",
    "vendedor": "Snow Bell",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:59:17.608Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1398,7 +1600,7 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 26
+   "pos": 30
   },
   {
    "chave": "solo:https://www.walmart.com/ip/19051221111",
@@ -1413,13 +1615,13 @@
    "tela": null,
    "usd": 1629,
    "com_imposto": 1783.75,
-   "rs": 10156,
+   "rs": 10240,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/19051221111",
    "vendedor": "Velztorm PC",
    "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:52:09.335Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -1445,66 +1647,12 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 27
-  },
-  {
-   "chave": "sp:thunderobot|storm 17|i7-13620h|5070|32gb|1tb|alta",
-   "nome": "Thunderobot Storm 17 · i7-13620H · RTX 5070 · 32 GB · 1TB",
-   "titulo": "Thunderobot Storm 17 Gaming Laptop, 17.3\" QHD 165Hz, Intel Core i7-13620H, GeForce RTX 5070, 32GB DDR5, 1TB SSD, HDMI, Wi-Fi 6, Windows 11 Home, Black",
-   "marca": "Thunderobot",
-   "cpu": "i7-13620H",
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 17.3,
-   "tela": "alta",
-   "usd": 1689.99,
-   "com_imposto": 1850.54,
-   "rs": 10536,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/thunderobot-17-3-geforce-rtx-5070-laptop-gpu-intel-core-i7-13620h-qhd-1-tb-ssd/p/2WC-002Z-00026",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-06T02:27:17.573Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Amazon",
-     "usd": 1749,
-     "url": "https://www.amazon.com/dp/B0FCZK1HZB",
-     "vendedor": null,
-     "visto": "2026-12-07T11:53:20.394Z"
-    }
-   ],
-   "menor_visto": 1689.99,
-   "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": "não confirmado",
-   "placa": "não informado",
-   "watts": null,
-   "ruido": "sem medição",
-   "topo": "sem medição",
-   "tela_ficha": "—",
-   "cinebench": {
-    "um": 1833,
-    "varios": 15176
-   },
-   "pos": 28
+   "pos": 31
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0FNXXC728",
    "nome": "Acer · Ryzen AI 7 350 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "acer Swift X 14 AI Copilot+ PC | 14.5\" 3K OLED Gorilla Glass 120Hz Touch Display | AMD Ryzen AI 7 350 Processor | NVIDIA GeForce RTX 5060 | 32GB LPDDR5X | 1TB SSD | Haptic Touchpad | SFX14-61G-R1HV",
+   "titulo": "Acer Swift X 14 AI Copilot+ PC | 14.5\" 3K OLED Gorilla Glass 120Hz Touch Display | AMD Ryzen AI 7 350 Processor | NVIDIA GeForce RTX 5060 | 32GB LPDDR5X | 1TB SSD | Haptic Touchpad | SFX14-61G-R1HV",
    "marca": "Acer",
    "cpu": "Ryzen AI 7 350",
    "gpu": "5060",
@@ -1514,14 +1662,14 @@
    "tela": "alta",
    "usd": 1699.99,
    "com_imposto": 1861.49,
-   "rs": 10598,
+   "rs": 10686,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FNXXC728",
    "vendedor": "Amazon.com",
    "direto": true,
    "estoque": true,
-   "visto": "2026-12-07T11:59:39.464Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1546,12 +1694,12 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 29
+   "pos": 32
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0H4SBSYBS",
    "nome": "ASUS · Core 7 240H · RTX 5070 · 32 GB · 1TB",
-   "titulo": "ASUS V16 Gaming Laptop 16\" WUXGA, RTX 5070, Core 7 240H, 32GB/1TB",
+   "titulo": "ASUS V16 Gaming Laptop 16\" WUXGA, RTX 5070, Core 7 240H, 32GB/1TB 144Hz LCD Display, Intel 10-Core CPU, Dual Fans, Backlit KB, WiFi 6, Webcam, Bluetooth 5.3, Win 11 Pro",
    "marca": "ASUS",
    "cpu": "Core 7 240H",
    "gpu": "5070",
@@ -1561,14 +1709,14 @@
    "tela": "fhd",
    "usd": 1699.99,
    "com_imposto": 1861.49,
-   "rs": 10598,
+   "rs": 10686,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H4SBSYBS",
    "vendedor": "MichaelElectronics2",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:59:47.182Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -1593,64 +1741,12 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 30
-  },
-  {
-   "chave": "sp:asus|tuf a18|ryzen 7 260|5060|32gb|1tb|fhd",
-   "nome": "ASUS Tuf A18 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "ASUS TUF A18 Gaming Laptop, 18\" WUXGA 144Hz, AMD 8-core Ryzen 7 260 Processor, NVIDIA GeForce RTX 5060 8GB GDDR7, 32GB DDR5 1TB PCIe SSD, Wi-Fi 6E, Windows 11, Office 2021 License - Newegg.com",
-   "marca": "ASUS",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5060",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 18,
-   "tela": "fhd",
-   "usd": 1749,
-   "com_imposto": 1915.15,
-   "rs": 10904,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/p/2WC-000N-0GX13",
-   "vendedor": "CompDepot",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-07T12:02:15.475Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Amazon",
-     "usd": 1819,
-     "url": "https://www.amazon.com/dp/B0G7YP6NY6",
-     "vendedor": null,
-     "visto": "2026-12-07T11:53:20.394Z"
-    }
-   ],
-   "menor_visto": 1749,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação"
-   ],
-   "conferir": [],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1770,
-    "varios": 17211
-   },
-   "pos": 31
+   "pos": 33
   },
   {
    "chave": "sp:dell|alienware 15|ryzen 7 260|5060|32gb|1tb|fhd",
    "nome": "Dell Alienware 15 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Dell Alienware 15 AI Gaming Laptop 15.3\" WUXGA 165Hz FreeSync AMD 8-core Ryzen 7 260 32GB DDR5 1TB SSD GeForce RTX 5060 8GB GDDR7 DLSS 4 (Up to 572 AI Tops) Backlit WiFi 6 Type-C Win11 Pro",
+   "titulo": "Dell Alienware 15 AI Gaming Laptop 15.3\" WUXGA 165Hz FreeSync AMD 8-core Ryzen 7 260 32GB DDR5 1TB SSD GeForce RTX 5060 8GB GDDR7 (572 AI Tops) Backlit WiFi 6 Win11 Pro",
    "marca": "Dell",
    "cpu": "Ryzen 7 260",
    "gpu": "5060",
@@ -1658,112 +1754,21 @@
    "ssd": "1TB",
    "polegadas": 15.3,
    "tela": "fhd",
-   "usd": 1759,
-   "com_imposto": 1926.11,
-   "rs": 10966,
+   "usd": 1714,
+   "com_imposto": 1876.83,
+   "rs": 10774,
    "excecao16": false,
    "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HLD131R8",
-   "vendedor": "Happy Ranger",
+   "url": "https://www.amazon.com/dp/B0HJZ8K5M6",
+   "vendedor": "FutureTech Electronics",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:59:53.827Z",
+   "visto": "2026-12-11T22:15:56.124Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1759,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação"
-   ],
-   "conferir": [],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1770,
-    "varios": 17211
-   },
-   "pos": 32
-  },
-  {
-   "chave": "solo:https://www.bestbuy.com/product/alienware-15-3-2k-gaming-laptop-amd-ryzen-200-series-r7-260-2026-32gb-memory-nvidia-geforce-rtx-5060-8gb-1tb-storage-black/J3K4L6QQP8/sku/12998186",
-   "nome": "Dell Alienware 15.3\" · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Alienware 15.3\" 2K Ryzen 7 260 32GB RTX RTX 5060 8GB 1TB Black laptop",
-   "marca": "Dell",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5060",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 15.3,
-   "tela": null,
-   "usd": 1799,
-   "com_imposto": 1969.9,
-   "rs": 11215,
-   "excecao16": false,
-   "loja": "Best Buy",
-   "url": "https://www.bestbuy.com/product/alienware-15-3-2k-gaming-laptop-amd-ryzen-200-series-r7-260-2026-32gb-memory-nvidia-geforce-rtx-5060-8gb-1tb-storage-black/J3K4L6QQP8/sku/12998186",
-   "vendedor": "não lido",
-   "direto": false,
-   "visto": "2026-12-07T11:30:00.000Z",
-   "fonte": "claude",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1799,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação",
-    "conferir"
-   ],
-   "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1770,
-    "varios": 17211
-   },
-   "pos": 33
-  },
-  {
-   "chave": "sp:asus|tuf gaming a18|ryzen 7 260|5060|32gb|1tb|fhd",
-   "nome": "ASUS Tuf Gaming A18 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "ASUS TUF Gaming A18 AI Laptop 18\" WUXGA IPS 144Hz (100% sRGB, GSYNC) AMD 8-core Ryzen 7 260 32GB RAM 1TB SSD GeForce RTX 5060 GDDR7 (Up to 572 AI Tops) RGB Backlit USB4 Win11Pro ICP Acc",
-   "marca": "ASUS",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5060",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 18,
-   "tela": "fhd",
-   "usd": 1829,
-   "com_imposto": 2002.75,
-   "rs": 11402,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0H8R7LRC3",
-   "vendedor": "ACE Tech Hub",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-07T12:00:01.786Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1829,
+   "menor_visto": 1714,
    "promo": null,
    "etiquetas": [
     "em avaliação"
@@ -1783,9 +1788,56 @@
    "pos": 34
   },
   {
-   "chave": "solo:https://www.walmart.com/ip/17588304463",
-   "nome": "ASUS · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "ASUS TUF Gaming Laptop A18 inch - NVIDIA RTX 5060 - AMD Ryzen 7 260 - 18\" WUXGA Display 144Hz - 32GB RAM - 1TB PCIe SSD -RGB Backlit Keyboard - Thunderbolt 4 - FHD Camera - Windows 11",
+   "chave": "sp:thunderobot|storm 17|i7-13620h|5070|32gb|1tb|alta",
+   "nome": "Thunderobot Storm 17 · i7-13620H · RTX 5070 · 32 GB · 1TB",
+   "titulo": "Thunderobot Storm 17 5070 Gaming Laptop, 17.3\" QHD 165Hz 2K Display, Core i7-13620H, GeForce RTX 5070, 32GB DDR5 RAM, 1TB SSD, RGB Backlit Keyboard, HDMI, Wi-Fi 6, Win11 Home",
+   "marca": "Thunderobot",
+   "cpu": "i7-13620H",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 17.3,
+   "tela": "alta",
+   "usd": 1749,
+   "com_imposto": 1915.15,
+   "rs": 10994,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0FCZK1HZB",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T22:10:54.916Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": true,
+   "outras": [],
+   "menor_visto": 1749,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido",
+    "mesmo preço em 3 máquinas diferentes desta loja"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": "não confirmado",
+   "placa": "não informado",
+   "watts": null,
+   "ruido": "sem medição",
+   "topo": "sem medição",
+   "tela_ficha": "—",
+   "cinebench": {
+    "um": 1833,
+    "varios": 15176
+   },
+   "pos": 35
+  },
+  {
+   "chave": "sp:asus|tuf a18|ryzen 7 260|5060|32gb|1tb|fhd",
+   "nome": "ASUS Tuf A18 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "ASUS TUF A18 Gaming Laptop, 18\" WUXGA 144Hz, AMD 8-core Ryzen 7 260 Processor, NVIDIA GeForce RTX 5060 8GB GDDR7, 32GB DDR5 1TB PCIe SSD, Wi-Fi 6E, Windows 11, Office 2021 License - Newegg.com",
    "marca": "ASUS",
    "cpu": "Ryzen 7 260",
    "gpu": "5060",
@@ -1793,20 +1845,75 @@
    "ssd": "1TB",
    "polegadas": 18,
    "tela": "fhd",
-   "usd": 1859.99,
-   "com_imposto": 2036.69,
-   "rs": 11596,
+   "usd": 1749,
+   "com_imposto": 1915.15,
+   "rs": 10994,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/p/2WC-000N-0GX13",
+   "vendedor": "CompDepot",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-07T12:02:15.475Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Amazon",
+     "usd": 1819,
+     "url": "https://www.amazon.com/dp/B0G7YP6NY6",
+     "vendedor": null,
+     "visto": "2026-12-11T22:10:54.916Z"
+    }
+   ],
+   "menor_visto": 1749,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço de 4 dias atrás"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1770,
+    "varios": 17211
+   },
+   "pos": 36
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19076300733",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 32 GB · 1TB",
+   "titulo": "GIGABYTE Gaming A18 18\" Ryzen 7 260 32GB 1TB SSD RTX RTX 5070 laptop",
+   "marca": "Gigabyte",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 18,
+   "tela": null,
+   "usd": 1749.99,
+   "com_imposto": 1916.24,
+   "rs": 11001,
    "excecao16": false,
    "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/17588304463",
-   "vendedor": "Happy Ranger",
+   "url": "https://www.walmart.com/ip/19076300733",
+   "vendedor": "não lido",
    "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:48:00.000Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1859.99,
+   "menor_visto": 1749.99,
    "promo": null,
    "etiquetas": [
     "em avaliação",
@@ -1827,7 +1934,155 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 35
+   "pos": 37
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19099455923",
+   "nome": "Gigabyte A16 Pro · Core 7 240H · RTX 5070 · 32 GB · 1TB",
+   "titulo": "GIGABYTE Gaming A16 Pro 16\" Core 7 240H 32GB (16GB x 2) 1TB SSD RTX RTX 5070 laptop",
+   "marca": "Gigabyte",
+   "cpu": "Core 7 240H",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": null,
+   "usd": 1750,
+   "com_imposto": 1916.25,
+   "rs": 11001,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/19099455923",
+   "vendedor": "não lido",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1707.49,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1715,
+    "varios": 15225
+   },
+   "pos": 38
+  },
+  {
+   "chave": "solo:https://www.bestbuy.com/product/alienware-15-3-2k-gaming-laptop-amd-ryzen-200-series-r7-260-2026-32gb-memory-nvidia-geforce-rtx-5060-8gb-1tb-storage-black/J3K4L6QQP8/sku/12998186",
+   "nome": "Dell Alienware 15.3\" · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "Alienware 15.3\" 2K Ryzen 7 260 32GB RTX RTX 5060 8GB 1TB Black laptop",
+   "marca": "Dell",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 15.3,
+   "tela": null,
+   "usd": 1799,
+   "com_imposto": 1969.9,
+   "rs": 11309,
+   "excecao16": false,
+   "loja": "Best Buy",
+   "url": "https://www.bestbuy.com/product/alienware-15-3-2k-gaming-laptop-amd-ryzen-200-series-r7-260-2026-32gb-memory-nvidia-geforce-rtx-5060-8gb-1tb-storage-black/J3K4L6QQP8/sku/12998186",
+   "vendedor": "não lido",
+   "direto": false,
+   "visto": "2026-12-07T11:30:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1799,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1770,
+    "varios": 17211
+   },
+   "pos": 39
+  },
+  {
+   "chave": "sp:asus|tuf gaming a18|ryzen 7 260|5060|32gb|1tb|fhd",
+   "nome": "ASUS Tuf Gaming A18 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "ASUS TUF Gaming A18 AI Laptop 18\" WUXGA IPS 144Hz (100% sRGB, GSYNC) AMD 8-core Ryzen 7 260 32GB RAM 1TB SSD GeForce RTX 5060 GDDR7 (Up to 572 AI Tops) RGB Backlit USB4 Win11Pro ICP Acc",
+   "marca": "ASUS",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 18,
+   "tela": "fhd",
+   "usd": 1835,
+   "com_imposto": 2009.33,
+   "rs": 11535,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0H8R7LRC3",
+   "vendedor": "Tech Solution",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:16:03.015Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Walmart",
+     "usd": 1859.99,
+     "url": "https://www.walmart.com/ip/17588304463",
+     "vendedor": "não lido",
+     "visto": "2026-12-11T21:48:00.000Z"
+    }
+   ],
+   "menor_visto": 1829,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação"
+   ],
+   "conferir": [],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1770,
+    "varios": 17211
+   },
+   "pos": 40
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HJZNHD9G",
@@ -1842,7 +2097,7 @@
    "tela": "fhd",
    "usd": 1879,
    "com_imposto": 2057.51,
-   "rs": 11714,
+   "rs": 11812,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HJZNHD9G",
@@ -1861,7 +2116,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -1874,7 +2130,7 @@
     "um": 1833,
     "varios": 15176
    },
-   "pos": 36
+   "pos": 41
   },
   {
    "chave": "sp:asus|tuf a18|ryzen 7 260|5060|32gb|2tb|fhd",
@@ -1889,26 +2145,70 @@
    "tela": "fhd",
    "usd": 1880.54,
    "com_imposto": 2059.19,
-   "rs": 11724,
+   "rs": 11821,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FMXW5F3K",
-   "vendedor": null,
+   "vendedor": "ProPrime",
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
-   "fonte": "busca",
+   "estoque": true,
+   "visto": "2026-12-11T22:16:17.465Z",
+   "fonte": "pagina",
    "antes": null,
    "suspeito": false,
    "outras": [],
    "menor_visto": 1880.54,
    "promo": null,
    "etiquetas": [
+    "em avaliação"
+   ],
+   "conferir": [],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1770,
+    "varios": 17211
+   },
+   "pos": 42
+  },
+  {
+   "chave": "solo:https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233640",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "GIGABYTE GAMING A18 Gaming Laptop - 165Hz 2560x1600 WQXGA - NVIDIA GeForce RTX 5060 - AMD Ryzen 7 260 - 1TB SSD with 32GB DDR5 RAM - Windows 11 Home - Black Steel (3VHK3USC64SH) - Newegg.com",
+   "marca": "Gigabyte",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": null,
+   "tela": "alta",
+   "usd": 1891.84,
+   "com_imposto": 2071.56,
+   "rs": 11892,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233640",
+   "vendedor": "Velztorm",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T22:19:31.389Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1891.84,
+   "promo": null,
+   "etiquetas": [
     "em avaliação",
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido"
+    "junção entre lojas não confirmada"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -1921,43 +2221,41 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 37
+   "pos": 43
   },
   {
-   "chave": "solo:https://www.amazon.com/dp/B0H2Y47R3S",
-   "nome": "ASUS · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "ASUS TUF 18 Inch Gaming Laptop, AMD Ryzen 7 260(>i7-14650HX), 32 GB DDR5, 1 TB SSD, 18\" FHD+ 144Hz WUXGA Display, GeForce RTX 5060 GPU, Wi-Fi 6E, BT 5.3, Windows 11 Pro, Copilot AI, RGB Backlit KB",
-   "marca": "ASUS",
+   "chave": "solo:https://www.newegg.com/p/2WC-000Z-01GN0",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "GIGABYTE A18 3VH 18\" Ryzen 7 260 RTX RTX 5060 32GB DDR5 1TB SSD (+1TB em dock) laptop",
+   "marca": "Gigabyte",
    "cpu": "Ryzen 7 260",
    "gpu": "5060",
    "ram": 32,
    "ssd": "1TB",
    "polegadas": 18,
-   "tela": "fhd",
-   "usd": 1889,
-   "com_imposto": 2068.45,
-   "rs": 11777,
+   "tela": null,
+   "usd": 1899,
+   "com_imposto": 2079.4,
+   "rs": 11937,
    "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0H2Y47R3S",
-   "vendedor": null,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/p/2WC-000Z-01GN0",
+   "vendedor": "não lido",
    "direto": false,
-   "visto": "2026-12-01T11:48:29.600Z",
-   "fonte": "busca",
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1889,
+   "menor_visto": 1899,
    "promo": null,
    "etiquetas": [
     "em avaliação",
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -1970,88 +2268,33 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 38
+   "pos": 44
   },
   {
-   "chave": "sp:thunderobot|storm 17|i7-13620h|5070|32gb|2tb|alta",
-   "nome": "Thunderobot Storm 17 · i7-13620H · RTX 5070 · 32 GB · 2TB",
-   "titulo": "Thunderobot Storm 17 Intel Core i7-13620H 5070 Gaming Laptop, 32GB DDR5+2TB 17.3\" QHD 165Hz 2K Display, RGB Backlit Keyboard, Numeric Keypad, Ethernet, HDMI, Wi-Fi 6, Bluetooth, Win 11 Home",
-   "marca": "Thunderobot",
-   "cpu": "i7-13620H",
-   "gpu": "5070",
+   "chave": "solo:https://www.amazon.com/dp/B0HJTS6S33",
+   "nome": "HP · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "HP OMEN Ryzen7 Gaming Laptop 15.3\"QHD+ 180Hz RTX 5060 32GB DDR5 RAM 1TB SSD Ryzen 7 260, 500 nits 100% sRGB, RGB Backlit Keyboard with Numpad, Wi-Fi 7, Long Battery, Windows11 Home, Black, w/PCO Cooler",
+   "marca": "HP",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5060",
    "ram": 32,
-   "ssd": "2TB",
-   "polegadas": 17.3,
+   "ssd": "1TB",
+   "polegadas": 15.3,
    "tela": "alta",
    "usd": 1899,
    "com_imposto": 2079.4,
-   "rs": 11839,
+   "rs": 11937,
    "excecao16": false,
    "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HGQBNL1Y",
+   "url": "https://www.amazon.com/dp/B0HJTS6S33",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "busca",
-   "antes": null,
-   "suspeito": true,
-   "outras": [
-    {
-     "loja": "Newegg",
-     "usd": 1909.99,
-     "url": "https://www.newegg.com/thunderobot-storm-17-3-qhd-intel-core-i7-13620h-nvidia-geforce-rtx-5070-32gb-ddr5-memory-2tb-ssd-black/p/1TS-00FZ-000G3",
-     "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
-    }
-   ],
-   "menor_visto": 1899,
-   "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "mesmo preço em 4 máquinas diferentes desta loja"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": "não confirmado",
-   "placa": "não informado",
-   "watts": null,
-   "ruido": "sem medição",
-   "topo": "sem medição",
-   "tela_ficha": "—",
-   "cinebench": {
-    "um": 1833,
-    "varios": 15176
-   },
-   "pos": 39
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0FXZ5B9SN",
-   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 32 GB · 1TB",
-   "titulo": "GIGABYTE Gaming A18 - AMD Ryzen 7 260 GeForce RTX 5070 18\" Laptop 165Hz, 2560x1600 WQXGA IPS, 1TB SSD, 32GB DDR5 RAM, Windows 11 Home, Black Steel",
-   "marca": "Gigabyte",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 18,
-   "tela": "alta",
-   "usd": 1899.99,
-   "com_imposto": 2080.49,
-   "rs": 11845,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0FXZ5B9SN",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
-   "fonte": "busca",
-   "antes": 2099.99,
+   "antes": 3199,
    "suspeito": true,
    "outras": [],
-   "menor_visto": 1899.99,
+   "menor_visto": 1899,
    "promo": null,
    "etiquetas": [
     "em avaliação",
@@ -2074,7 +2317,53 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 40
+   "pos": 45
+  },
+  {
+   "chave": "sp:thunderobot|storm 17|i7-13620h|5070|32gb|2tb|alta",
+   "nome": "Thunderobot Storm 17 · i7-13620H · RTX 5070 · 32 GB · 2TB",
+   "titulo": "Thunderobot Storm 17 Gaming Laptop, 17.3\" QHD 165Hz, Intel Core i7-13620H, NVIDIA GeForce RTX 5070, 32GB DDR5 RAM, 2TB SSD, Wi-Fi 6, RGB Backlit Keyboard, High Speed Fan, Windows 11 Home, Black",
+   "marca": "Thunderobot",
+   "cpu": "i7-13620H",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "2TB",
+   "polegadas": 17.3,
+   "tela": "alta",
+   "usd": 1909.99,
+   "com_imposto": 2091.44,
+   "rs": 12006,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/thunderobot-storm-17-3-qhd-intel-core-i7-13620h-nvidia-geforce-rtx-5070-32gb-ddr5-memory-2tb-ssd-black/p/1TS-00FZ-000G3",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T21:57:05.454Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1909.99,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": "não confirmado",
+   "placa": "não informado",
+   "watts": null,
+   "ruido": "sem medição",
+   "topo": "sem medição",
+   "tela_ficha": "—",
+   "cinebench": {
+    "um": 1833,
+    "varios": 15176
+   },
+   "pos": 46
   },
   {
    "chave": "solo:https://www.newegg.com/p/N82E16834233639",
@@ -2089,7 +2378,7 @@
    "tela": null,
    "usd": 1972.99,
    "com_imposto": 2160.42,
-   "rs": 12300,
+   "rs": 12402,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/p/N82E16834233639",
@@ -2109,7 +2398,8 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2122,7 +2412,7 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 41
+   "pos": 47
   },
   {
    "chave": "solo:https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5070-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233639",
@@ -2137,7 +2427,7 @@
    "tela": "alta",
    "usd": 1972.99,
    "com_imposto": 2160.42,
-   "rs": 12300,
+   "rs": 12402,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/gigabyte-gaming-a18-3whk3usc64sh-18-0-geforce-rtx-5070-laptop-gpu-amd-ryzen-7-260-16gb-2-ddr5-5600mhz-memory-1-tb-ssd/p/N82E16834233639",
@@ -2157,7 +2447,8 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2170,29 +2461,78 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 42
+   "pos": 48
+  },
+  {
+   "chave": "solo:https://www.amazon.com/dp/B0FXZ5B9SN",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 32 GB · 1TB",
+   "titulo": "GIGABYTE Gaming A18 - AMD Ryzen 7 260 GeForce RTX 5070 18\" Laptop 165Hz, 2560x1600 WQXGA IPS, 1TB SSD, 32GB DDR5 RAM, Windows 11 Home, Black Steel",
+   "marca": "Gigabyte",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 18,
+   "tela": "alta",
+   "usd": 1999.99,
+   "com_imposto": 2189.99,
+   "rs": 12572,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0FXZ5B9SN",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T22:10:54.916Z",
+   "fonte": "busca",
+   "antes": 2099.99,
+   "suspeito": true,
+   "outras": [],
+   "menor_visto": 1899.99,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido",
+    "junção entre lojas não confirmada",
+    "mesmo preço em 4 máquinas diferentes desta loja"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": {
+    "um": 1770,
+    "varios": 17211
+   },
+   "pos": 49
   },
   {
    "chave": "sp:lenovo|loq 15|ryzen 7 250|5060|32gb|1tb|fhd",
    "nome": "Lenovo Loq 15 · Ryzen 7 250 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Lenovo LOQ 15 AI Gaming Laptop, 15.6\" IPS WUXGA 165Hz 300 Nits Display, AMD Ryzen 7 250 (Up to 5.1 GHz), NVIDIA GeForce RTX 5060 8GB GDDR7, 32GB DDR5 / 1TB SSD, Backlit Keyboard, WiFi 6, Win11 Home",
+   "titulo": "Lenovo LOQ 15.3\" WUXGA 165Hz Ryzen 7 250 32GB 1TB SSD RTX RTX 5060 laptop",
    "marca": "Lenovo",
    "cpu": "Ryzen 7 250",
    "gpu": "5060",
    "ram": 32,
    "ssd": "1TB",
-   "polegadas": 15.6,
+   "polegadas": 15.3,
    "tela": "fhd",
    "usd": 1699.99,
    "com_imposto": 1861.49,
-   "rs": 10598,
+   "rs": 10686,
    "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/lenovo-loq-15-3-geforce-rtx-5060-laptop-gpu-wuxga-32gb-ddr5-memory/p/2WC-000J-03HU7",
-   "vendedor": null,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/21161251769",
+   "vendedor": "não lido",
    "direto": false,
-   "visto": "2026-12-01T11:35:19.146Z",
-   "fonte": "busca",
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
    "antes": null,
    "suspeito": false,
    "outras": [
@@ -2201,18 +2541,16 @@
      "usd": 1779,
      "url": "https://www.amazon.com/dp/B0HGFBSXHN",
      "vendedor": null,
-     "visto": "2026-12-07T11:36:01.252Z"
+     "visto": "2026-12-11T22:10:54.916Z"
     }
    ],
-   "menor_visto": 1699.99,
+   "menor_visto": 1597.99,
    "promo": null,
    "etiquetas": [
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "preço de 6 dias atrás"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -2225,12 +2563,12 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 43
+   "pos": 50
   },
   {
    "chave": "sp:lenovo|legion 5|ryzen 7 250|5060|32gb|1tb|alta",
    "nome": "Lenovo Legion 5 · Ryzen 7 250 · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Lenovo Legion 5a Gaming Laptop • AMD Ryzen 7 250 • GeForce RTX 5060 15.3\" WQXGA (2560x1600) 165Hz OLED Display • 32GB DDR5 • 1TB SSD • Wi-Fi 7 • HDMI • USB-C • RGB Backlit • Windows 11 Home",
+   "titulo": "Lenovo Legion 5 AMD Ryzen 7 250 RTX 5060 Gaming Laptop, 32GB DDR5 1TB SSD 15.3\" WQXGA 2560*1600 165Hz, Wi-Fi 7, Numeric Keypad, Backlit Keyboard, 5MP Webcam, Ethernet, OLED, Win 11 Home, w/ Bundle",
    "marca": "Lenovo",
    "cpu": "Ryzen 7 250",
    "gpu": "5060",
@@ -2238,18 +2576,18 @@
    "ssd": "1TB",
    "polegadas": 15.3,
    "tela": "alta",
-   "usd": 1899.99,
-   "com_imposto": 2080.49,
-   "rs": 11845,
+   "usd": 1939.99,
+   "com_imposto": 2124.29,
+   "rs": 12195,
    "excecao16": false,
    "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HC66J9HB",
+   "url": "https://www.amazon.com/dp/B0HC4B6G5N",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-01T11:48:29.600Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
-   "suspeito": true,
+   "suspeito": false,
    "outras": [
     {
      "loja": "Walmart",
@@ -2259,16 +2597,14 @@
      "visto": "2026-12-07T11:34:14.098Z"
     }
    ],
-   "menor_visto": 1899.99,
+   "menor_visto": 1939.99,
    "promo": null,
    "etiquetas": [
     "conferir"
    ],
    "conferir": [
     "preço visto só na busca",
-    "vendedor não lido",
-    "preço de 6 dias atrás",
-    "mesmo preço em 5 máquinas diferentes desta loja"
+    "vendedor não lido"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, até 64 GB",
@@ -2281,7 +2617,7 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 44
+   "pos": 51
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-loq-15-3-fhd-amd-ryzen-7-250-nvidia-geforce-rtx-5060-32gb-ddr5-memory-1tb-ssd-grey/p/1TS-000E-1EKV7",
@@ -2296,7 +2632,7 @@
    "tela": "fhd",
    "usd": 1897,
    "com_imposto": 2077.22,
-   "rs": 11826,
+   "rs": 11925,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-loq-15-3-fhd-amd-ryzen-7-250-nvidia-geforce-rtx-5060-32gb-ddr5-memory-1tb-ssd-grey/p/1TS-000E-1EKV7",
@@ -2316,7 +2652,8 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2329,7 +2666,7 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 45
+   "pos": 52
   },
   {
    "chave": "solo:https://www.walmart.com/ip/18574314944",
@@ -2344,7 +2681,7 @@
    "tela": "fhd",
    "usd": 1899.99,
    "com_imposto": 2080.49,
-   "rs": 11845,
+   "rs": 11943,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/18574314944",
@@ -2362,7 +2699,8 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
@@ -2372,33 +2710,33 @@
    "topo": "25,8 °C / até 39,6 °C (aprox.)",
    "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
    "cinebench": null,
-   "pos": 46
+   "pos": 53
   },
   {
-   "chave": "sp:hp|omen 16|ryzen ai 9 365|5070|32gb|1tb|alta",
-   "nome": "HP Omen 16 · Ryzen AI 9 365 · RTX 5070 · 32 GB · 1TB",
-   "titulo": "HP Omen 16 Gaming AI Laptop 16\" WQXGA 240Hz (500nits, 100% sRGB) AMD 10-core Ryzen AI 9 365 (Up to 50 Tops) 32GB RAM 1TB SSD GeForce RTX 5070 GDDR7 DLSS4 (Up to 798 Tops) RGB Backlit Win11 w/ICP Acc",
+   "chave": "sp:hp|omen 16|ultra 9 285h|5070|32gb|1tb|alta",
+   "nome": "HP Omen 16 · Ultra 9 285H · RTX 5070 · 32 GB · 1TB",
+   "titulo": "HP Omen 16 AI VR Ready Gaming Laptop, 16.1 WQXGA IPS 240Hz Gaming Notebook Intel Core Ultra 9 285H, NVIDIA GeForce RTX 5070, 32GB RAM 1TB SSD, RGB Backlit Keyboard, Shadow Black, Win 11 Pro",
    "marca": "HP",
-   "cpu": "Ryzen AI 9 365",
+   "cpu": "Ultra 9 285H",
    "gpu": "5070",
    "ram": 32,
    "ssd": "1TB",
-   "polegadas": 16,
+   "polegadas": null,
    "tela": "alta",
-   "usd": 1979,
-   "com_imposto": 2167.01,
-   "rs": 12338,
+   "usd": 1999.99,
+   "com_imposto": 2189.99,
+   "rs": 12572,
    "excecao16": false,
    "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0G1Z1HZDX",
+   "url": "https://www.amazon.com/dp/B0FF3P9P32",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-01T11:48:29.600Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": true,
    "outras": [],
-   "menor_visto": 1979,
+   "menor_visto": 1999.99,
    "promo": null,
    "etiquetas": [
     "conferir"
@@ -2406,8 +2744,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "preço de 6 dias atrás",
-    "mesmo preço em 3 máquinas diferentes desta loja"
+    "mesmo preço em 4 máquinas diferentes desta loja"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -2417,101 +2754,12 @@
    "topo": "27,7 °C / até 36 °C",
    "tela_ficha": "1920×1200, ~300 nits, 62% sRGB",
    "cinebench": null,
-   "pos": 47
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0FWKQ5P7P",
-   "nome": "HP Omen 16 · RTX 5070 · 32 GB · 1TB",
-   "titulo": "HP OMEN 16 Gaming Laptop, AMD Ryzen AI 9-365, 32 GB DDR5 RAM, 1 TB PCIe SSD, 16\" WQXGA (2560x1600) 240Hz Display, Nvidia G-Force RTX 5070, 4-Zone RGB Backlit Keyboard, W11 Pro, Shadow Black",
-   "marca": "HP",
-   "cpu": null,
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1979,
-   "com_imposto": 2167.01,
-   "rs": 12338,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0FWKQ5P7P",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-01T11:48:29.600Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": true,
-   "outras": [],
-   "menor_visto": 1979,
-   "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "junção entre lojas não confirmada",
-    "preço de 6 dias atrás",
-    "mesmo preço em 3 máquinas diferentes desta loja"
-   ],
-   "ssd2": "sim",
-   "memoria": "2 pentes, máx. oficial 32 GB",
-   "placa": "máxima, 115 W (~113 W medido)",
-   "watts": 115,
-   "ruido": "23–27,6 / 49,5–52,7 dB",
-   "topo": "27,7 °C / até 36 °C",
-   "tela_ficha": "1920×1200, ~300 nits, 62% sRGB",
-   "cinebench": null,
-   "pos": 48
-  },
-  {
-   "chave": "sp:lenovo|legion 5i|ultra 7 255hx|5070|32gb|1tb|alta",
-   "nome": "Lenovo Legion 5i · Ultra 7 255HX · RTX 5070 · 32 GB · 1TB",
-   "titulo": "Lenovo Legion 5i 15.1\" Intel Core Ultra 7 255HX & RTX 5070 Gaming Laptop WQXGA 165Hz/1ms OLED Display, 32GB DDR5, 1TB SSD, 24-Zone RGB Backlit, Wi-Fi 7, 80Whr Battery, Windows 11 Home",
-   "marca": "Lenovo",
-   "cpu": "Ultra 7 255HX",
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 15.1,
-   "tela": "alta",
-   "usd": 1896.99,
-   "com_imposto": 2077.2,
-   "rs": 11826,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HD1C7CYQ",
-   "vendedor": "ByteWave Electronics",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-01T11:56:40.336Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1896.99,
-   "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço de 6 dias atrás"
-   ],
-   "ssd2": "sim",
-   "memoria": "2 pentes",
-   "placa": "máxima, 115 W (aprox., 5070)",
-   "watts": 115,
-   "ruido": "24–28,3 / 39,6–50,1 dB (aprox., 5070)",
-   "topo": "29,4 °C / até 41,6 °C",
-   "tela_ficha": "2560×1600, sem PWM (LM)",
-   "cinebench": null,
-   "pos": 49
+   "pos": 54
   },
   {
    "chave": "sp:lenovo|legion 5i|core 7 245hx|5060|32gb|1tb|alta",
    "nome": "Lenovo Legion 5i · Core 7 245HX · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Lenovo Legion 5i 15.3\" 3K OLED Gaming Laptop, Intel 14-Core 7 245HX(Beat R7-8745HX), NVIDIA GeForce RTX 5060 8GB, 32GB DDR5, 1 TB SSD, 1000nits 165Hz, Wi-Fi 7, Windows 11 Home, w/Res Cooler",
+   "titulo": "Lenovo Legion 5i 15.3\" OLED 3K Gaming Laptop NVIDIA GeForce RTX 5060 Intel Core 7 245HX (Beats i7-14650HX) 32GB DDR5 RAM 1TB SSD Backlit KB Wi-Fi 7 BT 5.4 DP 2.1 HDMI 2.1 RJ-45 Windows 11 Home White",
    "marca": "Lenovo",
    "cpu": "Core 7 245HX",
    "gpu": "5060",
@@ -2519,20 +2767,28 @@
    "ssd": "1TB",
    "polegadas": 15.3,
    "tela": "alta",
-   "usd": 1942.99,
-   "com_imposto": 2127.57,
-   "rs": 12113,
+   "usd": 1929,
+   "com_imposto": 2112.26,
+   "rs": 12126,
    "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HSBTY9N5",
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/lenovo-15-3-geforce-rtx-5060-laptop-gpu-intel-core-7-245hx-wquxga-32gb-memory-1-tb-ssd/p/2WC-000J-03K78",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-06T02:41:21.340Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
-   "outras": [],
-   "menor_visto": 1942.99,
+   "outras": [
+    {
+     "loja": "Amazon",
+     "usd": 1942.99,
+     "url": "https://www.amazon.com/dp/B0HSBTY9N5",
+     "vendedor": null,
+     "visto": "2026-12-06T02:41:21.340Z"
+    }
+   ],
+   "menor_visto": 1929,
    "promo": null,
    "etiquetas": [
     "conferir"
@@ -2549,7 +2805,7 @@
    "topo": "29,4 °C / até 41,6 °C",
    "tela_ficha": "2560×1600, sem PWM (LM)",
    "cinebench": null,
-   "pos": 50
+   "pos": 55
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000J-03G01",
@@ -2564,13 +2820,13 @@
    "tela": null,
    "usd": 1676,
    "com_imposto": 1835.22,
-   "rs": 10449,
+   "rs": 10535,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000J-03G01",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-06T02:27:17.573Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -2593,7 +2849,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 51
+   "pos": 56
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000J-03G07",
@@ -2608,7 +2864,7 @@
    "tela": null,
    "usd": 1695,
    "com_imposto": 1856.02,
-   "rs": 10567,
+   "rs": 10655,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-512-gb-ssd/p/2WC-000J-03G07",
@@ -2627,7 +2883,8 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -2637,7 +2894,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 52
+   "pos": 57
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-1-tb-ssd/p/2WC-000J-03G05",
@@ -2650,21 +2907,25 @@
    "ssd": "1TB",
    "polegadas": 15.6,
    "tela": null,
-   "usd": 1825,
-   "com_imposto": 1998.38,
-   "rs": 11378,
+   "usd": 1820,
+   "com_imposto": 1992.9,
+   "rs": 11441,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-32gb-memory-1-tb-ssd/p/2WC-000J-03G05",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1825,
-   "promo": null,
+   "menor_visto": 1820,
+   "promo": {
+    "queda_usd": 5,
+    "queda_pct": 0.3,
+    "menor_ja_visto": true
+   },
    "etiquetas": [
     "conferir"
    ],
@@ -2681,7 +2942,92 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 53
+   "pos": 58
+  },
+  {
+   "chave": "solo:https://www.newegg.com/p/2WC-000J-03G05",
+   "nome": "Lenovo Loq 15 · i7-13650HX · RTX 5060 · 32 GB · 1TB",
+   "titulo": "Lenovo LOQ 15.6\" 2K i7-13650HX RTX RTX 5060 32GB DDR5 1TB SSD laptop",
+   "marca": "Lenovo",
+   "cpu": "i7-13650HX",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 15.6,
+   "tela": null,
+   "usd": 1820,
+   "com_imposto": 1992.9,
+   "rs": 11441,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/p/2WC-000J-03G05",
+   "vendedor": "não lido",
+   "direto": false,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1820,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
+   "placa": "máxima, 115 W",
+   "watts": 115,
+   "ruido": "43–48 (modo Desempenho) / até 53 dB",
+   "topo": "29,8 °C / até 49 °C",
+   "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
+   "cinebench": null,
+   "pos": 59
+  },
+  {
+   "chave": "sp:lenovo|loq 15|i7-13650hx|5060|32gb|2tb|fhd",
+   "nome": "Lenovo Loq 15 · i7-13650HX · RTX 5060 · 32 GB · 2TB",
+   "titulo": "Lenovo LOQ 15 Gaming Laptop RTX 5060 -Intel Core i7-13650HX Beat AMD Ryzen 9 7940HS -15.6 FHD Display- 32GB RAM -2TB SSD -Backlit Keyboard -MUX switch -Windows 11 -FHD Webcam -2025 Portatil Gamer PC",
+   "marca": "Lenovo",
+   "cpu": "i7-13650HX",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "2TB",
+   "polegadas": null,
+   "tela": "fhd",
+   "usd": 1949.99,
+   "com_imposto": 2135.24,
+   "rs": 12258,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/18100617855",
+   "vendedor": "Happy Ranger",
+   "direto": false,
+   "visto": "2026-12-11T22:11:10.575Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1949.99,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
+   "placa": "máxima, 115 W",
+   "watts": 115,
+   "ruido": "43–48 (modo Desempenho) / até 53 dB",
+   "topo": "29,8 °C / até 49 °C",
+   "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
+   "cinebench": null,
+   "pos": 60
   },
   {
    "chave": "pn:E2WFK-027US:32gb",
@@ -2696,13 +3042,13 @@
    "tela": "alta",
    "usd": 1849.99,
    "com_imposto": 2025.74,
-   "rs": 11533,
+   "rs": 11629,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/msi-crosshair-16-0-geforce-rtx-5060-laptop-gpu-intel-core-ultra-7-251hx-qhd-32gb-ddr5-memory-1tb-ssd/p/2WC-000C-0JV24",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -2724,7 +3070,7 @@
    "topo": "sem medição",
    "tela_ficha": "2560×1600 240 Hz, não medida",
    "cinebench": null,
-   "pos": 54
+   "pos": 61
   },
   {
    "chave": "sp:acer|nitro v 16|core 9 270h|5070|32gb|1tb|fhd",
@@ -2739,7 +3085,7 @@
    "tela": "fhd",
    "usd": 1999,
    "com_imposto": 2188.9,
-   "rs": 12462,
+   "rs": 12566,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H2XNK45W",
@@ -2758,6 +3104,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
+    "preço de 5 dias atrás",
     "mesmo preço em 5 máquinas diferentes desta loja"
    ],
    "ssd2": "sim",
@@ -2768,7 +3115,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1200 180 Hz, brilho não medido; versão 2,5K 425 nits, 93% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 55
+   "pos": 62
   },
   {
    "chave": "sp:msi|cyborg 15|core 5 210h|5060|32gb|1tb|fhd",
@@ -2783,7 +3130,7 @@
    "tela": "fhd",
    "usd": 1599,
    "com_imposto": 1750.9,
-   "rs": 9969,
+   "rs": 10051,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FZFR2JDG",
@@ -2792,7 +3139,7 @@
    "visto": "2026-12-07T11:53:20.394Z",
    "fonte": "busca",
    "antes": null,
-   "suspeito": false,
+   "suspeito": true,
    "outras": [],
    "menor_visto": 1599,
    "promo": null,
@@ -2801,7 +3148,9 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "vendedor não lido"
+    "vendedor não lido",
+    "preço de 4 dias atrás",
+    "mesmo preço em 3 máquinas diferentes desta loja"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -2811,7 +3160,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 56
+   "pos": 63
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0DTTLXBVF",
@@ -2826,13 +3175,13 @@
    "tela": "fhd",
    "usd": 1839.99,
    "com_imposto": 2014.79,
-   "rs": 11471,
+   "rs": 11566,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0DTTLXBVF",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -2855,7 +3204,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 57
+   "pos": 64
   },
   {
    "chave": "sp:lenovo|legion pro 5|ryzen 7 8745hx|5060|32gb|1tb|alta",
@@ -2870,7 +3219,7 @@
    "tela": "alta",
    "usd": 1774.99,
    "com_imposto": 1943.61,
-   "rs": 11066,
+   "rs": 11158,
    "excecao16": false,
    "loja": "Best Buy",
    "url": "https://www.bestbuy.com/product/lenovo-legion-pro-5-16-2-5k-oled-gaming-laptop-amd-ryzen-7-8745hx-2025-32gb-ram-nvidia-geforce-rtx-5060-1tb-ssd-eclipse-black/JJGSHGT56G/sku/6619246",
@@ -2887,7 +3236,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -2897,12 +3247,12 @@
    "topo": "sem medição",
    "tela_ficha": "—",
    "cinebench": null,
-   "pos": 58
+   "pos": 65
   },
   {
    "chave": "sp:hp|hyperx omen 15|ultra 9 275hx|5070|32gb|1tb|alta",
    "nome": "HP Hyperx Omen 15 · Ultra 9 275HX · RTX 5070 · 32 GB · 1TB",
-   "titulo": "HP HyperX OMEN 15.3\" Core Ultra 9 275HX RTX RTX 5070 2560x1600 180Hz 32GB 1TB laptop",
+   "titulo": "HP HyperX OMEN 15.3\" 2.5K 180Hz Core Ultra 9 275HX RTX RTX 5070 32GB 1TB SSD laptop",
    "marca": "HP",
    "cpu": "Ultra 9 275HX",
    "gpu": "5070",
@@ -2912,13 +3262,13 @@
    "tela": "alta",
    "usd": 1799.99,
    "com_imposto": 1970.99,
-   "rs": 11222,
+   "rs": 11315,
    "excecao16": false,
    "loja": "Costco",
    "url": "https://www.costco.com/p/-/hp-hyperx-omen-153-gaming-laptop---intel-core-ultra-9-275hx---geforce-rtx-5070---25k-2560-x-1600-180hz---32gb-ram---1tb-ssd---windows-11-home/4201007940",
    "vendedor": "Costco",
    "direto": true,
-   "visto": "2026-12-07T11:30:00.000Z",
+   "visto": "2026-12-11T21:48:00.000Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -2939,7 +3289,7 @@
    "topo": "sem medição nestes modelos",
    "tela_ficha": "1920×1200 165 Hz (Walmart); brilho e cobertura de cor do painel não confirmados (ver nota)",
    "cinebench": null,
-   "pos": 59
+   "pos": 66
   },
   {
    "chave": "sp:hp|hyperx omen 15|ryzen 7 8745hx|5060|32gb|1tb|fhd",
@@ -2954,7 +3304,7 @@
    "tela": "fhd",
    "usd": 1799.99,
    "com_imposto": 1970.99,
-   "rs": 11222,
+   "rs": 11315,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HPGZPX5Q",
@@ -2973,6 +3323,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
+    "preço de 4 dias atrás",
     "mesmo preço em 7 máquinas diferentes desta loja"
    ],
    "ssd2": "sim",
@@ -2983,97 +3334,7 @@
    "topo": "sem medição nestes modelos",
    "tela_ficha": "1920×1200 165 Hz (Walmart); brilho e cobertura de cor do painel não confirmados (ver nota)",
    "cinebench": null,
-   "pos": 60
-  },
-  {
-   "chave": "solo:https://www.newegg.com/hp-alienware-14-0-geforce-rtx-5060-laptop-gpu-32gb-memory-1-tb-ssd/p/2WC-0001-05S10",
-   "nome": "HP · RTX 5060 · 32 GB · 1TB",
-   "titulo": "HP OMEN - Transcend 14\" 120Hz 3K OLED Gaming Laptop - Intel Core Ultra 7-255H - 32GB Memory - NVIDIA GeForce RTX 5060 - 1TB SSD - Shadow Black",
-   "marca": "HP",
-   "cpu": null,
-   "gpu": "5060",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 14,
-   "tela": "alta",
-   "usd": 1530,
-   "com_imposto": 1675.35,
-   "rs": 9538,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/hp-alienware-14-0-geforce-rtx-5060-laptop-gpu-32gb-memory-1-tb-ssd/p/2WC-0001-05S10",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-01T02:24:50.378Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1530,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação",
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 61
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/21161251769",
-   "nome": "Lenovo · RTX 5060 · 32 GB · 1TB",
-   "titulo": "Lenovo LOQ Gaming Laptop, AMD Ryzen 7-250, 32 gb RAM, 1 tb SSD, 15.3\" WUXGA 165Hz, Nvidia G-Force RTX 5060, 1-Zone RGB Backlit, W11 Pro, Gray",
-   "marca": "Lenovo",
-   "cpu": null,
-   "gpu": "5060",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 15.3,
-   "tela": "fhd",
-   "usd": 1597.99,
-   "com_imposto": 1749.8,
-   "rs": 9962,
-   "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/21161251769",
-   "vendedor": "Hubitx",
-   "direto": false,
-   "visto": "2026-12-06T02:22:17.639Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1597.99,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação",
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 62
+   "pos": 67
   },
   {
    "chave": "pn:B2HWFKG-002US:32gb",
@@ -3088,13 +3349,13 @@
    "tela": "fhd",
    "usd": 1599.99,
    "com_imposto": 1751.99,
-   "rs": 9975,
+   "rs": 10058,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://us-store.msi.com/Laptops/Gaming-Series/Cyborg-A17-AI-B2HWFKG-002US",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3117,7 +3378,51 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 63
+   "pos": 68
+  },
+  {
+   "chave": "solo:https://www.costco.com/s?keyword=4201049214",
+   "nome": "MSI Venturepro 16 · Core 9 270H · RTX 5060 · 32 GB · 1TB",
+   "titulo": "MSI VenturePro 16 16\" Touchscreen Core 9 270H RTX RTX 5060 32GB 1TB SSD laptop",
+   "marca": "MSI",
+   "cpu": "Core 9 270H",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": null,
+   "usd": 1599.99,
+   "com_imposto": 1751.99,
+   "rs": 10058,
+   "excecao16": false,
+   "loja": "Costco",
+   "url": "https://www.costco.com/s?keyword=4201049214",
+   "vendedor": "Costco",
+   "direto": true,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1599.99,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 69
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20636912183",
@@ -3132,7 +3437,7 @@
    "tela": null,
    "usd": 1659,
    "com_imposto": 1816.61,
-   "rs": 10343,
+   "rs": 10429,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20636912183",
@@ -3152,7 +3457,8 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3162,7 +3468,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 64
+   "pos": 70
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HF161MQ2",
@@ -3177,13 +3483,13 @@
    "tela": "alta",
    "usd": 1749,
    "com_imposto": 1915.15,
-   "rs": 10904,
+   "rs": 10994,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HF161MQ2",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "busca",
    "antes": 2499,
    "suspeito": true,
@@ -3207,7 +3513,51 @@
    "topo": "sem medição",
    "tela_ficha": "—",
    "cinebench": null,
-   "pos": 65
+   "pos": 71
+  },
+  {
+   "chave": "sp:hp|omen 15|ultra 7 255h|5060|32gb|1tb|fhd",
+   "nome": "HP Omen 15 · Ultra 7 255H · RTX 5060 · 32 GB · 1TB",
+   "titulo": "HyperX HP OMEN 15\" Gaming Laptop, WUXGA 165Hz IPS 400 Nits, Intel Core Ultra 7 255H, GeForce RTX 5060 8GB GDDR7, 32GB DDR5 / 1TB SSD, 4-Zone RGB Backlit KB, Wi-Fi 7, Bluetooth 6.0, Win11 Pro",
+   "marca": "HP",
+   "cpu": "Ultra 7 255H",
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 15,
+   "tela": "fhd",
+   "usd": 1764.49,
+   "com_imposto": 1932.12,
+   "rs": 11092,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/hp-omen-15-0-geforce-rtx-5060-laptop-gpu-intel-core-ultra-7-255h-wuxga-32gb-ddr5-memory/p/2WC-0001-05ZH8",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T21:57:05.454Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1764.49,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 72
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G1MCD7QW",
@@ -3220,15 +3570,15 @@
    "ssd": null,
    "polegadas": 17.3,
    "tela": "fhd",
-   "usd": 1779.99,
-   "com_imposto": 1949.09,
-   "rs": 11097,
+   "usd": 1789.99,
+   "com_imposto": 1960.04,
+   "rs": 11252,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G1MCD7QW",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-06T02:41:21.340Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3253,144 +3603,50 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 66
+   "pos": 73
   },
   {
-   "chave": "solo:https://www.newegg.com/p/1TS-000X-06760",
-   "nome": "Acer · Ryzen AI 7 260 · RTX 5070 · 32 GB",
-   "titulo": "Acer Nitro V Slim 16\" WQXGA 180Hz Ryzen AI 7 260 RTX RTX 5070 32GB laptop",
-   "marca": "Acer",
-   "cpu": "Ryzen AI 7 260",
-   "gpu": "5070",
+   "chave": "sp:hp|omen 17|ryzen ai 9 365|5060|32gb|1tb|fhd",
+   "nome": "HP Omen 17 · Ryzen AI 9 365 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "HP OMEN 17.3\" FHD 144Hz Ryzen AI 9 365 RTX RTX 5060 32GB 1TB SSD laptop",
+   "marca": "HP",
+   "cpu": "Ryzen AI 9 365",
+   "gpu": "5060",
    "ram": 32,
-   "ssd": null,
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1787,
-   "com_imposto": 1956.76,
-   "rs": 11141,
+   "ssd": "1TB",
+   "polegadas": 17.3,
+   "tela": "fhd",
+   "usd": 1789.99,
+   "com_imposto": 1960.04,
+   "rs": 11252,
    "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/p/1TS-000X-06760",
-   "vendedor": "marketplace",
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/18462816609",
+   "vendedor": "não lido",
    "direto": false,
-   "visto": "2026-12-07T11:30:00.000Z",
+   "visto": "2026-12-11T21:48:00.000Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1787,
+   "menor_visto": 1789.99,
    "promo": null,
    "etiquetas": [
     "em avaliação",
-    "conferir",
-    "não confirmado"
-   ],
-   "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 67
-  },
-  {
-   "chave": "solo:https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-512-gb-ssd-black/p/1TS-000X-06760",
-   "nome": "Acer · Ryzen AI 7 260 · RTX 5070 · 32 GB",
-   "titulo": "Acer Nitro V Slim 16\" WQXGA IPS 180Hz Gaming Laptop NVIDIA GeForce RTX 5070 AMD Ryzen AI 7 260 (Beats i7-14650HX) 32GB DDR5 RAM 512G SSD RGB Backlit KB Wi-Fi 6E BT 5.3 HDMI RJ-45 Windows 11 Pro Black",
-   "marca": "Acer",
-   "cpu": "Ryzen AI 7 260",
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": null,
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1787,
-   "com_imposto": 1956.76,
-   "rs": 11141,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-512-gb-ssd-black/p/1TS-000X-06760",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-07T11:39:12.079Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1787,
-   "promo": null,
-   "etiquetas": [
-    "em avaliação",
-    "conferir",
-    "não confirmado"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 68
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0GTRCWR6R",
-   "nome": "Thunderobot Storm 17 · RTX 5070 · 32 GB · 1TB",
-   "titulo": "Thunderobot Storm 17.3\" RTX 5070 Ryzen 7-255 32GB DDR5 1TB Gaming Laptop QHD IPS 165Hz 2K Display, HDMI, Type-C, RGB Backlit Keyboard, Long Battery Life, Wi-Fi 6, Windows 11 Home",
-   "marca": "Thunderobot",
-   "cpu": null,
-   "gpu": "5070",
-   "ram": 32,
-   "ssd": "1TB",
-   "polegadas": 17.3,
-   "tela": "alta",
-   "usd": 1799,
-   "com_imposto": 1969.9,
-   "rs": 11215,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0GTRCWR6R",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-01T11:48:29.600Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": true,
-   "outras": [],
-   "menor_visto": 1799,
-   "promo": null,
-   "etiquetas": [
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "junção entre lojas não confirmada",
-    "preço de 6 dias atrás",
-    "mesmo preço em 3 máquinas diferentes desta loja"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
    ],
    "ssd2": "não confirmado",
-   "memoria": "não confirmado",
-   "placa": "não informado",
+   "memoria": null,
+   "placa": null,
    "watts": null,
-   "ruido": "sem medição",
-   "topo": "sem medição",
-   "tela_ficha": "—",
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
    "cinebench": null,
-   "pos": 69
+   "pos": 74
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HLKM1LHL",
@@ -3405,13 +3661,13 @@
    "tela": "alta",
    "usd": 1799.99,
    "com_imposto": 1970.99,
-   "rs": 11222,
+   "rs": 11315,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HLKM1LHL",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": true,
@@ -3437,7 +3693,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 70
+   "pos": 75
   },
   {
    "chave": "sp:asus|strix g18|ryzen 9 9955hx|5070|32gb|1tb|alta",
@@ -3452,7 +3708,7 @@
    "tela": "alta",
    "usd": 1849,
    "com_imposto": 2024.65,
-   "rs": 11527,
+   "rs": 11623,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/13544711185",
@@ -3470,7 +3726,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3480,7 +3737,142 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 71
+   "pos": 76
+  },
+  {
+   "chave": "solo:https://www.newegg.com/p/1TS-000X-06760",
+   "nome": "Acer · Ryzen AI 7 260 · RTX 5070 · 32 GB",
+   "titulo": "Acer Nitro V Slim 16\" WQXGA 180Hz Ryzen AI 7 260 RTX RTX 5070 32GB laptop",
+   "marca": "Acer",
+   "cpu": "Ryzen AI 7 260",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": null,
+   "polegadas": 16,
+   "tela": "alta",
+   "usd": 1859,
+   "com_imposto": 2035.61,
+   "rs": 11686,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/p/1TS-000X-06760",
+   "vendedor": "não lido",
+   "direto": false,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1787,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir",
+    "não confirmado"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 77
+  },
+  {
+   "chave": "solo:https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-512-gb-ssd-black/p/1TS-000X-06760",
+   "nome": "Acer · Ryzen AI 7 260 · RTX 5070 · 32 GB",
+   "titulo": "Acer Nitro V Slim 16\" WQXGA IPS 180Hz Gaming Laptop NVIDIA GeForce RTX 5070 AMD Ryzen AI 7 260 (Beats i7-14650HX) 32GB DDR5 RAM 512G SSD RGB Backlit KB Wi-Fi 6E BT 5.3 HDMI RJ-45 Windows 11 Pro Black",
+   "marca": "Acer",
+   "cpu": "Ryzen AI 7 260",
+   "gpu": "5070",
+   "ram": 32,
+   "ssd": null,
+   "polegadas": 16,
+   "tela": "alta",
+   "usd": 1859,
+   "com_imposto": 2035.61,
+   "rs": 11686,
+   "excecao16": false,
+   "loja": "Newegg",
+   "url": "https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-512-gb-ssd-black/p/1TS-000X-06760",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T21:57:05.454Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1787,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir",
+    "não confirmado"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 78
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/18840154714",
+   "nome": "ASUS Tuf A18 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "ASUS TUF A18 18\" WUXGA Ryzen 7 RTX RTX 5060 32GB 1TB SSD laptop",
+   "marca": "ASUS",
+   "cpu": null,
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 18,
+   "tela": "fhd",
+   "usd": 1859.99,
+   "com_imposto": 2036.69,
+   "rs": 11692,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/18840154714",
+   "vendedor": "não lido",
+   "direto": false,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1859.99,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 79
   },
   {
    "chave": "sp:thunderobot|radiant |i9-13900hx|5070|32gb|1tb|alta",
@@ -3493,18 +3885,18 @@
    "ssd": "1TB",
    "polegadas": 15.6,
    "tela": "alta",
-   "usd": 1849,
-   "com_imposto": 2024.65,
-   "rs": 11527,
+   "usd": 1889,
+   "com_imposto": 2068.45,
+   "rs": 11874,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HJ7ZJ9NJ",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "busca",
    "antes": 2599,
-   "suspeito": true,
+   "suspeito": false,
    "outras": [],
    "menor_visto": 1849,
    "promo": null,
@@ -3514,8 +3906,7 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "vendedor não lido",
-    "mesmo preço em 3 máquinas diferentes desta loja"
+    "vendedor não lido"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3525,7 +3916,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 72
+   "pos": 80
   },
   {
    "chave": "pn:A2HWFG-041US:32gb",
@@ -3540,13 +3931,13 @@
    "tela": "alta",
    "usd": 1899.99,
    "com_imposto": 2080.49,
-   "rs": 11845,
+   "rs": 11943,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://us-store.msi.com/Laptops/Gaming-Series/Stealth-16-AI-A2HWFG-041US",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3569,7 +3960,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 73
+   "pos": 81
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G4HZ21B9",
@@ -3584,13 +3975,13 @@
    "tela": "alta",
    "usd": 1908,
    "com_imposto": 2089.26,
-   "rs": 11895,
+   "rs": 11994,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G4HZ21B9",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3614,7 +4005,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 74
+   "pos": 82
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HLCMZPK1",
@@ -3629,13 +4020,13 @@
    "tela": null,
    "usd": 1948.99,
    "com_imposto": 2134.14,
-   "rs": 12151,
+   "rs": 12251,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HLCMZPK1",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3659,7 +4050,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 75
+   "pos": 83
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G11LCF8B",
@@ -3674,16 +4065,16 @@
    "tela": "alta",
    "usd": 1949,
    "com_imposto": 2134.15,
-   "rs": 12151,
+   "rs": 12252,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G11LCF8B",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
-   "suspeito": true,
+   "suspeito": false,
    "outras": [],
    "menor_visto": 1949,
    "promo": null,
@@ -3694,8 +4085,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "junção entre lojas não confirmada",
-    "mesmo preço em 3 máquinas diferentes desta loja"
+    "junção entre lojas não confirmada"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3705,7 +4095,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 76
+   "pos": 84
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0D5WYXH56",
@@ -3720,13 +4110,13 @@
    "tela": "fhd",
    "usd": 1949.99,
    "com_imposto": 2135.24,
-   "rs": 12157,
+   "rs": 12258,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0D5WYXH56",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3750,7 +4140,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 77
+   "pos": 85
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HLCHJRT8",
@@ -3765,13 +4155,13 @@
    "tela": null,
    "usd": 1968.99,
    "com_imposto": 2156.04,
-   "rs": 12275,
+   "rs": 12377,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HLCHJRT8",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -3795,7 +4185,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 78
+   "pos": 86
   },
   {
    "chave": "solo:https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-2-tb-ssd-black/p/1TS-000X-06768",
@@ -3810,7 +4200,7 @@
    "tela": "alta",
    "usd": 1997,
    "com_imposto": 2186.72,
-   "rs": 12450,
+   "rs": 12553,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/acer-america-16-0-wquxga-non-touch-screen-amd-ryzen-7-260-geforce-rtx-5070-laptop-gpu-32gb-memory-2-tb-ssd-black/p/1TS-000X-06768",
@@ -3831,6 +4221,7 @@
     "preço visto só na busca",
     "vendedor não lido",
     "junção entre lojas não confirmada",
+    "preço de 4 dias atrás",
     "mesmo preço em 3 máquinas diferentes desta loja"
    ],
    "ssd2": "não confirmado",
@@ -3841,7 +4232,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 79
+   "pos": 87
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G11BLRRD",
@@ -3856,13 +4247,13 @@
    "tela": "alta",
    "usd": 1999,
    "com_imposto": 2188.9,
-   "rs": 12462,
+   "rs": 12566,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G11BLRRD",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": true,
@@ -3887,7 +4278,51 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 80
+   "pos": 88
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/19290860064",
+   "nome": "ASUS Tuf Gaming A18 · RTX 5060 · 32 GB · 1TB",
+   "titulo": "ASUS TUF Gaming A18 AI 18\" WUXGA 144Hz Ryzen 7 RTX RTX 5060 32GB 1TB SSD laptop",
+   "marca": "ASUS",
+   "cpu": null,
+   "gpu": "5060",
+   "ram": 32,
+   "ssd": "1TB",
+   "polegadas": 18,
+   "tela": "fhd",
+   "usd": 1999,
+   "com_imposto": 2188.9,
+   "rs": 12566,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/19290860064",
+   "vendedor": "não lido",
+   "direto": false,
+   "visto": "2026-12-11T21:48:00.000Z",
+   "fonte": "claude",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1999,
+   "promo": null,
+   "etiquetas": [
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 89
   },
   {
    "chave": "solo:https://www.bestbuy.com/product/hp-omen-transcend-14-120hz-3k-oled-gaming-laptop-intel-core-ultra-9-2025-32gb-memory-geforce-rtx-5070-1tb-storage-shadow-black/J3YH845T5W/sku/6672943",
@@ -3902,7 +4337,7 @@
    "tela": "alta",
    "usd": 1999.99,
    "com_imposto": 2189.99,
-   "rs": 12468,
+   "rs": 12572,
    "excecao16": false,
    "loja": "Best Buy",
    "url": "https://www.bestbuy.com/product/hp-omen-transcend-14-120hz-3k-oled-gaming-laptop-intel-core-ultra-9-2025-32gb-memory-geforce-rtx-5070-1tb-storage-shadow-black/J3YH845T5W/sku/6672943",
@@ -3921,7 +4356,8 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -3931,12 +4367,12 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 81
+   "pos": 90
   },
   {
    "chave": "sp:asus|strix g18|ultra 9 290hx|5060|32gb|1tb|alta",
    "nome": "ASUS Strix G18 · Ultra 9 290HX · RTX 5060 · 32 GB · 1TB",
-   "titulo": "ASUS ROG Strix G18 18\" 2.5K Core Ultra 9 290HX 32GB 1TB RTX RTX 5060 laptop",
+   "titulo": "ASUS ROG Strix G18 18\" 2.5K Core Ultra 9 290HX 32GB 1TB SSD RTX RTX 5060 laptop",
    "marca": "ASUS",
    "cpu": "Ultra 9 290HX",
    "gpu": "5060",
@@ -3946,13 +4382,13 @@
    "tela": "alta",
    "usd": 1999.99,
    "com_imposto": 2189.99,
-   "rs": 12468,
+   "rs": 12572,
    "excecao16": false,
    "loja": "Costco",
    "url": "https://www.costco.com/p/-/asus-rog-strix-g18-18-25k-gaming-laptop---intel-core-ultra-9-290hx---32gb-ram---1tb-ssd---nvidia-geforce-rtx-5060---windows-11-home/4201002558",
    "vendedor": "Costco",
    "direto": true,
-   "visto": "2026-12-07T11:30:00.000Z",
+   "visto": "2026-12-11T21:48:00.000Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -3974,7 +4410,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 82
+   "pos": 91
   },
   {
    "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
@@ -3989,14 +4425,14 @@
    "tela": null,
    "usd": 1189.99,
    "com_imposto": 1303.04,
-   "rs": 7419,
+   "rs": 7480,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00057",
    "vendedor": "Shinelon Official",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4021,7 +4457,7 @@
     "um": 1833,
     "varios": 15176
    },
-   "pos": 83
+   "pos": 92
   },
   {
    "chave": "solo:https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
@@ -4036,14 +4472,14 @@
    "tela": null,
    "usd": 1189.99,
    "com_imposto": 1303.04,
-   "rs": 7419,
+   "rs": 7480,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/hasee-s8-15-6-nvidia-geforce-rtx-5060-laptop-gpu-intel-core-i7-13620h-fhd-16gb-memory-1tb-ssd/p/2WC-004U-00074",
    "vendedor": "Shinelon Official",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4068,7 +4504,7 @@
     "um": 1833,
     "varios": 15176
    },
-   "pos": 84
+   "pos": 93
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HS48L27B",
@@ -4083,14 +4519,14 @@
    "tela": "fhd",
    "usd": 1399.99,
    "com_imposto": 1532.99,
-   "rs": 8728,
+   "rs": 8800,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HS48L27B",
    "vendedor": "Prime Distributor Global",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4112,7 +4548,7 @@
    "topo": "25 °C / ~40 °C",
    "tela_ficha": "1920×1200 165 Hz, não medida",
    "cinebench": null,
-   "pos": 85
+   "pos": 94
   },
   {
    "chave": "solo:https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m0cto1wwus2",
@@ -4127,13 +4563,13 @@
    "tela": null,
    "usd": 1985.99,
    "com_imposto": 2174.66,
-   "rs": 12381,
+   "rs": 12484,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://www.lenovo.com/us/en/p/laptops/legion-laptops/legion-series/lenovo-legion-5-gen-10-15-inch-amd/83m0cto1wwus2",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -4157,7 +4593,7 @@
    "topo": "sem medição",
    "tela_ficha": "sem PWM (LM)",
    "cinebench": null,
-   "pos": 86
+   "pos": 95
   },
   {
    "chave": "solo:https://www.lenovo.com/us/en/p/laptops/loq-laptops/loq-15-series/lenovo-loq-15irx10/83jecto1wwus1",
@@ -4172,13 +4608,13 @@
    "tela": null,
    "usd": 1930.99,
    "com_imposto": 2114.43,
-   "rs": 12038,
+   "rs": 12138,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://www.lenovo.com/us/en/p/laptops/loq-laptops/loq-15-series/lenovo-loq-15irx10/83jecto1wwus1",
    "vendedor": null,
    "direto": false,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -4204,7 +4640,186 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 87
+   "pos": 96
+  },
+  {
+   "chave": "sp:asus|strix g16|i7-14650hx|5060|16gb|1tb|fhd",
+   "nome": "ASUS Strix G16 · i7-14650HX · RTX 5060 · 16 GB · 1TB",
+   "titulo": "ASUS Strix G16 (2025) Intel Core i7-14650HX NVIDIA RTX 5060 - 8GB 16GB DDR5-5600 1TB PCIe Gen 4 SSD 16\" 1920 x 1200 165Hz gaming laptop",
+   "marca": "ASUS",
+   "cpu": "i7-14650HX",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": "fhd",
+   "usd": 1316,
+   "com_imposto": 1441.02,
+   "rs": 8272,
+   "excecao16": true,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/ASUS-ROG-Strix-G16-2025-Gaming-Laptop-16-FHD-16-10-165Hz-3ms-Display-NVIDIA-GeForce-RTX-5060-Laptop-GPU-Intel-Core-i7-Processor-14650HX-16GB-DDR5-1TB/17188856977",
+   "vendedor": null,
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T21:18:01.857Z",
+   "fonte": "gamingdeals",
+   "antes": 1486.99,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Newegg",
+     "usd": 1569,
+     "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-16gb-memory-1-tb-ssd/p/2WC-000N-0GZ72",
+     "vendedor": null,
+     "visto": "2026-12-11T21:57:05.454Z"
+    },
+    {
+     "loja": "Amazon",
+     "usd": 1668,
+     "url": "https://www.amazon.com/dp/B0FL8P5LMY",
+     "vendedor": null,
+     "visto": "2026-12-11T22:10:54.916Z"
+    }
+   ],
+   "menor_visto": 1316,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço do GamingLaptop.Deals, com data; conferir na loja antes de comprar",
+    "vendedor não lido"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
+   "placa": "máxima, 115 W (ASUS EUA)",
+   "watts": 115,
+   "ruido": "24–30 / 41–54 dB (aprox., G615 5080)",
+   "topo": "25,8 °C / até 39,6 °C (aprox.)",
+   "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 97
+  },
+  {
+   "chave": "pn:E14WFK-036US:16gb",
+   "nome": "MSI Crosshair 16 · i7-14650HX · RTX 5060 · 16 GB · 512GB",
+   "titulo": "MSI Crosshair 16\" QHD 240Hz Gaming Laptop, Intel Core i7-14650HX, NVIDIA GeForce RTX 5060, 16GB RAM, 512GB SSD (2026)",
+   "marca": "MSI",
+   "cpu": "i7-14650HX",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "512GB",
+   "polegadas": 16,
+   "tela": "alta",
+   "usd": 1249,
+   "com_imposto": 1367.65,
+   "rs": 7851,
+   "excecao16": true,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/20587468399",
+   "vendedor": "Walmart.com",
+   "direto": true,
+   "estoque": true,
+   "visto": "2026-12-11T21:52:09.335Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Amazon",
+     "usd": 1529,
+     "url": "https://www.amazon.com/dp/B0HN8V5XTK",
+     "vendedor": "Tech 210 Outlet",
+     "visto": "2026-12-07T11:53:20.394Z",
+     "estoque": true
+    }
+   ],
+   "menor_visto": 1249,
+   "promo": null,
+   "etiquetas": [],
+   "conferir": [],
+   "ssd2": "provável",
+   "memoria": "2 entradas, vem 2×8",
+   "placa": "máxima, 115 W com Dynamic Boost, reforço automático de potência (ficha MSI E14WX, lida em 31/10; página do modelo na Notebookcheck também diz 115 W); a faixa de 45 a 100 W da lista da Notebookcheck não cita esse reforço; sem medição própria",
+   "watts": 115,
+   "ruido": "sem números; análises: ventoinha alta",
+   "topo": "sem medição",
+   "tela_ficha": "2560×1600 240 Hz, não medida",
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 98
+  },
+  {
+   "chave": "sp:msi|crosshair 16|i7-14650hx|5070|16gb|512gb|alta",
+   "nome": "MSI Crosshair 16 · i7-14650HX · RTX 5070 · 16 GB · 512GB",
+   "titulo": "MSI Crosshair 16 (2026) Intel Core i7-14650HX NVIDIA RTX 5070 - 8GB 16GB DDR5 512GB PCIe Gen 4 SSD 16\" 2560 x 1600 240Hz gaming laptop",
+   "marca": "MSI",
+   "cpu": "i7-14650HX",
+   "gpu": "5070",
+   "ram": 16,
+   "ssd": "512GB",
+   "polegadas": 16,
+   "tela": "alta",
+   "usd": 1349,
+   "com_imposto": 1477.15,
+   "rs": 8480,
+   "excecao16": true,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/MSI-Crosshair-16-QHD-240Hz-Gaming-Laptop-Intel-Core-i7-14650HX-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026/20572913780",
+   "vendedor": null,
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T21:18:02.981Z",
+   "fonte": "gamingdeals",
+   "antes": 2199,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Amazon",
+     "usd": 1549.99,
+     "url": "https://www.amazon.com/dp/B0HMC23FD4",
+     "vendedor": null,
+     "visto": "2026-12-11T21:53:56.596Z"
+    },
+    {
+     "loja": "Newegg",
+     "usd": 1729.99,
+     "url": "https://www.newegg.com/msi-crosshair-16-0-geforce-rtx-5070-laptop-gpu-intel-core-i7-14650hx-qhd-16gb-memory-512gb-ssd/p/2WC-000C-0JTV5",
+     "vendedor": null,
+     "visto": "2026-12-11T21:57:05.454Z"
+    }
+   ],
+   "menor_visto": 1349,
+   "promo": {
+    "queda_usd": 50,
+    "queda_pct": 3.6,
+    "menor_ja_visto": true
+   },
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço do GamingLaptop.Deals, com data; conferir na loja antes de comprar",
+    "vendedor não lido"
+   ],
+   "ssd2": "provável",
+   "memoria": "2 entradas, vem 2×8",
+   "placa": "máxima, 115 W com Dynamic Boost, reforço automático de potência (ficha MSI E14WX, lida em 31/10; página do modelo na Notebookcheck também diz 115 W); a faixa de 45 a 100 W da lista da Notebookcheck não cita esse reforço; sem medição própria",
+   "watts": 115,
+   "ruido": "sem números; análises: ventoinha alta",
+   "topo": "sem medição",
+   "tela_ficha": "2560×1600 240 Hz, não medida",
+   "cinebench": {
+    "um": 1963,
+    "varios": 24455
+   },
+   "pos": 99
   },
   {
    "chave": "sp:asus|tuf f16|i7-14650hx|5060|16gb|512gb|fhd",
@@ -4219,14 +4834,14 @@
    "tela": "fhd",
    "usd": 1199,
    "com_imposto": 1312.9,
-   "rs": 7475,
+   "rs": 7537,
    "excecao16": false,
    "loja": "Sam's Club",
    "url": "https://www.samsclub.com/ip/ASUS-TUF-F16-Gaming-Laptop-16-FHD-165Hz-1-Intel-Core-i7-14650HX-NVIDIA-GeForce-RTX-5060-16GB-DDR5-RAM-512GB-SSD-Windows-11-Home/17831471448",
    "vendedor": "Sam's Club",
    "direto": true,
    "estoque": true,
-   "visto": "2026-12-07T11:41:57.839Z",
+   "visto": "2026-12-11T21:59:54.021Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
@@ -4236,21 +4851,21 @@
      "usd": 1489.99,
      "url": "https://www.walmart.com/ip/20817619303",
      "vendedor": "Value Tech",
-     "visto": "2026-12-07T11:34:14.098Z"
+     "visto": "2026-12-11T22:11:10.575Z"
     },
     {
      "loja": "Newegg",
      "usd": 1499.99,
      "url": "https://www.newegg.com/asus-tuf-gaming-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i7-14650hx-fhd-16gb-memory-512gb-ssd/p/2WC-000N-0GYS1",
      "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
+     "visto": "2026-12-11T21:57:05.454Z"
     },
     {
      "loja": "Amazon",
      "usd": 1499.99,
      "url": "https://www.amazon.com/dp/B0HKNCV2N7",
      "vendedor": null,
-     "visto": "2026-12-07T11:53:20.394Z"
+     "visto": "2026-12-11T22:10:54.916Z"
     }
    ],
    "menor_visto": 1199,
@@ -4272,7 +4887,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 88
+   "pos": 100
   },
   {
    "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|512gb|alta",
@@ -4287,14 +4902,14 @@
    "tela": "alta",
    "usd": 1199.99,
    "com_imposto": 1313.99,
-   "rs": 7481,
+   "rs": 7543,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H7BJW482",
    "vendedor": "CyberGamers",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:56:14.336Z",
+   "visto": "2026-12-11T22:13:47.124Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4316,7 +4931,7 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 89
+   "pos": 101
   },
   {
    "chave": "sp:mechrevo|aurora 16x|i7-14650hx|5060|16gb|1tb|alta",
@@ -4331,14 +4946,14 @@
    "tela": "alta",
    "usd": 1349.99,
    "com_imposto": 1478.24,
-   "rs": 8416,
+   "rs": 8486,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H7BBK1LC",
    "vendedor": "CyberGamers",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4358,12 +4973,12 @@
     "um": 1963,
     "varios": 24455
    },
-   "pos": 90
+   "pos": 102
   },
   {
    "chave": "sp:gigabyte|aero x16|ryzen 7 260|5060|16gb|1tb|alta",
    "nome": "Gigabyte Aero X16 · Ryzen 7 260 · RTX 5060 · 16 GB · 1TB",
-   "titulo": "GIGABYTE - AERO X16 - 16\" 2560x1600 WQXGA 165Hz - NVIDIA® GeForce RTX™ 5060 - AMD Ryzen 7 260 - 16GB DDR5 - 1TB SSD - Space Gray",
+   "titulo": "Gigabyte Aero X16 (2026) AMD Ryzen 7 260 NVIDIA RTX 5060 - 8GB 16GB DDR5 1TB PCIe Gen 4 SSD 16\" 2560 x 1600 165Hz gaming laptop",
    "marca": "Gigabyte",
    "cpu": "Ryzen 7 260",
    "gpu": "5060",
@@ -4371,30 +4986,34 @@
    "ssd": "1TB",
    "polegadas": 16,
    "tela": "alta",
-   "usd": 1149.99,
-   "com_imposto": 1259.24,
-   "rs": 7169,
+   "usd": 1099.99,
+   "com_imposto": 1204.49,
+   "rs": 6915,
    "excecao16": false,
    "loja": "Best Buy",
    "url": "https://www.bestbuy.com/product/gigabyte-aero-x16-16-2560x1600-wqxga-165hz-nvidia-geforce-rtx-5060-amd-ryzen-7-260-16gb-ddr5-1tb-ssd-space-gray/J3GWPQC8P3",
    "vendedor": null,
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-06T01:16:26.455Z",
+   "visto": "2026-12-11T21:16:23.239Z",
    "fonte": "gamingdeals",
-   "antes": null,
+   "antes": 1399.99,
    "suspeito": false,
    "outras": [
     {
      "loja": "Newegg",
-     "usd": 1484.99,
+     "usd": 1399.99,
      "url": "https://www.newegg.com/gigabyte-16-0-geforce-rtx-5060-laptop-gpu-wqxga-16gb-ddr5-memory-1tb-ssd/p/2WC-000Z-01GP4",
      "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
+     "visto": "2026-12-11T21:57:05.454Z"
     }
    ],
-   "menor_visto": 1149.99,
-   "promo": null,
+   "menor_visto": 1099.99,
+   "promo": {
+    "queda_usd": 50,
+    "queda_pct": 4.3,
+    "menor_ja_visto": true
+   },
    "etiquetas": [
     "conferir"
    ],
@@ -4413,40 +5032,45 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 91
+   "pos": 103
   },
   {
-   "chave": "pn:1VH93USC94AH:16gb",
+   "chave": "sp:gigabyte|aero x16|ryzen ai 7 350|5060|16gb|1tb|alta",
    "nome": "Gigabyte Aero X16 · Ryzen AI 7 350 · RTX 5060 · 16 GB · 1TB",
-   "titulo": "GIGABYTE AERO X16 16\" Laptop, AMD Ryzen AI 7 350, 16GB RAM, 1TB SSD, GeForce RTX 5060, 165Hz IPS, Space Gray, 1VH93USC94AH",
+   "titulo": "GIGABYTE AERO X16 - AMD Ryzen AI 7 350 GeForce RTX 5060 16\" Laptop",
    "marca": "Gigabyte",
    "cpu": "Ryzen AI 7 350",
    "gpu": "5060",
    "ram": 16,
    "ssd": "1TB",
    "polegadas": 16,
-   "tela": null,
+   "tela": "alta",
    "usd": 1349,
    "com_imposto": 1477.15,
-   "rs": 8410,
+   "rs": 8480,
    "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/17228810720",
-   "vendedor": "Coverzip LLC",
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0FDM8D8HQ",
+   "vendedor": "CoverZip | Same Day Shipping",
    "direto": false,
-   "visto": "2026-12-06T02:22:17.639Z",
-   "fonte": "busca",
+   "estoque": true,
+   "visto": "2026-12-11T22:13:33.050Z",
+   "fonte": "pagina",
    "antes": null,
    "suspeito": false,
-   "outras": [],
-   "menor_visto": 1339.99,
+   "outras": [
+    {
+     "loja": "Newegg",
+     "usd": 1589.99,
+     "url": "https://www.newegg.com/gigabyte-aero-x16-16-geforce-rtx-5060-laptop-gpu-amd-ryzen-ai-7-350-wqxga-16gb-memory-1tb-pcie-gen4-nvme-m-2-ssd-ssd/p/N82E16834233615",
+     "vendedor": null,
+     "visto": "2026-12-11T21:57:05.454Z"
+    }
+   ],
+   "menor_visto": 1289.49,
    "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca"
-   ],
+   "etiquetas": [],
+   "conferir": [],
    "ssd2": "sim",
    "memoria": "2 entradas, até 64 GB, nada soldado (Gigabyte)",
    "placa": "limitada: 85 W medidos na versão RTX 5070 (NBC 1022304); para a 5060, valor não provado por essa fonte (Gigabyte não publica)",
@@ -4458,7 +5082,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 92
+   "pos": 104
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20566065108",
@@ -4471,21 +5095,25 @@
    "ssd": "1TB",
    "polegadas": 15.6,
    "tela": null,
-   "usd": 1349,
-   "com_imposto": 1477.15,
-   "rs": 8410,
+   "usd": 1099,
+   "com_imposto": 1203.4,
+   "rs": 6908,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20566065108",
-   "vendedor": "Best Electronics",
-   "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "vendedor": "Walmart.com",
+   "direto": true,
+   "visto": "2026-12-11T22:11:10.575Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
    "outras": [],
    "menor_visto": 1099,
-   "promo": null,
+   "promo": {
+    "queda_usd": 250,
+    "queda_pct": 18.5,
+    "menor_ja_visto": true
+   },
    "etiquetas": [
     "conferir"
    ],
@@ -4504,53 +5132,7 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 93
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/21074302857",
-   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
-   "titulo": "MSI, Cyborg 15.6\" Gaming Laptop, Intel Core 7 240H, NVIDIA RTX 5060, 16GB RAM, 1TB SSD, Windows 11",
-   "marca": "MSI",
-   "cpu": "Core 7 240H",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 15.6,
-   "tela": null,
-   "usd": 1362.99,
-   "com_imposto": 1492.47,
-   "rs": 8497,
-   "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/21074302857",
-   "vendedor": "Velztorm PC",
-   "direto": false,
-   "visto": "2026-12-07T11:53:37.129Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1304.99,
-   "promo": null,
-   "etiquetas": [
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não",
-   "memoria": "2 entradas, até 96 GB (MSI)",
-   "placa": "limitada: 55 W (B13W, B2RW), 70 W (C2W); RTX 5070 a 60 W (B13W, B2RW, B2HW)",
-   "watts": 55,
-   "ruido": "sem medição",
-   "topo": "sem medição",
-   "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
-   "cinebench": {
-    "um": 1715,
-    "varios": 15225
-   },
-   "pos": 94
+   "pos": 105
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HPJNQBYP",
@@ -4565,14 +5147,14 @@
    "tela": "alta",
    "usd": 1299.99,
    "com_imposto": 1423.49,
-   "rs": 8104,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HPJNQBYP",
    "vendedor": "Prime Distributor Global",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4598,7 +5180,7 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 95
+   "pos": 106
   },
   {
    "chave": "sp:hp|victus 15|ryzen ai 7 350|5060|16gb|1tb|fhd",
@@ -4613,14 +5195,14 @@
    "tela": "fhd",
    "usd": 1316.88,
    "com_imposto": 1441.98,
-   "rs": 8210,
+   "rs": 8278,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FLRWF779",
    "vendedor": "Digital Dreams",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4642,7 +5224,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 96
+   "pos": 107
   },
   {
    "chave": "pn:FA808UM-IS74:16gb",
@@ -4657,7 +5239,7 @@
    "tela": "fhd",
    "usd": 1329.99,
    "com_imposto": 1456.34,
-   "rs": 8292,
+   "rs": 8360,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/17691318655",
@@ -4675,7 +5257,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca"
+    "preço visto só na busca",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -4688,12 +5271,12 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 97
+   "pos": 108
   },
   {
    "chave": "sp:lenovo|loq 15|ryzen 7 250|5060|16gb|512gb|fhd",
    "nome": "Lenovo Loq 15 · Ryzen 7 250 · RTX 5060 · 16 GB · 512GB",
-   "titulo": "Lenovo LOQ 15.3\" WUXGA IPS 165Hz AI-Powered Gaming Notebook AMD Ryzen 7 250 16GB RAM 512GB SSD NVIDIA GeForce RTX 5060 Luna Grey",
+   "titulo": "Lenovo LOQ 15 (2026) AMD Ryzen 7 250 NVIDIA RTX 5060 - 8GB 16GB DDR5-5600 512GB PCIe Gen 4 SSD 15.3\" 1920 x 1200 165Hz gaming laptop",
    "marca": "Lenovo",
    "cpu": "Ryzen 7 250",
    "gpu": "5060",
@@ -4703,32 +5286,24 @@
    "tela": "fhd",
    "usd": 1149.99,
    "com_imposto": 1259.24,
-   "rs": 7169,
+   "rs": 7229,
    "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0GX76D54R",
-   "vendedor": "antonline",
+   "loja": "Best Buy",
+   "url": "https://www.bestbuy.com/product/lenovo-loq-15-3-wuxga-ips-165hz-ai-powered-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-luna-grey/JJGH3RXTSH/sku/12560057",
+   "vendedor": null,
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
-   "fonte": "busca",
-   "antes": null,
+   "visto": "2026-12-11T21:18:36.872Z",
+   "fonte": "gamingdeals",
+   "antes": 1519.99,
    "suspeito": false,
    "outras": [
-    {
-     "loja": "Best Buy",
-     "usd": 1149.99,
-     "url": "https://www.bestbuy.com/product/lenovo-loq-15-3-wuxga-ips-165hz-ai-powered-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-luna-grey/JJGH3RXTSH/sku/12560057",
-     "vendedor": null,
-     "visto": "2026-12-07T11:20:40.808Z",
-     "estoque": true
-    },
     {
      "loja": "Target",
      "usd": 1155.19,
      "url": "https://www.target.com/p/lenovo-loq-15-3-wuxga-ips-165hz-ai-powered-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-luna-grey/-/A-1011009371",
      "vendedor": null,
-     "visto": "2026-12-07T11:43:37.624Z",
+     "visto": "2026-12-11T22:01:32.067Z",
      "estoque": null
     },
     {
@@ -4736,7 +5311,15 @@
      "usd": 1199.99,
      "url": "https://www.walmart.com/ip/5335805068",
      "vendedor": "antonline.com",
-     "visto": "2026-12-07T11:34:14.098Z"
+     "visto": "2026-12-11T21:52:09.335Z"
+    },
+    {
+     "loja": "Amazon",
+     "usd": 1199.99,
+     "url": "https://www.amazon.com/dp/B0GX76D54R",
+     "vendedor": "antonline",
+     "visto": "2026-12-11T22:10:54.916Z",
+     "estoque": true
     }
    ],
    "menor_visto": 1149.98,
@@ -4745,7 +5328,8 @@
     "conferir"
    ],
    "conferir": [
-    "preço visto só na busca"
+    "preço do GamingLaptop.Deals, com data; conferir na loja antes de comprar",
+    "vendedor não lido"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -4758,7 +5342,7 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 98
+   "pos": 109
   },
   {
    "chave": "sp:lenovo|legion 5|ryzen 7 250|5060|16gb|512gb|alta",
@@ -4771,16 +5355,16 @@
    "ssd": "512GB",
    "polegadas": 15.3,
    "tela": "alta",
-   "usd": 1299.99,
-   "com_imposto": 1423.49,
-   "rs": 8104,
+   "usd": 1299.98,
+   "com_imposto": 1423.48,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20267864161",
    "vendedor": "antonline.com",
    "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
-   "fonte": "claude",
+   "visto": "2026-12-11T21:52:09.335Z",
+   "fonte": "busca",
    "antes": null,
    "suspeito": false,
    "outras": [
@@ -4789,7 +5373,7 @@
      "usd": 1299.99,
      "url": "https://www.bestbuy.com/product/lenovo-legion-5a-15-3-oled-wqxga-165hz-copilot-pc-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-5060-eclipse-black/JJGH345SLW/sku/12699015",
      "vendedor": null,
-     "visto": "2026-12-06T01:19:02.188Z",
+     "visto": "2026-12-11T21:18:03.650Z",
      "estoque": true
     },
     {
@@ -4805,7 +5389,7 @@
      "usd": 1403.99,
      "url": "https://www.target.com/p/lenovo-legion-5a-15-3-oled-wqxga-165hz-copilot-pc-gaming-notebook-amd-ryzen-7-250-16gb-ram-512gb-ssd-nvidia-geforce-rtx-5060-eclipse-black/-/A-1011707316",
      "vendedor": null,
-     "visto": "2026-12-07T11:43:37.624Z",
+     "visto": "2026-12-11T22:01:32.067Z",
      "estoque": false
     },
     {
@@ -4817,12 +5401,16 @@
     }
    ],
    "menor_visto": 1249.99,
-   "promo": null,
+   "promo": {
+    "queda_usd": 0.01,
+    "queda_pct": 0,
+    "menor_ja_visto": false
+   },
    "etiquetas": [
     "conferir"
    ],
    "conferir": [
-    "preço lido pelo Claude no Chrome, com data; o script não abre esta loja"
+    "preço visto só na busca"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, até 64 GB",
@@ -4835,7 +5423,54 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 99
+   "pos": 110
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/17188856977",
+   "nome": "ASUS Strix G16 · RTX 5060 · 16 GB · 1TB",
+   "titulo": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16 FHD+ 16:10 165Hz/3ms Display, NVIDIA GeForce RTX 5060 Laptop GPU, Intel Core i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home",
+   "marca": "ASUS",
+   "cpu": null,
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "1TB",
+   "polegadas": null,
+   "tela": "fhd",
+   "usd": 1316,
+   "com_imposto": 1441.02,
+   "rs": 8272,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/17188856977",
+   "vendedor": "Velztorm PC",
+   "direto": false,
+   "visto": "2026-12-11T22:11:10.575Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1316,
+   "promo": {
+    "queda_usd": 139.27,
+    "queda_pct": 9.6,
+    "menor_ja_visto": true
+   },
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "junção entre lojas não confirmada"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
+   "placa": "máxima, 115 W (ASUS EUA)",
+   "watts": 115,
+   "ruido": "24–30 / 41–54 dB (aprox., G615 5080)",
+   "topo": "25,8 °C / até 39,6 °C (aprox.)",
+   "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
+   "cinebench": null,
+   "pos": 111
   },
   {
    "chave": "sp:lenovo|loq 15|i7-13650hx|5060|16gb|512gb|fhd",
@@ -4850,14 +5485,14 @@
    "tela": "fhd",
    "usd": 1299.99,
    "com_imposto": 1423.49,
-   "rs": 8104,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HPFMB9DF",
    "vendedor": "Prime Distributor Global",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -4867,7 +5502,7 @@
      "usd": 1299.99,
      "url": "https://www.walmart.com/ip/21502705504",
      "vendedor": "HyperTech",
-     "visto": "2026-12-07T11:34:14.098Z"
+     "visto": "2026-12-11T22:11:10.575Z"
     },
     {
      "loja": "Newegg",
@@ -4889,7 +5524,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 100
+   "pos": 112
   },
   {
    "chave": "sp:msi|crosshair 16|ryzen 7 8840hx|5060|16gb|1tb|alta",
@@ -4904,13 +5539,13 @@
    "tela": "alta",
    "usd": 1199,
    "com_imposto": 1312.9,
-   "rs": 7475,
+   "rs": 7537,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20881124433",
    "vendedor": "Walmart.com",
    "direto": true,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:52:09.335Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -4920,7 +5555,7 @@
      "usd": 1558.99,
      "url": "https://www.newegg.com/msi-16-0-geforce-rtx-5060-laptop-gpu-qhd-16gb-ddr5-memory-1tb-nvme-ssd/p/2WC-000C-0JV22",
      "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
+     "visto": "2026-12-11T21:57:05.454Z"
     }
    ],
    "menor_visto": 1199,
@@ -4939,28 +5574,118 @@
    "topo": "sem medição",
    "tela_ficha": "2560×1600 240 Hz, não medida",
    "cinebench": null,
-   "pos": 101
+   "pos": 113
+  },
+  {
+   "chave": "sp:acer|nitro v 16|ultra 7 355|5060|16gb|1tb|fhd",
+   "nome": "Acer Nitro V 16 · Ultra 7 355 · RTX 5060 · 16 GB · 1TB",
+   "titulo": "Acer Nitro V 16 AI Gaming Laptop 16\" WUXGA 180Hz Core Ultra 7 355 RTX 5060 16GB 1TB SSD Win11 Sponsored",
+   "marca": "Acer",
+   "cpu": "Ultra 7 355",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "1TB",
+   "polegadas": 16,
+   "tela": "fhd",
+   "usd": 1099.99,
+   "com_imposto": 1204.49,
+   "rs": 6915,
+   "excecao16": false,
+   "loja": "Target",
+   "url": "https://www.target.com/p/acer-nitro-v-16-ai-gaming-laptop-16-wuxga-180hz-core-ultra-7-355-rtx-5060-16gb-1tb-ssd-win11/-/A-1013642761",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T22:01:32.067Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1099.99,
+   "promo": null,
+   "etiquetas": [
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 pentes, até 64 GB",
+   "placa": "limitada, até 95 W",
+   "watts": 95,
+   "ruido": "\"em geral silencioso\" parado",
+   "topo": "<30 °C / até ~45 °C",
+   "tela_ficha": "~370 nits, ~60% sRGB, sem PWM",
+   "cinebench": null,
+   "pos": 114
+  },
+  {
+   "chave": "pn:ANV16-61-R2QY:16gb",
+   "nome": "Acer Nitro V 16 · Ryzen AI 5 340 · RTX 5060 · 16 GB · 512GB",
+   "titulo": "Acer Nitro V 16 AI Copilot+ PC Gaming Laptop | AMD Ryzen AI 5 340 Processor | NVIDIA GeForce RTX 5060 Laptop GPU | 16\" WUXGA IPS 180Hz Display | 16GB DDR5 | 512GB Gen 4 SSD | Wi-Fi 6E | ANV16-61-R2QY",
+   "marca": "Acer",
+   "cpu": "Ryzen AI 5 340",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "512GB",
+   "polegadas": 16,
+   "tela": "fhd",
+   "usd": 1247,
+   "com_imposto": 1365.46,
+   "rs": 7839,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0FTGC4JT4",
+   "vendedor": "MadBargainz LLC",
+   "direto": false,
+   "estoque": true,
+   "visto": "2026-12-11T21:53:56.596Z",
+   "fonte": "pagina",
+   "antes": null,
+   "suspeito": false,
+   "outras": [
+    {
+     "loja": "Newegg",
+     "usd": 1556.99,
+     "url": "https://www.newegg.com/acer-america-16-0-wuxga-geforce-rtx-5060-laptop-gpu-16gb-ddr5-memory-512gb-ssd-black/p/1TS-000X-066J9",
+     "vendedor": null,
+     "visto": "2026-12-06T02:27:17.573Z"
+    }
+   ],
+   "menor_visto": 1247,
+   "promo": null,
+   "etiquetas": [],
+   "conferir": [],
+   "ssd2": "sim",
+   "memoria": "2 pentes, até 64 GB",
+   "placa": "limitada, até 95 W",
+   "watts": 95,
+   "ruido": "\"em geral silencioso\" parado",
+   "topo": "<30 °C / até ~45 °C",
+   "tela_ficha": "~370 nits, ~60% sRGB, sem PWM",
+   "cinebench": null,
+   "pos": 115
   },
   {
    "chave": "solo:https://www.walmart.com/ip/18804722370",
    "nome": "Acer Nitro V 16 · RTX 5060 · 16 GB · 512GB",
-   "titulo": "Acer Nitro V 16 WUXGA IPS 165Hz Gaming Laptop, Intel Core 5 Processor 210H, NVIDIA GeForce RTX 5060 Laptop GPU (572 AI TOPS) with 6GB GDDR7 VRAM, 16GB RAM, 512GB PCIe Gen 4 SSD, Obsidian Black",
+   "titulo": "Acer Nitro V 16” WUXGA IPS 165Hz Gaming Laptop, Intel Core 5 Processor 210H, NVIDIA GeForce RTX 5060 Laptop GPU (572 AI TOPS) with 6GB GDDR7 VRAM, 16GB RAM, 512GB PCIe Gen 4 SSD, Obsidian Black",
    "marca": "Acer",
    "cpu": null,
    "gpu": "5060",
    "ram": 16,
    "ssd": "512GB",
-   "polegadas": null,
+   "polegadas": 16,
    "tela": "fhd",
    "usd": 1249,
    "com_imposto": 1367.65,
-   "rs": 7787,
+   "rs": 7851,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/18804722370",
    "vendedor": "Walmart.com",
    "direto": true,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:52:09.335Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -4982,7 +5707,7 @@
    "topo": "<30 °C / até ~45 °C",
    "tela_ficha": "~370 nits, ~60% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 102
+   "pos": 116
   },
   {
    "chave": "solo:https://www.walmart.com/ip/17784001157",
@@ -4997,7 +5722,7 @@
    "tela": "fhd",
    "usd": 1286,
    "com_imposto": 1408.17,
-   "rs": 8017,
+   "rs": 8084,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/17784001157",
@@ -5015,7 +5740,8 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, até 64 GB",
@@ -5025,12 +5751,12 @@
    "topo": "<30 °C / até ~45 °C",
    "tela_ficha": "~370 nits, ~60% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 103
+   "pos": 117
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G6KCV7ZX",
    "nome": "Acer Nitro V 16s · RTX 5060 · 16 GB",
-   "titulo": "Acer Nitro V 16S 16” WUXGA IPS 180Hz Gaming Laptop|Intel Core 7 Processor 240H|NVIDIA GeForce RTX 5060|RGB Backlit|Black| 16GB RAM DDR5 | 1024GB SSD | Windows 11 Home | Bundle with USB 3.0 Hub",
+   "titulo": "acer Nitro V 16S 16” WUXGA IPS 180Hz Gaming Laptop|Intel Core 7 Processor 240H|NVIDIA GeForce RTX 5060|RGB Backlit|Black| 16GB RAM DDR5 | 1024GB SSD | Windows 11 Home | Bundle with USB 3.0 Hub",
    "marca": "Acer",
    "cpu": null,
    "gpu": "5060",
@@ -5040,14 +5766,14 @@
    "tela": "fhd",
    "usd": 1300,
    "com_imposto": 1423.5,
-   "rs": 8105,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G6KCV7ZX",
    "vendedor": "Bright Spot",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5068,7 +5794,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1200 180 Hz, brilho não informado",
    "cinebench": null,
-   "pos": 104
+   "pos": 118
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0G4V6ZFP2",
@@ -5083,14 +5809,14 @@
    "tela": "fhd",
    "usd": 1300,
    "com_imposto": 1423.5,
-   "rs": 8105,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0G4V6ZFP2",
    "vendedor": "Bright Spot",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-06T02:24:06.136Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5111,7 +5837,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1200 180 Hz, brilho não informado",
    "cinebench": null,
-   "pos": 105
+   "pos": 119
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0GMZPV4YJ",
@@ -5126,7 +5852,7 @@
    "tela": "fhd",
    "usd": 1329.99,
    "com_imposto": 1456.34,
-   "rs": 8292,
+   "rs": 8360,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0GMZPV4YJ",
@@ -5144,7 +5870,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -5154,7 +5881,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 106
+   "pos": 120
   },
   {
    "chave": "solo:https://www.walmart.com/ip/18103172799",
@@ -5169,7 +5896,7 @@
    "tela": null,
    "usd": 1339.49,
    "com_imposto": 1466.74,
-   "rs": 8351,
+   "rs": 8420,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/18103172799",
@@ -5187,7 +5914,8 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -5197,7 +5925,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 107
+   "pos": 121
   },
   {
    "chave": "pn:B2HWFKG-006US:16gb",
@@ -5212,14 +5940,14 @@
    "tela": "fhd",
    "usd": 1349.99,
    "com_imposto": 1478.24,
-   "rs": 8416,
+   "rs": 8486,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://us-store.msi.com/Laptops/Gaming-Series/Cyborg-A15-AI-B2HWFKG-006US",
    "vendedor": null,
    "direto": false,
    "estoque": null,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5240,7 +5968,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 108
+   "pos": 122
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20106954575",
@@ -5255,14 +5983,14 @@
    "tela": null,
    "usd": 1199,
    "com_imposto": 1312.9,
-   "rs": 7475,
+   "rs": 7537,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20106954575",
    "vendedor": "Walmart.com",
    "direto": true,
    "estoque": true,
-   "visto": "2026-12-07T11:34:14.098Z",
+   "visto": "2026-12-11T21:52:09.335Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -5284,7 +6012,7 @@
    "topo": "sem medição nestes modelos",
    "tela_ficha": "1920×1200 165 Hz (Walmart); brilho e cobertura de cor do painel não confirmados (ver nota)",
    "cinebench": null,
-   "pos": 109
+   "pos": 123
   },
   {
    "chave": "sp:hp|hyperx omen 15|ryzen 7 8745hx|5060|16gb|1tb|fhd",
@@ -5299,14 +6027,14 @@
    "tela": "fhd",
    "usd": 1199,
    "com_imposto": 1312.9,
-   "rs": 7475,
+   "rs": 7537,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/HyperX-OMEN-15-inch-Gaming-Laptop-PC-15-gb0070wm/20106954575",
    "vendedor": null,
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:17:01.640Z",
+   "visto": "2026-12-11T21:18:02.324Z",
    "fonte": "gamingdeals",
    "antes": 1899,
    "suspeito": false,
@@ -5317,13 +6045,6 @@
      "url": "https://www.newegg.com/hp-15-3-fhd-non-touch-screen-amd-ryzen-7-8745hx-geforce-rtx-5060-laptop-gpu-16gb-memory-1-tb-ssd-black/p/1TS-000D-1UE52",
      "vendedor": null,
      "visto": "2026-12-06T02:27:17.573Z"
-    },
-    {
-     "loja": "Amazon",
-     "usd": 1496.88,
-     "url": "https://www.amazon.com/dp/B0HM78D4P1",
-     "vendedor": null,
-     "visto": "2026-12-01T11:48:29.600Z"
     }
    ],
    "menor_visto": 1199,
@@ -5343,7 +6064,7 @@
    "topo": "sem medição nestes modelos",
    "tela_ficha": "1920×1200 165 Hz (Walmart); brilho e cobertura de cor do painel não confirmados (ver nota)",
    "cinebench": null,
-   "pos": 110
+   "pos": 124
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20054074481",
@@ -5358,13 +6079,13 @@
    "tela": null,
    "usd": 1249,
    "com_imposto": 1367.65,
-   "rs": 7787,
+   "rs": 7851,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20054074481",
    "vendedor": "Walmart.com",
    "direto": true,
-   "visto": "2026-12-07T11:53:37.129Z",
+   "visto": "2026-12-11T22:11:10.575Z",
    "fonte": "claude",
    "antes": null,
    "suspeito": false,
@@ -5386,7 +6107,7 @@
    "topo": "sem medição nestes modelos",
    "tela_ficha": "1920×1200 165 Hz (Walmart); brilho e cobertura de cor do painel não confirmados (ver nota)",
    "cinebench": null,
-   "pos": 111
+   "pos": 125
   },
   {
    "chave": "solo:https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
@@ -5401,14 +6122,14 @@
    "tela": null,
    "usd": 1209.99,
    "com_imposto": 1324.94,
-   "rs": 7543,
+   "rs": 7606,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5080-laptop-gpu-qhd-32gb-memory-2-tb-ssd/p/2WC-004U-00072",
    "vendedor": "Shinelon Official",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5431,7 +6152,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 112
+   "pos": 126
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20785416889",
@@ -5446,7 +6167,7 @@
    "tela": null,
    "usd": 1214,
    "com_imposto": 1329.33,
-   "rs": 7568,
+   "rs": 7631,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20785416889",
@@ -5466,7 +6187,8 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -5476,7 +6198,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 113
+   "pos": 127
   },
   {
    "chave": "solo:https://www.newegg.com/msi-cyborg-17-3-geforce-rtx-5060-laptop-gpu-intel-core-5-210h-fhd-16gb-ddr5-memory-512gb-ssd/p/2WC-000C-0JPK1",
@@ -5491,14 +6213,14 @@
    "tela": "fhd",
    "usd": 1249.99,
    "com_imposto": 1368.74,
-   "rs": 7793,
+   "rs": 7858,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/msi-cyborg-17-3-geforce-rtx-5060-laptop-gpu-intel-core-5-210h-fhd-16gb-ddr5-memory-512gb-ssd/p/2WC-000C-0JPK1",
    "vendedor": "MLR Wholesale",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5521,7 +6243,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 114
+   "pos": 128
   },
   {
    "chave": "pn:ANV16-72-70F4:16gb",
@@ -5536,14 +6258,14 @@
    "tela": "fhd",
    "usd": 1279.99,
    "com_imposto": 1401.59,
-   "rs": 7980,
+   "rs": 8046,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FS8BZDQ9",
    "vendedor": "GS Electronics",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5563,7 +6285,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 115
+   "pos": 129
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0GT6WK6PM",
@@ -5578,7 +6300,7 @@
    "tela": "fhd",
    "usd": 1299.99,
    "com_imposto": 1423.49,
-   "rs": 8104,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0GT6WK6PM",
@@ -5598,7 +6320,8 @@
     "não confirmado"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -5608,7 +6331,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 116
+   "pos": 130
   },
   {
    "chave": "solo:https://www.amazon.com/dp/B0HMGYKX26",
@@ -5623,14 +6346,14 @@
    "tela": "fhd",
    "usd": 1349.99,
    "com_imposto": 1478.24,
-   "rs": 8416,
+   "rs": 8486,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HMGYKX26",
    "vendedor": "Prime Distributor Global",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5653,7 +6376,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 117
+   "pos": 131
   },
   {
    "chave": "pn:ANV17-41-R8ML:16gb",
@@ -5668,14 +6391,14 @@
    "tela": "fhd",
    "usd": 1299.99,
    "com_imposto": 1423.49,
-   "rs": 8104,
+   "rs": 8172,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FRNHHLZ5",
    "vendedor": "Acer_Authorized",
    "direto": false,
    "estoque": false,
-   "visto": "2026-12-07T11:36:01.252Z",
+   "visto": "2026-12-11T21:53:56.596Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5695,126 +6418,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 118
-  },
-  {
-   "chave": "sp:hp|hyperx omen 16|ryzen 9 8940hx|5060|16gb|512gb|alta",
-   "nome": "HP Hyperx Omen 16 · Ryzen 9 8940HX · RTX 5060 · 16 GB · 512GB",
-   "titulo": "HP HyperX OMEN 16 Gaming Laptop 2026, 16\" 2.5K WQXGA OLED Display 165Hz, Ryzen 9 8940HX, NVIDIA GeForce RTX 5060, 16GB DDR5 512GB SSD, Wi-Fi 7, 4-Zone RGB, Tempest Cooling, Win 11 Home",
-   "marca": "HP",
-   "cpu": "Ryzen 9 8940HX",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "512GB",
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1440,
-   "com_imposto": 1576.8,
-   "rs": 8977,
-   "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/21526964284",
-   "vendedor": "HyperTech",
-   "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Amazon",
-     "usd": 1599.99,
-     "url": "https://www.amazon.com/dp/B0HPJN8QPN",
-     "vendedor": null,
-     "visto": "2026-12-07T11:53:20.394Z"
-    }
-   ],
-   "menor_visto": 1440,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "em avaliação",
-    "conferir",
-    "não confirmado"
-   ],
-   "conferir": [
-    "preço visto só na busca"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1917,
-    "varios": 32521
-   },
-   "pos": 119
-  },
-  {
-   "chave": "sp:msi|crosshair 16|i7-14650hx|5070|16gb|512gb|alta",
-   "nome": "MSI Crosshair 16 · i7-14650HX · RTX 5070 · 16 GB · 512GB",
-   "titulo": "MSI Crosshair 16 (2026) Intel Core i7-14650HX NVIDIA RTX 5070 - 8GB 16GB DDR5 512GB PCIe Gen 4 SSD 16\" 2560 x 1600 240Hz gaming laptop",
-   "marca": "MSI",
-   "cpu": "i7-14650HX",
-   "gpu": "5070",
-   "ram": 16,
-   "ssd": "512GB",
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1399,
-   "com_imposto": 1531.9,
-   "rs": 8722,
-   "excecao16": true,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/MSI-Crosshair-16-QHD-240Hz-Gaming-Laptop-Intel-Core-i7-14650HX-NVIDIA-GeForce-RTX-5070-16GB-RAM-512GB-SSD-2026/20572913780",
-   "vendedor": null,
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-07T11:17:35.920Z",
-   "fonte": "gamingdeals",
-   "antes": 2199,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Amazon",
-     "usd": 1549.99,
-     "url": "https://www.amazon.com/dp/B0HMC23FD4",
-     "vendedor": null,
-     "visto": "2026-12-07T11:36:01.252Z"
-    },
-    {
-     "loja": "Newegg",
-     "usd": 1729.99,
-     "url": "https://www.newegg.com/msi-crosshair-16-0-geforce-rtx-5070-laptop-gpu-intel-core-i7-14650hx-qhd-16gb-memory-512gb-ssd/p/2WC-000C-0JTV5",
-     "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
-    }
-   ],
-   "menor_visto": 1399,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "conferir"
-   ],
-   "conferir": [
-    "preço do GamingLaptop.Deals, com data; conferir na loja antes de comprar",
-    "vendedor não lido"
-   ],
-   "ssd2": "provável",
-   "memoria": "2 entradas, vem 2×8",
-   "placa": "máxima, 115 W com Dynamic Boost, reforço automático de potência (ficha MSI E14WX, lida em 31/10; página do modelo na Notebookcheck também diz 115 W); a faixa de 45 a 100 W da lista da Notebookcheck não cita esse reforço; sem medição própria",
-   "watts": 115,
-   "ruido": "sem números; análises: ventoinha alta",
-   "topo": "sem medição",
-   "tela_ficha": "2560×1600 240 Hz, não medida",
-   "cinebench": {
-    "um": 1963,
-    "varios": 24455
-   },
-   "pos": 120
+   "pos": 132
   },
   {
    "chave": "sp:acer|nitro 16s ai|ryzen ai 7 350|5060|16gb|1tb|fhd",
@@ -5827,16 +6431,16 @@
    "ssd": "1TB",
    "polegadas": 16,
    "tela": "fhd",
-   "usd": 1395.14,
-   "com_imposto": 1527.68,
-   "rs": 8698,
+   "usd": 1417.99,
+   "com_imposto": 1552.7,
+   "rs": 8914,
    "excecao16": true,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0FS861DH8",
-   "vendedor": "RichMondHS [SN Recorded]",
+   "vendedor": "Emma's Market",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:56:22.222Z",
+   "visto": "2026-12-11T22:13:54.097Z",
    "fonte": "pagina",
    "antes": 1499.99,
    "suspeito": false,
@@ -5846,7 +6450,7 @@
      "usd": 1598.99,
      "url": "https://www.newegg.com/acer-america-16-0-wuxga-geforce-rtx-5060-laptop-gpu-16gb-ddr5-memory-1tb-ssd-black/p/1TS-000X-066K0",
      "vendedor": "DemProductSales",
-     "visto": "2026-12-07T12:00:52.482Z",
+     "visto": "2026-12-11T22:17:07.056Z",
      "estoque": true
     }
    ],
@@ -5867,7 +6471,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 121
+   "pos": 133
   },
   {
    "chave": "sp:acer|nitro v 16|ryzen ai 7 350|5060|16gb|1tb|fhd",
@@ -5882,14 +6486,14 @@
    "tela": "fhd",
    "usd": 1399.99,
    "com_imposto": 1532.99,
-   "rs": 8728,
+   "rs": 8800,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0H4G559VC",
    "vendedor": "HotDeal Express",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -5911,7 +6515,7 @@
     "um": 1958,
     "varios": 16014
    },
-   "pos": 122
+   "pos": 134
   },
   {
    "chave": "sp:acer|nitro v 16|core 7 240h|5060|16gb|512gb|fhd",
@@ -5926,7 +6530,7 @@
    "tela": "fhd",
    "usd": 1379.99,
    "com_imposto": 1511.09,
-   "rs": 8603,
+   "rs": 8675,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/acer-america-16-0-led-no-16gb-memory-512-gb-ssd-black/p/1TS-000X-069G1",
@@ -5945,22 +6549,17 @@
      "vendedor": "Pro-Electroinc",
      "visto": "2026-12-07T11:36:01.252Z",
      "estoque": true
-    },
-    {
-     "loja": "Best Buy",
-     "usd": 1504.99,
-     "url": "https://www.bestbuy.com/product/acer-nitro-v-16-wuxga-165hz-gaming-laptop-intel-core-7-240h-2024-nvidia-geforce-rtx-5060-16gb-memory-512gb-storage-obsidian-black/JJ8V8QFPT8",
-     "vendedor": "Best Buy",
-     "visto": "2026-12-01T02:19:00.000Z",
-     "estoque": true
     }
    ],
-   "menor_visto": 1049.99,
+   "menor_visto": 1379.99,
    "promo": null,
    "etiquetas": [
-    "acima do teto"
+    "acima do teto",
+    "conferir"
    ],
-   "conferir": [],
+   "conferir": [
+    "preço de 5 dias atrás"
+   ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
    "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
@@ -5972,7 +6571,102 @@
     "um": 1715,
     "varios": 15225
    },
-   "pos": 123
+   "pos": 135
+  },
+  {
+   "chave": "sp:acer|nitro v16|core 7 240h|5060|16gb|512gb|fhd",
+   "nome": "Acer Nitro V16 · Core 7 240H · RTX 5060 · 16 GB · 512GB",
+   "titulo": "Acer Nitro V16 Gaming Laptop, Intel Core 7 240H, RTX 5060 Laptop GPU, 16’’ WUXGA 165Hz Display, Customized 16GB-64GB DDR5 RAM 512GB -2TB Gen4 SSD, RGB Backlit, WiFi 6, Thunderbolt 4, HDMI, Ethernet",
+   "marca": "Acer",
+   "cpu": "Core 7 240H",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "512GB",
+   "polegadas": null,
+   "tela": "fhd",
+   "usd": 1399.99,
+   "com_imposto": 1532.99,
+   "rs": 8800,
+   "excecao16": false,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0HTC2QZR7",
+   "vendedor": null,
+   "direto": false,
+   "visto": "2026-12-11T21:53:56.596Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1399.99,
+   "promo": null,
+   "etiquetas": [
+    "acima do teto",
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "vendedor não lido"
+   ],
+   "ssd2": "sim",
+   "memoria": "2 pentes, máx. oficial 32 GB",
+   "placa": "limitada, 85 W (ficha do modelo; tabela da família diz 95 W)",
+   "watts": 85,
+   "ruido": "sem números; LM: processador ~100 °C (versão i9)",
+   "topo": "sem medição",
+   "tela_ficha": "1920×1200 180 Hz, brilho não medido; versão 2,5K 425 nits, 93% sRGB, sem PWM",
+   "cinebench": {
+    "um": 1715,
+    "varios": 15225
+   },
+   "pos": 136
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/21074302857",
+   "nome": "MSI Cyborg 15 · Core 7 240H · RTX 5060 · 16 GB · 1TB",
+   "titulo": "MSI, Cyborg 15.6\" Gaming Laptop, Intel Core 7 240H, NVIDIA RTX 5060, 16GB RAM, 1TB SSD, Windows 11",
+   "marca": "MSI",
+   "cpu": "Core 7 240H",
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "1TB",
+   "polegadas": 15.6,
+   "tela": null,
+   "usd": 1362.99,
+   "com_imposto": 1492.47,
+   "rs": 8568,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/21074302857",
+   "vendedor": "Velztorm PC",
+   "direto": false,
+   "visto": "2026-12-07T11:53:37.129Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1304.99,
+   "promo": null,
+   "etiquetas": [
+    "acima do teto",
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
+   ],
+   "ssd2": "não",
+   "memoria": "2 entradas, até 96 GB (MSI)",
+   "placa": "limitada: 55 W (B13W, B2RW), 70 W (C2W); RTX 5070 a 60 W (B13W, B2RW, B2HW)",
+   "watts": 55,
+   "ruido": "sem medição",
+   "topo": "sem medição",
+   "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
+   "cinebench": {
+    "um": 1715,
+    "varios": 15225
+   },
+   "pos": 137
   },
   {
    "chave": "sp:dell|alienware 15.3\"|ryzen 7 260|5060|16gb|1tb|fhd",
@@ -5987,7 +6681,7 @@
    "tela": "fhd",
    "usd": 1383.99,
    "com_imposto": 1515.47,
-   "rs": 8628,
+   "rs": 8700,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/dell-15-3-geforce-rtx-5060-laptop-gpu-wuxga-16gb-ddr5-memory-1tb-nvme-ssd/p/2WC-0009-038B4",
@@ -6003,57 +6697,11 @@
    "promo": null,
    "etiquetas": [
     "acima do teto",
-    "em avaliação"
-   ],
-   "conferir": [],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1770,
-    "varios": 17211
-   },
-   "pos": 124
-  },
-  {
-   "chave": "solo:https://www.amazon.com/dp/B0HKVZ7WBZ",
-   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 16 GB · 512GB",
-   "titulo": "GIGABYTE A18 Gaming Laptop, AMD Ryzen 7 260, RTX 5070, WQXGA 165HZ Display 150W TGP, WINDFORCE Cooling, RGB Backlit KB, Customized 16GB-64GB DDR5 RAM 512GB-2TB SSD, Facial Recognition, WiFi 6E, RJ-45",
-   "marca": "Gigabyte",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5070",
-   "ram": 16,
-   "ssd": "512GB",
-   "polegadas": null,
-   "tela": "alta",
-   "usd": 1399.99,
-   "com_imposto": 1532.99,
-   "rs": 8728,
-   "excecao16": true,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HKVZ7WBZ",
-   "vendedor": "Prime Distributor Global",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-07T11:36:01.252Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1399.99,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
     "em avaliação",
-    "conferir",
-    "não confirmado"
+    "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -6066,56 +6714,7 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 125
-  },
-  {
-   "chave": "pn:FA608UMI-NB73:16gb",
-   "nome": "ASUS · Ryzen 7 260 · RTX 5060 · 16 GB · 512GB",
-   "titulo": "ASUS TUF Gaming - 16.0\" WUXGA 144 Hz - AMD Ryzen 7 260 - GeForce RTX 5060 Laptop GPU - 16GB Memory DDR5 5600-512GB PCIe SSD - Windows 11 Home (FA608UMI-NB73)",
-   "marca": "ASUS",
-   "cpu": "Ryzen 7 260",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "512GB",
-   "polegadas": 16,
-   "tela": "fhd",
-   "usd": 1399.99,
-   "com_imposto": 1532.99,
-   "rs": 8728,
-   "excecao16": false,
-   "loja": "Amazon",
-   "url": "https://www.amazon.com/dp/B0HLN3SJP4",
-   "vendedor": "Newegg Business",
-   "direto": false,
-   "estoque": true,
-   "visto": "2026-12-01T11:58:49.277Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1399.99,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "em avaliação",
-    "conferir",
-    "não confirmado"
-   ],
-   "conferir": [
-    "preço de 6 dias atrás"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1770,
-    "varios": 17211
-   },
-   "pos": 126
+   "pos": 138
   },
   {
    "chave": "sp:dell|alienware 15|ryzen 7 260|5060|16gb|512gb|fhd",
@@ -6128,22 +6727,26 @@
    "ssd": "512GB",
    "polegadas": 15.3,
    "tela": "fhd",
-   "usd": 1419,
-   "com_imposto": 1553.81,
-   "rs": 8846,
+   "usd": 1399,
+   "com_imposto": 1531.9,
+   "rs": 8794,
    "excecao16": false,
    "loja": "Amazon",
    "url": "https://www.amazon.com/dp/B0HLCYXNT5",
    "vendedor": "FutureTech Electronics",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:53:20.394Z",
+   "visto": "2026-12-11T22:10:54.916Z",
    "fonte": "busca",
    "antes": null,
    "suspeito": false,
    "outras": [],
    "menor_visto": 1349,
-   "promo": null,
+   "promo": {
+    "queda_usd": 20,
+    "queda_pct": 1.4,
+    "menor_ja_visto": false
+   },
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -6164,34 +6767,34 @@
     "um": 1770,
     "varios": 17211
    },
-   "pos": 127
+   "pos": 139
   },
   {
-   "chave": "sp:acer|nitro v 15|i7-13620h|5060|16gb|512gb|fhd",
-   "nome": "Acer Nitro V 15 · i7-13620H · RTX 5060 · 16 GB · 512GB",
-   "titulo": "Acer Nitro V 15 Gaming Laptop 15.6\" FHD Backlit Keyboard Intel Core i7-13620H RTX 5060 16GB 512GB - Black",
-   "marca": "Acer",
-   "cpu": "i7-13620H",
-   "gpu": "5060",
+   "chave": "solo:https://www.amazon.com/dp/B0HKVZ7WBZ",
+   "nome": "Gigabyte · Ryzen 7 260 · RTX 5070 · 16 GB · 512GB",
+   "titulo": "GIGABYTE A18 Gaming Laptop, AMD Ryzen 7 260, RTX 5070, WQXGA 165HZ Display 150W TGP, WINDFORCE Cooling, RGB Backlit KB, Customized 16GB-64GB DDR5 RAM 512GB-2TB SSD, Facial Recognition, WiFi 6E, RJ-45",
+   "marca": "Gigabyte",
+   "cpu": "Ryzen 7 260",
+   "gpu": "5070",
    "ram": 16,
    "ssd": "512GB",
-   "polegadas": 15.6,
-   "tela": "fhd",
-   "usd": 1422.99,
-   "com_imposto": 1558.17,
-   "rs": 8871,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/acer-america-15-6-rtx-5060-intel-core-i7-13620h-16gb-memory-512gb-ssd/p/2WC-000K-03PA7",
-   "vendedor": "PCOUTLET-US",
+   "polegadas": null,
+   "tela": "alta",
+   "usd": 1399.99,
+   "com_imposto": 1532.99,
+   "rs": 8800,
+   "excecao16": true,
+   "loja": "Amazon",
+   "url": "https://www.amazon.com/dp/B0HKVZ7WBZ",
+   "vendedor": "Prime Distributor Global",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-01T11:35:19.146Z",
+   "visto": "2026-12-07T11:36:01.252Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1411.99,
+   "menor_visto": 1399.99,
    "promo": null,
    "etiquetas": [
     "acima do teto",
@@ -6200,7 +6803,8 @@
     "não confirmado"
    ],
    "conferir": [
-    "preço de 6 dias atrás"
+    "junção entre lojas não confirmada",
+    "preço de 4 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -6210,58 +6814,10 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": {
-    "um": 1833,
-    "varios": 15176
+    "um": 1770,
+    "varios": 17211
    },
-   "pos": 128
-  },
-  {
-   "chave": "sp:lenovo|loq 15|ryzen 7 250|5060|16gb|1tb|fhd",
-   "nome": "Lenovo Loq 15 · Ryzen 7 250 · RTX 5060 · 16 GB · 1TB",
-   "titulo": "Lenovo LOQ 15 AI Gaming Laptop, 15.6\" IPS WUXGA 165Hz 300 Nits Display, AMD Ryzen 7 250 (Up to 5.1 GHz), NVIDIA GeForce RTX 5060 8GB GDDR7, 16GB DDR5 / 1TB SSD, Backlit Keyboard, WiFi 6, Win11 Pro",
-   "marca": "Lenovo",
-   "cpu": "Ryzen 7 250",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 15.6,
-   "tela": "fhd",
-   "usd": 1434.49,
-   "com_imposto": 1570.77,
-   "rs": 8943,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/lenovo-loq-15-3-geforce-rtx-5060-laptop-gpu-wuxga-16gb-ddr5-memory/p/2WC-000J-03HU5",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-01T11:35:19.146Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1434.49,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "vendedor não lido",
-    "preço de 6 dias atrás"
-   ],
-   "ssd2": "sim",
-   "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
-   "placa": "máxima, 115 W",
-   "watts": 115,
-   "ruido": "43–48 (modo Desempenho) / até 53 dB",
-   "topo": "29,8 °C / até 49 °C",
-   "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
-   "cinebench": {
-    "um": 1715,
-    "varios": 14676
-   },
-   "pos": 129
+   "pos": 140
   },
   {
    "chave": "solo:https://www.walmart.com/ip/20621671681",
@@ -6276,7 +6832,7 @@
    "tela": "fhd",
    "usd": 1379.99,
    "com_imposto": 1511.09,
-   "rs": 8603,
+   "rs": 8675,
    "excecao16": false,
    "loja": "Walmart",
    "url": "https://www.walmart.com/ip/20621671681",
@@ -6296,7 +6852,8 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -6309,111 +6866,50 @@
     "um": 1715,
     "varios": 14676
    },
-   "pos": 130
+   "pos": 141
   },
   {
-   "chave": "solo:https://www.newegg.com/lenovo-15-3-geforce-rtx-5060-laptop-gpu-wuxga-16gb-memory-1tb-hdd/p/2WC-000J-03EX3",
-   "nome": "Lenovo · Ryzen 7 250 · RTX 5060 · 16 GB · 1TB",
-   "titulo": "Lenovo LOQ - 2026 - Gaming Laptop - NVIDIA GeForce RTX 5060-15.3\" WUXGA IPS Display - 165Hz Refresh Rate - Ryzen 7 250-16GB Memory - 1TB Storage - Luna Grey - Newegg.com",
-   "marca": "Lenovo",
-   "cpu": "Ryzen 7 250",
+   "chave": "sp:asus|tuf a16|ryzen 7 8745hx|5060|16gb|512gb|fhd",
+   "nome": "ASUS Tuf A16 · Ryzen 7 8745HX · RTX 5060 · 16 GB · 512GB",
+   "titulo": "ASUS TUF A16 Gaming Laptop, 16\" 165Hz FHD+, Ryzen 7 8745HX, RTX 5060, 16GB DDR5 512GB Pcie 4.0 SSD, 115W TWP, Backlit Keyboard, Intelligent Cooling, Windows 11 Home",
+   "marca": "ASUS",
+   "cpu": "Ryzen 7 8745HX",
    "gpu": "5060",
    "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 15.3,
+   "ssd": "512GB",
+   "polegadas": 16,
    "tela": "fhd",
-   "usd": 1437.99,
-   "com_imposto": 1574.6,
-   "rs": 8965,
+   "usd": 1399.99,
+   "com_imposto": 1532.99,
+   "rs": 8800,
    "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/lenovo-15-3-geforce-rtx-5060-laptop-gpu-wuxga-16gb-memory-1tb-hdd/p/2WC-000J-03EX3",
-   "vendedor": "PCOUTLET-US",
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/21551905306",
+   "vendedor": "HyperTech",
    "direto": false,
-   "estoque": true,
-   "visto": "2026-12-06T02:52:27.738Z",
-   "fonte": "pagina",
+   "visto": "2026-12-11T21:52:09.335Z",
+   "fonte": "busca",
    "antes": null,
    "suspeito": false,
    "outras": [],
-   "menor_visto": 1437.99,
+   "menor_visto": 1399.99,
    "promo": null,
    "etiquetas": [
     "acima do teto",
-    "em avaliação",
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "preço visto só na busca"
    ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": {
-    "um": 1715,
-    "varios": 14676
-   },
-   "pos": 131
-  },
-  {
-   "chave": "sp:asus|strix g16|ryzen 9 9955hx|5060|16gb|1tb|fhd",
-   "nome": "ASUS Strix G16 · Ryzen 9 9955HX · RTX 5060 · 16 GB · 1TB",
-   "titulo": "ASUS ROG Strix G16 Gaming Laptop, 16\" WUXGA 165Hz, AMD Ryzen 9 9955HX, NVIDIA GeForce RTX 5060, 16GB, 1TB SSD, Windows 11, Eclipse Gray",
-   "marca": "ASUS",
-   "cpu": "Ryzen 9 9955HX",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 16,
-   "tela": "fhd",
-   "usd": 1399,
-   "com_imposto": 1531.9,
-   "rs": 8722,
-   "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/13567365941",
-   "vendedor": "Walmart.com",
-   "direto": true,
-   "estoque": true,
-   "visto": "2026-12-07T11:55:19.410Z",
-   "fonte": "pagina",
-   "antes": 1999,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Newegg",
-     "usd": 1777,
-     "url": "https://www.newegg.com/asus-16-0-geforce-rtx-5060-laptop-gpu-amd-ryzen-9-9955hx-fhd-16gb-memory-1-tb-ssd/p/2WC-000N-0GT87",
-     "vendedor": null,
-     "visto": "2026-12-07T11:39:12.079Z"
-    },
-    {
-     "loja": "Amazon",
-     "usd": 1899.99,
-     "url": "https://www.amazon.com/dp/B0H87CXTSV",
-     "vendedor": null,
-     "visto": "2026-12-01T11:48:29.600Z"
-    }
-   ],
-   "menor_visto": 1399,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto"
-   ],
-   "conferir": [],
    "ssd2": "sim",
-   "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
-   "placa": "máxima, 115 W (ASUS EUA)",
+   "memoria": "2 pentes, até 64 GB",
+   "placa": "máxima, 115 W (ASUS)",
    "watts": 115,
-   "ruido": "24–30 / 41–54 dB (aprox., G615 5080)",
-   "topo": "25,8 °C / até 39,6 °C (aprox.)",
-   "tela_ficha": "1920×1200 165 Hz, 100% sRGB, brilho não publicado",
+   "ruido": "32,2 / 38–57 dB (aprox., 5070)",
+   "topo": "25 °C / ~40 °C",
+   "tela_ficha": "1920×1200 165 Hz, não medida",
    "cinebench": null,
-   "pos": 132
+   "pos": 142
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03FY5",
@@ -6428,14 +6924,14 @@
    "tela": null,
    "usd": 1369,
    "com_imposto": 1499.06,
-   "rs": 8535,
+   "rs": 8606,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03FY5",
    "vendedor": "Happy Bear",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-06T02:27:17.573Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -6457,7 +6953,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 133
+   "pos": 143
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03G04",
@@ -6472,7 +6968,7 @@
    "tela": null,
    "usd": 1369,
    "com_imposto": 1499.06,
-   "rs": 8535,
+   "rs": 8606,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03G04",
@@ -6491,7 +6987,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -6501,7 +6998,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 134
+   "pos": 144
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03FZ9",
@@ -6516,7 +7013,7 @@
    "tela": null,
    "usd": 1369,
    "com_imposto": 1499.06,
-   "rs": 8535,
+   "rs": 8606,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-geforce-rtx-5060-laptop-gpu-intel-core-i7-13650hx-fhd-16gb-memory-512-gb-ssd/p/2WC-000J-03FZ9",
@@ -6535,7 +7032,8 @@
     "conferir"
    ],
    "conferir": [
-    "junção entre lojas não confirmada"
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB (de fábrica 16 GB)",
@@ -6545,7 +7043,7 @@
    "topo": "29,8 °C / até 49 °C",
    "tela_ficha": "1920×1080, 300 nits, ~100% sRGB, sem PWM",
    "cinebench": null,
-   "pos": 135
+   "pos": 145
   },
   {
    "chave": "sp:hasee|hasee t8 pro|i9-14900hx|5060|16gb|1tb|alta",
@@ -6560,14 +7058,14 @@
    "tela": "alta",
    "usd": 1419.99,
    "com_imposto": 1554.89,
-   "rs": 8853,
+   "rs": 8926,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/hasee-t8pro-16-0-geforce-rtx-5060-laptop-gpu-intel-core-i9-14900hx-qhd-16gb-memory-1tb-ssd/p/2WC-004U-00069",
    "vendedor": "Shinelon Official",
    "direto": false,
    "estoque": true,
-   "visto": "2026-12-07T11:39:12.079Z",
+   "visto": "2026-12-11T21:57:05.454Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -6586,7 +7084,7 @@
    "topo": "sem medição",
    "tela_ficha": "2560×1600 180 Hz, 100% sRGB (título)",
    "cinebench": null,
-   "pos": 136
+   "pos": 146
   },
   {
    "chave": "pn:B2HWFKG-030US:16gb",
@@ -6601,14 +7099,14 @@
    "tela": "fhd",
    "usd": 1399.99,
    "com_imposto": 1532.99,
-   "rs": 8728,
+   "rs": 8800,
    "excecao16": false,
    "loja": "Lojas oficiais",
    "url": "https://us-store.msi.com/Laptops/Gaming-Series/Cyborg-A15-AI-B2HWFKG-030US",
    "vendedor": null,
    "direto": false,
    "estoque": null,
-   "visto": "2026-12-07T11:48:54.109Z",
+   "visto": "2026-12-11T22:06:28.798Z",
    "fonte": "pagina",
    "antes": null,
    "suspeito": false,
@@ -6630,51 +7128,7 @@
    "topo": "sem medição",
    "tela_ficha": "1920×1080 144 Hz, 296 nits, 57% sRGB (versão base, LM); há opção 2560×1440 165 Hz",
    "cinebench": null,
-   "pos": 137
-  },
-  {
-   "chave": "sp:lenovo|legion 5|ryzen 7 253|5060|16gb|512gb|alta",
-   "nome": "Lenovo Legion 5 · Ryzen 7 253 · RTX 5060 · 16 GB · 512GB",
-   "titulo": "Lenovo Legion 5 - 15.3\" Gaming Laptop - AMD Ryzen 7 253 - RTX 5060 8GB - 16GB DDR5 RAM - 512GB SSD - WQXGA OLED - Windows 11Home, 83Q700AFUS",
-   "marca": "Lenovo",
-   "cpu": "Ryzen 7 253",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "512GB",
-   "polegadas": 15.3,
-   "tela": "alta",
-   "usd": 1399.99,
-   "com_imposto": 1532.99,
-   "rs": 8728,
-   "excecao16": false,
-   "loja": "Newegg",
-   "url": "https://www.newegg.com/lenovo-legion-15-3-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-253-wqxga-16gb-memory/p/N82E16834840855",
-   "vendedor": "Newegg",
-   "direto": true,
-   "estoque": true,
-   "visto": "2026-12-01T11:35:19.146Z",
-   "fonte": "pagina",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1399.99,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "conferir"
-   ],
-   "conferir": [
-    "preço de 6 dias atrás"
-   ],
-   "ssd2": "sim",
-   "memoria": "2 pentes, até 64 GB",
-   "placa": "não levantado",
-   "watts": null,
-   "ruido": "sem medição",
-   "topo": "sem medição",
-   "tela_ficha": "sem PWM (LM)",
-   "cinebench": null,
-   "pos": 138
+   "pos": 147
   },
   {
    "chave": "solo:https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
@@ -6689,7 +7143,7 @@
    "tela": null,
    "usd": 1376.56,
    "com_imposto": 1507.33,
-   "rs": 8582,
+   "rs": 8653,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/lenovo-15-6-rtx-5060-i7-13650hx-16gb-memory-512gb-ssd/p/2WC-000J-03FE5",
@@ -6710,6 +7164,56 @@
     "não confirmado"
    ],
    "conferir": [
+    "junção entre lojas não confirmada",
+    "preço de 5 dias atrás"
+   ],
+   "ssd2": "não confirmado",
+   "memoria": null,
+   "placa": null,
+   "watts": null,
+   "ruido": null,
+   "topo": null,
+   "tela_ficha": null,
+   "cinebench": null,
+   "pos": 148
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/18679554649",
+   "nome": "Acer Helios Neo 14 · RTX 5060 · 16 GB · 1TB",
+   "titulo": "Acer Predator Helios Neo 14 AI Gaming, Intel Core Ultra 9 processor 285H, NVIDIA GeForce RTX 5060 Graphics Laptop GPU, 14.5\"OLED 120Hz Display, 16GB, 1TB PCIe Gen 4 SSD, Wi-Fi 6E, Windows 11 Home",
+   "marca": "Acer",
+   "cpu": null,
+   "gpu": "5060",
+   "ram": 16,
+   "ssd": "1TB",
+   "polegadas": 14.5,
+   "tela": "alta",
+   "usd": 1399.99,
+   "com_imposto": 1532.99,
+   "rs": 8800,
+   "excecao16": false,
+   "loja": "Walmart",
+   "url": "https://www.walmart.com/ip/18679554649",
+   "vendedor": "Newegg Inc.",
+   "direto": false,
+   "visto": "2026-12-11T21:52:09.335Z",
+   "fonte": "busca",
+   "antes": null,
+   "suspeito": false,
+   "outras": [],
+   "menor_visto": 1399.99,
+   "promo": {
+    "queda_usd": 30,
+    "queda_pct": 2.1,
+    "menor_ja_visto": true
+   },
+   "etiquetas": [
+    "acima do teto",
+    "em avaliação",
+    "conferir"
+   ],
+   "conferir": [
+    "preço visto só na busca",
     "junção entre lojas não confirmada"
    ],
    "ssd2": "não confirmado",
@@ -6720,7 +7224,7 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 139
+   "pos": 149
   },
   {
    "chave": "sp:acer|helios neo 14|ultra 9 285h|5060|16gb|1tb|alta",
@@ -6735,7 +7239,7 @@
    "tela": "alta",
    "usd": 1399.99,
    "com_imposto": 1532.99,
-   "rs": 8728,
+   "rs": 8800,
    "excecao16": false,
    "loja": "Newegg",
    "url": "https://www.newegg.com/acer-america-predator-helios-neo-14-ai-14-5-non-touch-screen-intel-core-ultra-9-285h-geforce-rtx-5060-laptop-gpu-16gb-lpddr5x-memory-1tb-nvme-ssd-abyssal-black/p/N82E16834360469",
@@ -6755,106 +7259,8 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "vendedor não lido"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 140
-  },
-  {
-   "chave": "solo:https://www.walmart.com/ip/18679554649",
-   "nome": "Acer Helios Neo 14 · RTX 5060 · 16 GB · 1TB",
-   "titulo": "Acer Predator Helios Neo 14 AI Gaming, Intel Core Ultra 9 processor 285H, NVIDIA GeForce RTX 5060 Graphics Laptop GPU, 14.5\"OLED 120Hz Display, 16GB, 1TB PCIe Gen 4 SSD, Wi-Fi 6E, Windows 11 Home",
-   "marca": "Acer",
-   "cpu": null,
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 14.5,
-   "tela": "alta",
-   "usd": 1429.99,
-   "com_imposto": 1565.84,
-   "rs": 8915,
-   "excecao16": false,
-   "loja": "Walmart",
-   "url": "https://www.walmart.com/ip/18679554649",
-   "vendedor": "Newegg Inc.",
-   "direto": false,
-   "visto": "2026-12-07T11:34:14.098Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [],
-   "menor_visto": 1399.99,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "em avaliação",
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
-    "junção entre lojas não confirmada"
-   ],
-   "ssd2": "não confirmado",
-   "memoria": null,
-   "placa": null,
-   "watts": null,
-   "ruido": null,
-   "topo": null,
-   "tela_ficha": null,
-   "cinebench": null,
-   "pos": 141
-  },
-  {
-   "chave": "sp:acer|helios neo 16s|ultra 9 275hx|5060|16gb|1tb|alta",
-   "nome": "Acer Helios Neo 16s · Ultra 9 275HX · RTX 5060 · 16 GB · 1TB",
-   "titulo": "Acer Predator Helios Neo 16S AI PHN16S-71-91AW 16\" OLED 240Hz Laptop, Core Ultra 9 275HX, RTX 5060, 16GB DDR5, 1TB SSD, Windows 11 Home, Black",
-   "marca": "Acer",
-   "cpu": "Ultra 9 275HX",
-   "gpu": "5060",
-   "ram": 16,
-   "ssd": "1TB",
-   "polegadas": 16,
-   "tela": "alta",
-   "usd": 1440.55,
-   "com_imposto": 1577.4,
-   "rs": 8981,
-   "excecao16": false,
-   "loja": "Target",
-   "url": "https://www.target.com/p/acer-predator-helios-neo-16s-ai-phn16s-71-91aw-16-oled-240hz-laptop-core-ultra-9-275hx-rtx-5060-16gb-ddr5-1tb-ssd-windows-11-home-black/-/A-1012100791",
-   "vendedor": null,
-   "direto": false,
-   "visto": "2026-12-01T02:27:55.440Z",
-   "fonte": "busca",
-   "antes": null,
-   "suspeito": false,
-   "outras": [
-    {
-     "loja": "Amazon",
-     "usd": 1799.99,
-     "url": "https://www.amazon.com/dp/B0HQJ1QNSW",
-     "vendedor": null,
-     "visto": "2026-12-06T02:41:21.340Z"
-    }
-   ],
-   "menor_visto": 1440.55,
-   "promo": null,
-   "etiquetas": [
-    "acima do teto",
-    "em avaliação",
-    "conferir"
-   ],
-   "conferir": [
-    "preço visto só na busca",
     "vendedor não lido",
-    "preço de 6 dias atrás"
+    "preço de 5 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -6864,8 +7270,8 @@
    "topo": null,
    "tela_ficha": null,
    "cinebench": null,
-   "pos": 142
+   "pos": 150
   }
  ],
- "varredura_em": "2026-12-07T12:07:04.975Z"
+ "varredura_em": "2026-12-11T22:19:37.583Z"
 }
