@@ -392,8 +392,8 @@
   },
   "pn:ANV16-72-73C7:32gb": {
    "ordem": 2,
-   "veredito": "32 GB mais barato com RTX 5060 entre os avaliados",
-   "por_que": "US$ 1.599,99 na Newegg, vendido pela Electronic Express, em estoque (ficha lida pelo script em 07/12); mesmo preço na Best Buy. 32 GB de fábrica e 2ª entrada de SSD livre para compensar os 512 GB. O Aero X16, que ganhava dele, saiu de linha na Best Buy (11/12).",
+   "veredito": "32 GB mais barato com RTX 5060 entre os avaliados, mas sumido desde 07/12",
+   "por_que": "Não apareceu em 11/12: nem nas 4 páginas da Newegg lidas no Chrome nem no script (última vez visto em 07/12, US$ 1.599,99 na Newegg, Electronic Express). Em 30/10 chegou a US$ 1.349,99. 32 GB de fábrica, placa limitada (85 W), 512 GB com 2ª entrada livre. O Aero X16, que ganhava dele, saiu de linha na Best Buy (11/12).",
    "bom_para": "quem quer 32 GB barato e em estoque, e não liga para tela e placa limitadas",
    "fortes": [
     "32 GB de fábrica em 2 pentes",
