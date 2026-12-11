@@ -12,7 +12,7 @@
     {
      "nome": "Entre os 16 GB (critério de antes, até R$ 9.000)",
      "url": "https://www.walmart.com/ip/20881124433",
-     "texto": "Sem mudança no topo: MSI Crosshair 16 (Ryzen 7 8840HX, RTX 5060 a 115 W, 1 TB, tela sem piscar) e HyperX OMEN 15, os dois a US$ 1.199 no Walmart direto (R$ 7.537). Novo: ASUS Strix G16 16 GB 1 TB a US$ 1.316 no Walmart (marketplace), mesma potência, US$ 117 mais caro: fora."
+     "texto": "MSI Crosshair 16 (Ryzen 7 8840HX, RTX 5060 a 115 W, 1 TB, tela sem piscar): US$ 1.199 no Walmart, venda direta, entrega no dia seguinte (lido em 11/12 19:29), R$ 7.537. A versão com RTX 5070 (US$ 1.349, também venda direta) rende só 6 a 10% a mais neste corpo (Notebookcheck) e tem metade do SSD. O OMEN 15 de 16 GB custa o mesmo, é mais silencioso e frio, mas tem tela pálida e sem medição de piscar."
     }
    ]
   },
@@ -670,7 +670,7 @@
   "sp:msi|crosshair 16|ryzen 7 8840hx|5060|16gb|1tb|alta": {
    "veredito": "Melhor dos 16 GB: tela boa e sem piscar",
    "ordem16": 1,
-   "por_que": "Mesmo preço do OMEN (US$ 1.199, Walmart direto, \"IN_STOCK\" lido na ficha hoje), com a mesma potência de placa e 1 TB, mas com tela muito melhor e medida sem piscar. Perde para o OMEN em barulho e calor no jogo.",
+   "por_que": "US$ 1.199 no Walmart, venda direta, entrega no dia seguinte, devolução grátis até 31/01 (ficha lida em 11/12 19:29): R$ 7.537 com o imposto. Mesma potência de placa do OMEN 16 GB e 1 TB, tela muito melhor e medida sem piscar (versão Intel do corpo, Notebookcheck). A versão com RTX 5070 (US$ 1.349) rende só 6 a 10% a mais. Perde para o OMEN em barulho e calor no jogo.",
    "bom_para": "quem quer a melhor tela sem piscar pelo menor preço e aceita ventoinha alta quando joga",
    "ficha": {
     "Preço": "US$ 1.199 · com 9,5% US$ 1.312,91 · R$ 7.542 (dólar 5,7446 de 26/11), R$ 958 abaixo do teto",
@@ -961,7 +961,7 @@
   },
   "sp:msi|crosshair 16|i7-14650hx|5070|16gb|512gb|alta": {
    "veredito": "O único com RTX 5070 a 115 W dentro do limite (o TUF A16 saiu com o dólar)",
-   "por_que": "US$ 1.399 no Walmart (vendedor não lido; coleta de 05/12): R$ 8.722 com o imposto, R$ 222 acima do teto e R$ 278 abaixo do limite. Mesmo corpo do Crosshair 16 que lidera os 16 GB, com placa um degrau acima (RTX 5070, 115 W com reforço automático, ficha MSI E14WX). Custa R$ 1.247 a mais que o Crosshair com RTX 5060, com metade do SSD: só vale se jogo pesado for prioridade. A 2ª entrada de SSD é provável (ficha MSI cita 2× M.2), mas não confirmada.",
+   "por_que": "US$ 1.349 no Walmart, venda direta, entrega no dia seguinte (ficha lida em 11/12 19:30): R$ 8.480 com o imposto e o dólar de 11/12, dentro do limite. Mesmo corpo Intel do Crosshair que a Notebookcheck mediu sem piscar (tela MNG007DA6-1). Mas a RTX 5070 rende pouco mais que a 5060 neste corpo: na mesma análise, nota de jogos 87,6 contra 82,5 (cerca de 6%), Time Spy +10%, Baldur's Gate 3 +9% (a versão 5070 medida tinha outro processador, Ultra 9 275HX). Custa US$ 150 a mais que o Crosshair com RTX 5060 e 1 TB, com metade do SSD.",
    "fortes": [
     "RTX 5070 a 115 W com reforço automático (ficha MSI E14WX; chassis.md)",
     "i7-14650HX, 16 núcleos",
@@ -992,6 +992,9 @@
      "duracao": "15:54",
      "obs": "em inglês; versão Max HX (outra versão do corpo, processador mais novo)"
     }
+   ],
+   "fontes": [
+    "https://www.notebookcheck.net/MSI-Crosshair-16-HX-E14WFK-laptop-review-Core-gaming-without-the-extras.1433424.0.html"
    ]
   },
   "sp:gigabyte|aero x16|ryzen 7 260|5060|16gb|1tb|alta": {
@@ -2037,7 +2040,7 @@
    "chave": "solo:https://www.costco.com/s?keyword=4201049214",
    "nome": "MSI Venturepro 16 · Core 9 270H · RTX 5060 · 32 GB · 1TB",
    "url": "https://www.costco.com/s?keyword=4201049214",
-   "motivo": "RTX 5060 como o Aero X16 32 GB (US$ 1.299,99), custando US$ 300,00 a mais; linha de escritório com tela sensível ao toque, potência da placa não levantada. Venda direta da Costco (exige carteirinha); link da ficha não guardado (item 4201049214). Triagem de 11/12."
+   "motivo": "Placa fraca: a ficha oficial MSI (VenturePro 16 A2RWFTG-038US) traz carregador de 120 W para o notebook inteiro, o que não comporta uma RTX 5060 perto de 115 W; tela 1920×1200 sensível ao toque. RTX 5060 pelo mesmo preço do Nitro V 16 (US$ 1.599,99). Triagem de 11/12."
   },
   {
    "chave": "sp:hp|omen 15|ultra 7 255h|5060|32gb|1tb|fhd",
