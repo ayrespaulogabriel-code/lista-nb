@@ -1,19 +1,108 @@
 {
- "data": "2026-12-11",
+ "data": "2026-12-14",
  "secoes": [
   {
    "titulo": "Melhor opção",
    "itens": [
     {
-     "nome": "HyperX OMEN 15 · Ultra 9 275HX · RTX 5070 · 32 GB · 1 TB",
-     "url": "https://www.costco.com/p/-/hp-hyperx-omen-153-gaming-laptop---intel-core-ultra-9-275hx---geforce-rtx-5070---25k-2560-x-1600-180hz---32gb-ram---1tb-ssd---windows-11-home/4201007940",
-     "texto": "O Aero X16 de 32 GB saiu de linha na Best Buy (a ficha diz \"no longer available in new condition\", print do Paulo de 11/12). A melhor opção de 32 GB passa a ser o HyperX OMEN 15 com RTX 5070 e Ultra 9 275HX: US$ 1.799,99 na Costco (lido na busca hoje, venda direta, exige carteirinha); com imposto e o dólar de 11/12 (5,7407), R$ 11.315. Ponto em aberto: a potência da placa nesta versão não foi achada. Mais barato, mas mais fraco: Acer Nitro V 16 (RTX 5060 a 85 W, 512 GB com 2ª entrada livre), US$ 1.599,99 na Newegg, R$ 10.058."
+     "nome": "Entre os 16 GB: MSI Crosshair 16 · Ryzen 7 8840HX · RTX 5060 · 1 TB",
+     "url": "https://www.walmart.com/ip/20881124433",
+     "texto": "Continua o melhor: US$ 1.199 no Walmart, venda direta, chega amanhã, devolução até 31/01 (ficha lida em 14/12). Com 9,5% e o dólar de 11/12 (5,7407): R$ 7.537. Placa a 115 W, 1 TB, tela 240 Hz medida sem piscar (versão Intel do mesmo corpo). Nada novo nesta rodada o supera; comparação na seção abaixo."
     },
     {
-     "nome": "Entre os 16 GB (critério de antes, até R$ 9.000)",
-     "url": "https://www.walmart.com/ip/20881124433",
-     "texto": "MSI Crosshair 16 (Ryzen 7 8840HX, RTX 5060 a 115 W, 1 TB, tela sem piscar): US$ 1.199 no Walmart, venda direta, entrega no dia seguinte (lido em 11/12 19:29), R$ 7.537. A versão com RTX 5070 (US$ 1.349, também venda direta) rende só 6 a 10% a mais neste corpo (Notebookcheck) e tem metade do SSD. O OMEN 15 de 16 GB custa o mesmo, é mais silencioso e frio, mas tem tela pálida e sem medição de piscar."
+     "nome": "32 GB: HyperX OMEN 15 · Ultra 9 275HX · RTX 5070 · 1 TB",
+     "url": "https://www.costco.com/p/-/hp-hyperx-omen-153-gaming-laptop---intel-core-ultra-9-275hx---geforce-rtx-5070---25k-2560-x-1600-180hz---32gb-ram---1tb-ssd---windows-11-home/4201007940",
+     "texto": "US$ 1.799,99 na Costco em 11/12 (hoje a busca da Costco não carregou: preço não conferido nesta rodada). R$ 11.315. O Aero X16 de 32 GB e o Nitro V 16 de 32 GB saíram de linha na Best Buy (\"no longer available\", lido em 14/12). Dois anúncios mais baratos na Amazon (OMEN 15 de 64 GB a US$ 1.689,99; Gigabyte A16 RTX 5070 a US$ 1.599) não puderam ser conferidos e foram marcados suspeitos pelo script."
     }
+   ]
+  },
+  {
+   "titulo": "Crosshair 16 × quem compete com ele (14/12)",
+   "paragrafos": [
+    "Preços lidos hoje nas fichas, com 9,5% de imposto e o dólar de 11/12 (5,7407). Todas as RTX 5060 abaixo rodam a 115 W, exceto o Aero X16 (cerca de 85 W).",
+    "Resumo: pelo mesmo preço, o OMEN 15 troca tela boa por silêncio e frescor; por US$ 100 a menos, o Aero X16 é mais leve e silencioso, mas com a placa mais fraca; por US$ 150 a mais, a RTX 5070 do próprio Crosshair rende só 6 a 10% a mais e vem com metade do SSD. Os Legion com OLED piscam. 32 GB de fábrica, em loja confiável, só a partir de ~US$ 1.600–1.800."
+   ],
+   "tabela": [
+    [
+     "",
+     "Crosshair 16 AMD",
+     "OMEN 15 (16 GB)",
+     "Aero X16 (16 GB)",
+     "Crosshair 16 Intel 5070",
+     "Strix G16 (16 GB)"
+    ],
+    [
+     "Preço",
+     "US$ 1.199 · R$ 7.537",
+     "US$ 1.199 · R$ 7.537",
+     "US$ 1.099,99 · R$ 6.915",
+     "US$ 1.349 · R$ 8.480",
+     "US$ 1.316 · R$ 8.272"
+    ],
+    [
+     "Loja",
+     "Walmart direto, chega amanhã",
+     "Walmart direto, chega 16/12",
+     "Best Buy, estoque não lido",
+     "Walmart direto, chega amanhã",
+     "Walmart, vendedor não lido"
+    ],
+    [
+     "Placa",
+     "RTX 5060 115 W",
+     "RTX 5060 115 W",
+     "RTX 5060 ~85 W",
+     "RTX 5070 115 W",
+     "RTX 5060 115 W"
+    ],
+    [
+     "Processador",
+     "Ryzen 7 8840HX, 12 núcleos",
+     "Ryzen 7 8745HX, 8 núcleos",
+     "Ryzen 7 260, 8 núcleos",
+     "i7-14650HX, 16 núcleos",
+     "i7-14650HX, 16 núcleos"
+    ],
+    [
+     "SSD",
+     "1 TB",
+     "1 TB",
+     "1 TB",
+     "512 GB",
+     "1 TB"
+    ],
+    [
+     "Tela",
+     "16\" 2560×1600 240 Hz, ~520 nits",
+     "15,3\" 1920×1200, 300 nits, cores pálidas",
+     "16\" 2560×1600 165 Hz, 403 nits",
+     "igual ao Crosshair AMD",
+     "16\" 1920×1200 165 Hz"
+    ],
+    [
+     "Piscar",
+     "não (versão Intel medida)",
+     "sem medição",
+     "não (versão RTX 5070 medida)",
+     "não (medido)",
+     "sem medição"
+    ],
+    [
+     "Ruído/calor",
+     "alto em jogo (até 53,6 dB)",
+     "o mais frio e silencioso",
+     "silencioso",
+     "igual ao Crosshair",
+     "não levantado"
+    ],
+    [
+     "Quem ganha",
+     "tela + potência + preço",
+     "conforto de uso",
+     "peso e preço",
+     "jogo pesado (pouco)",
+     "processador"
+    ]
    ]
   },
   {
@@ -247,8 +336,8 @@
   {
    "titulo": "Custo desta atualização",
    "paragrafos": [
-    "11/12/2026, 18:44–19:22: janela de 5 h 6%→12% (+6); semanal 49%→50% (+1); 38 min (Chrome 6, script 29, análise 3). O número do /usage é inteiro e da conta toda.",
-    "Triagem só: nenhum anúncio novo podia mudar o topo, então nenhuma ficha foi aberta."
+    "14/12/2026, 08:21–09:05: janela de 5 h 2%→11% (+9); semanal 57%→59% (+2); 44 min (Chrome 9, script 35 em paralelo com conferência de fichas, análise 5). O número do /usage é inteiro e da conta toda.",
+    "Fichas abertas: as 3 versões do Crosshair, OMEN 15 de 16 GB, Strix G16 de 32 GB da Newegg e Strix G18 (Walmart), Aero X16 e Nitro V 16 de 32 GB (Best Buy). Costco não carregou; Amazon não liberada para o Chrome."
    ]
   }
  ],
@@ -1110,7 +1199,7 @@
   "sp:asus|strix g18|ryzen 9 9955hx|5070|32gb|1tb|alta": {
    "ordem": 3,
    "veredito": "O mais potente até US$ 2.000, mas grande e de vendedor não lido",
-   "por_que": "US$ 1.849 no Walmart (busca lida em 07/12; vendedor e estoque não lidos). Ryzen 9 9955HX de 16 núcleos e RTX 5070, tela 2560×1600 240 Hz, 18\". Potência da placa nesta versão não levantada (no Strix G16 com o mesmo processador a ASUS publica 115 W).",
+   "por_que": "US$ 1.849 no Walmart, novo, vendido por \"Premium Electronics Shop\" (marketplace, ficha lida em 14/12; entrega em 21/12). Ryzen 9 9955HX de 16 núcleos e RTX 5070, tela 2560×1600 240 Hz, 18\". Potência da placa nesta versão não levantada (no Strix G16 com o mesmo processador a ASUS publica 115 W).",
    "bom_para": "quem quer o processador mais forte e não se importa com tamanho e peso de um 18\"",
    "fortes": [
     "Ryzen 9 9955HX, 16 núcleos",
@@ -1198,6 +1287,35 @@
    ],
    "fontes": [
     "https://www.newegg.com/msi-crosshair-16-0-geforce-rtx-5060-laptop-gpu-intel-core-ultra-7-251hx-qhd-32gb-ddr5-memory-1tb-ssd/p/2WC-000C-0JV24"
+   ]
+  },
+  "sp:hp|hyperx omen 15|ryzen 9 8940hx|5070|64gb|1tb|alta": {
+   "veredito": "OMEN 15 com RTX 5070 e 64 GB mais barato que o de 32 GB, mas não conferido",
+   "por_que": "US$ 1.689,99 na Amazon (busca de 14/12; antes US$ 1.799,99), US$ 110 abaixo do OMEN 15 de 32 GB da Costco. O script marcou como suspeito: 64 GB não é configuração de fábrica deste modelo, então é revendedor que troca a memória (garantia incerta). A ficha não abriu: a Amazon não está liberada para o Chrome da automação. Conferir vendedor e garantia antes de considerar.",
+   "fortes": [
+    "RTX 5070",
+    "Ryzen 9 8940HX, 16 núcleos",
+    "64 GB",
+    "Tela 2560×1600 180 Hz IPS"
+   ],
+   "fracos": [
+    "Revendedor que troca a memória (provável); garantia incerta",
+    "Ficha não lida",
+    "Potência da placa nesta versão não achada"
+   ]
+  },
+  "solo:https://www.amazon.com/dp/B0HVDJ9MTL": {
+   "veredito": "Gigabyte A16 com RTX 5070 e 32 GB a US$ 1.599, não conferido",
+   "por_que": "US$ 1.599 na Amazon (busca de 14/12), o 32 GB com RTX 5070 mais barato da lista. O script marcou como suspeito (vendedor não lido, preço abaixo dos outros). Ryzen AI 7 350 de 8 núcleos, tela 2560×1600 165 Hz. Potência da placa não publicada pela Gigabyte; no Aero X16, da mesma marca e com o mesmo processador, a RTX 5070 foi medida a 85 W. A ficha não abriu (Amazon não liberada para o Chrome da automação).",
+   "fortes": [
+    "RTX 5070",
+    "32 GB e 1 TB",
+    "Tela 2560×1600"
+   ],
+   "fracos": [
+    "Ficha e vendedor não lidos",
+    "Potência provavelmente limitada (85 W no Aero X16)",
+    "Processador de 8 núcleos"
    ]
   }
  },
@@ -2077,6 +2195,84 @@
    "nome": "Gigabyte Aero X16 · Ryzen AI 7 350 · RTX 5060 · 32 GB · 1TB",
    "url": "https://www.bestbuy.com/product/gigabyte-aero-x16-copilot-pc-16-25601600-wqxga-amd-ryzen-al-7-350-1tb-ssd-32gb-ddr5-ram-geforce-rtx-5060-space-gray/J3GWPQCXYT/sku/6635752",
    "motivo": "Fora de linha na Best Buy: a ficha (SKU 6635752) diz \"This item is no longer available in new condition\" (print do Paulo, 11/12 19:26). Só caixa aberta ou usado, fora do critério."
+  },
+  {
+   "chave": "sp:acer|nitro v 16|core 7 240h|5070|32gb|1tb|fhd",
+   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5070 · 32 GB · 1TB",
+   "url": "https://www.amazon.com/dp/B0HMCZFQNR",
+   "motivo": "US$ 1.999 por terceiro na Amazon; placa até 95 W. O OMEN 15 com RTX 5070 e 32 GB custa US$ 1.799,99 na Costco, venda direta."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/21471974189",
+   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 32 GB",
+   "url": "https://www.walmart.com/ip/21471974189",
+   "motivo": "US$ 1.799,99; o mesmo Nitro V 16 de 32 GB sai por US$ 1.599,99 na Newegg."
+  },
+  {
+   "chave": "sp:acer|nitro v 16|core 7 240h|5060|32gb|1tb|fhd",
+   "nome": "Acer Nitro V 16 · Core 7 240H · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/",
+   "motivo": "US$ 1.909,99; o de 512 GB sai por US$ 1.599,99 e tem 2ª entrada de SSD livre (US$ 310 compram um SSD de 1 TB com sobra)."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/p/N82E16834233640",
+   "nome": "Gigabyte Gaming A18 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/p/N82E16834233640",
+   "motivo": "US$ 1.997,99 com RTX 5060; o Strix G18 (mesmo tamanho, 18\") tem RTX 5070 e Ryzen 9 por US$ 1.849."
+  },
+  {
+   "chave": "sp:lenovo|legion 5i|core 7 245hx|5060|32gb|512gb|alta",
+   "nome": "Lenovo Legion 5i · Core 7 245HX · RTX 5060 · 32 GB · 512GB",
+   "url": "https://www.newegg.com/p/2WC-000J-03K74",
+   "motivo": "OLED do Legion 5i de 2026, que pisca em todos os níveis de brilho (1.298 Hz, Notebookcheck). Vendedor de marketplace."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/21593160002",
+   "nome": "Lenovo Legion 5i · Core 7 245HX · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/21593160002",
+   "motivo": "Mesmo corpo e mesma tela OLED que pisca (1.298 Hz, Notebookcheck). Vendedor não lido."
+  },
+  {
+   "chave": "sp:lenovo|loq 15|i7-13650hx|5060|32gb|1tb|fhd",
+   "nome": "Lenovo LOQ 15 · i7-13650HX · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/18100617855",
+   "motivo": "US$ 1.939,99 por um LOQ (barulhento, tela de 300 nits); o OMEN 15 com RTX 5070 e 32 GB custa menos na Costco."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/20653656154",
+   "nome": "Lenovo Legion 5a · RTX 5060 · 32 GB",
+   "url": "https://www.walmart.com/ip/20653656154",
+   "motivo": "US$ 1.998,99; tela OLED dos Legion de 2026 (a do Legion 5a pisca a 656 Hz de 50% de brilho para baixo, Notebookcheck)."
+  },
+  {
+   "chave": "solo:https://www.newegg.com/dell-alienware-15-3-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-wuxga-32gb-ddr5-memory-1tb-nvme-ssd/p/2WC-0009-03AD7",
+   "nome": "Dell Alienware 15 · Ryzen 7 260 · RTX 5060 · 32 GB · 1TB",
+   "url": "https://www.newegg.com/dell-alienware-15-3-geforce-rtx-5060-laptop-gpu-amd-ryzen-7-260-wuxga-32gb-ddr5-memory-1tb-nvme-ssd/p/2WC-0009-03AD7",
+   "motivo": "Mesmo Alienware 15 de 32 GB já avaliado (4º dos 32 GB); aqui US$ 1.749,99, vendedor não lido."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/13544711185",
+   "nome": "ASUS Strix G18 · Ryzen 9 9955HX · RTX 5070 · 32 GB · 1TB",
+   "url": "https://www.walmart.com/ip/13544711185",
+   "motivo": "Mesmo Strix G18 já avaliado (3º dos 32 GB). Ficha lida hoje: novo a US$ 1.849, vendido por \"Premium Electronics Shop\" (marketplace), entrega em 21/12."
+  },
+  {
+   "chave": "solo:https://pt.aliexpress.com/item/1005013787231557.html",
+   "nome": "MSI RTX 5070 Ti (placa de vídeo avulsa)",
+   "url": "https://pt.aliexpress.com/item/1005013787231557.html",
+   "motivo": "É placa de vídeo de computador de mesa, não notebook."
+  },
+  {
+   "chave": "solo:https://www.amazon.com/dp/B0F4RLW8X4",
+   "nome": "ASUS ROG Strix RTX 5070 Ti (placa de vídeo avulsa)",
+   "url": "https://www.amazon.com/dp/B0F4RLW8X4",
+   "motivo": "É placa de vídeo de computador de mesa, não notebook."
+  },
+  {
+   "chave": "solo:https://www.walmart.com/ip/20796850806",
+   "nome": "HP OMEN 16 · Core Ultra 7 356H · RTX 5060 · 64 GB · 2TB",
+   "url": "https://www.walmart.com/ip/20796850806",
+   "motivo": "US$ 1.875 com RTX 5060 e processador H (não HX), vendedor não lido; o OMEN 15 com RTX 5070 e 32 GB custa menos na Costco."
   }
  ]
 }

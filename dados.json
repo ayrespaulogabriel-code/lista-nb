@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-14T12:02:41.503Z",
+ "gerado": "2026-12-14T12:05:02.890Z",
  "modo": "varredura",
  "bf": false,
  "cambio": {
@@ -248,11 +248,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1929,
-   "promo": {
-    "queda_usd": 20.99,
-    "queda_pct": 1.1,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -479,7 +475,7 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -908,7 +904,7 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 entradas, até 64 GB, nada soldado (Gigabyte)",
@@ -962,7 +958,7 @@
     "conferir"
    ],
    "conferir": [
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 entradas, até 64 GB, nada soldado (Gigabyte)",
@@ -1050,7 +1046,7 @@
     "conferir"
    ],
    "conferir": [
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -1097,7 +1093,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -1376,7 +1372,7 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -1893,11 +1889,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1699.99,
-   "promo": {
-    "queda_usd": 14.01,
-    "queda_pct": 0.8,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "em avaliação"
    ],
@@ -2044,7 +2036,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2085,11 +2077,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1829,
-   "promo": {
-    "queda_usd": 6,
-    "queda_pct": 0.3,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "em avaliação"
    ],
@@ -2234,7 +2222,7 @@
    ],
    "conferir": [
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2422,7 +2410,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2471,7 +2459,7 @@
     "preço visto só na busca",
     "vendedor não lido",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2606,11 +2594,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1899.99,
-   "promo": {
-    "queda_usd": 1.65,
-    "queda_pct": 0.1,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "em avaliação",
     "conferir"
@@ -2768,7 +2752,7 @@
     "preço visto só na busca",
     "vendedor não lido",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -2815,7 +2799,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 entradas, vem 1×16 GB, até 64 GB (ASUS)",
@@ -3379,7 +3363,7 @@
    ],
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, máx. oficial 32 GB",
@@ -3466,7 +3450,7 @@
    "conferir": [
     "preço visto só na busca",
     "vendedor não lido",
-    "preço de 6 dias atrás",
+    "preço de 7 dias atrás",
     "mesmo preço em 7 máquinas diferentes desta loja"
    ],
    "ssd2": "sim",
@@ -3736,7 +3720,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -4550,7 +4534,7 @@
     "preço visto só na busca",
     "vendedor não lido",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás",
+    "preço de 7 dias atrás",
     "mesmo preço em 3 máquinas diferentes desta loja"
    ],
    "ssd2": "não confirmado",
@@ -4687,7 +4671,7 @@
    "conferir": [
     "preço lido pelo Claude no Chrome, com data; o script não abre esta loja",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -5737,7 +5721,7 @@
    ],
    "conferir": [
     "preço visto só na busca",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -5802,11 +5786,7 @@
     }
    ],
    "menor_visto": 1149.98,
-   "promo": {
-    "queda_usd": 50,
-    "queda_pct": 4.2,
-    "menor_ja_visto": false
-   },
+   "promo": null,
    "etiquetas": [
     "conferir"
    ],
@@ -6176,7 +6156,7 @@
    "conferir": [
     "preço visto só na busca",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "sim",
    "memoria": "2 pentes, até 64 GB",
@@ -6306,7 +6286,7 @@
    ],
    "conferir": [
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -6350,7 +6330,7 @@
    "conferir": [
     "preço visto só na busca",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -6843,11 +6823,7 @@
     }
    ],
    "menor_visto": 1388.14,
-   "promo": {
-    "queda_usd": 29.85,
-    "queda_pct": 2.1,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto"
    ],
@@ -6945,7 +6921,7 @@
    "conferir": [
     "preço visto só na busca",
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não",
    "memoria": "2 entradas, até 96 GB (MSI)",
@@ -7045,7 +7021,7 @@
    ],
    "conferir": [
     "junção entre lojas não confirmada",
-    "preço de 6 dias atrás"
+    "preço de 7 dias atrás"
    ],
    "ssd2": "não confirmado",
    "memoria": null,
@@ -7086,11 +7062,7 @@
    "suspeito": false,
    "outras": [],
    "menor_visto": 1414.49,
-   "promo": {
-    "queda_usd": 34.51,
-    "queda_pct": 2.4,
-    "menor_ja_visto": true
-   },
+   "promo": null,
    "etiquetas": [
     "acima do teto",
     "em avaliação",
@@ -7332,5 +7304,5 @@
    "pos": 151
   }
  ],
- "varredura_em": "2026-12-14T12:02:41.503Z"
+ "varredura_em": "2026-12-14T12:05:02.890Z"
 }
